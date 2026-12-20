@@ -117,7 +117,9 @@ export async function normalizeChampout(snapshot,{tables:t,rows}){
     const category=i.category_a==='8'?'mega-stone':i.category_a==='6'?'berry':'held-item';
     add('items',id,'category',category,doc,loc+'.category_a',i.category_a);
     const origins=i.personal_usepoke.split(',').filter(Boolean);
-    if(origins.every(p=>pById.has(p)))add('items',id,'restrictions',origins.length?[{any:origins.map(p=>({predicate:'form-is',pokemonId:ids.pokemon(p)}))}]:[],doc,loc+'.personal_usepoke',i.personal_usepoke);
+    // An empty list leaves the two authorized species restrictions to OP.GG.
+    const missingSpecies=!origins.length&&['item-236','item-259'].includes(id);
+    if(!missingSpecies&&origins.every(p=>pById.has(p)))add('items',id,'restrictions',origins.length?[{any:origins.map(p=>({predicate:'form-is',pokemonId:ids.pokemon(p)}))}]:[],doc,loc+'.personal_usepoke',i.personal_usepoke);
     if(category==='mega-stone'){
       for(const origin of origins){
         const from=pById.get(origin);if(!from)continue;

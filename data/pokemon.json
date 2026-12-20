@@ -3157,6 +3157,61 @@
   },
   {
     "abilityIds": [
+      "ability-020",
+      "ability-047",
+      "ability-082"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0326000",
+    "identity": true,
+    "name": "Grumpig",
+    "sex": "mixed",
+    "speciesId": "species-326",
+    "stats": {
+      "attack": 45,
+      "defense": 65,
+      "hp": 80,
+      "spAttack": 90,
+      "spDefense": 110,
+      "speed": 80
+    },
+    "typeIds": [
+      "psychic"
+    ],
+    "weightKg": 71.5
+  },
+  {
+    "abilityIds": [
+      "ability-026"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0330000",
+    "identity": true,
+    "name": "Flygon",
+    "sex": "mixed",
+    "speciesId": "species-330",
+    "stats": {
+      "attack": 100,
+      "defense": 80,
+      "hp": 80,
+      "spAttack": 80,
+      "spDefense": 80,
+      "speed": 100
+    },
+    "typeIds": [
+      "dragon",
+      "ground"
+    ],
+    "weightKg": 82
+  },
+  {
+    "abilityIds": [
       "ability-013",
       "ability-030"
     ],
@@ -3209,6 +3264,60 @@
       "fairy"
     ],
     "weightKg": 20.6
+  },
+  {
+    "abilityIds": [
+      "ability-017",
+      "ability-137"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0335000",
+    "identity": true,
+    "name": "Zangoose",
+    "sex": "mixed",
+    "speciesId": "species-335",
+    "stats": {
+      "attack": 115,
+      "defense": 60,
+      "hp": 73,
+      "spAttack": 60,
+      "spDefense": 60,
+      "speed": 90
+    },
+    "typeIds": [
+      "normal"
+    ],
+    "weightKg": 40.3
+  },
+  {
+    "abilityIds": [
+      "ability-061",
+      "ability-151"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0336000",
+    "identity": true,
+    "name": "Seviper",
+    "sex": "mixed",
+    "speciesId": "species-336",
+    "stats": {
+      "attack": 100,
+      "defense": 60,
+      "hp": 73,
+      "spAttack": 100,
+      "spDefense": 60,
+      "speed": 65
+    },
+    "typeIds": [
+      "poison"
+    ],
+    "weightKg": 52.5
   },
   {
     "abilityIds": [
@@ -3341,6 +3450,33 @@
       "ice"
     ],
     "weightKg": 0.8
+  },
+  {
+    "abilityIds": [
+      "ability-016",
+      "ability-168"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0352000",
+    "identity": true,
+    "name": "Kecleon",
+    "sex": "mixed",
+    "speciesId": "species-352",
+    "stats": {
+      "attack": 90,
+      "defense": 70,
+      "hp": 60,
+      "spAttack": 60,
+      "spDefense": 120,
+      "speed": 40
+    },
+    "typeIds": [
+      "normal"
+    ],
+    "weightKg": 22
   },
   {
     "abilityIds": [
@@ -3693,6 +3829,195 @@
       "steel"
     ],
     "weightKg": 942.9
+  },
+  {
+    "abilityIds": [
+      "ability-005",
+      "ability-029"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0377000",
+    "identity": true,
+    "name": "Regirock",
+    "sex": "genderless",
+    "speciesId": "species-377",
+    "stats": {
+      "attack": 100,
+      "defense": 200,
+      "hp": 80,
+      "spAttack": 50,
+      "spDefense": 100,
+      "speed": 50
+    },
+    "typeIds": [
+      "rock"
+    ],
+    "weightKg": 230
+  },
+  {
+    "abilityIds": [
+      "ability-029",
+      "ability-115"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0378000",
+    "identity": true,
+    "name": "Regice",
+    "sex": "genderless",
+    "speciesId": "species-378",
+    "stats": {
+      "attack": 50,
+      "defense": 100,
+      "hp": 80,
+      "spAttack": 100,
+      "spDefense": 200,
+      "speed": 50
+    },
+    "typeIds": [
+      "ice"
+    ],
+    "weightKg": 175
+  },
+  {
+    "abilityIds": [
+      "ability-029",
+      "ability-135"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0379000",
+    "identity": true,
+    "name": "Registeel",
+    "sex": "genderless",
+    "speciesId": "species-379",
+    "stats": {
+      "attack": 75,
+      "defense": 150,
+      "hp": 80,
+      "spAttack": 75,
+      "spDefense": 150,
+      "speed": 50
+    },
+    "typeIds": [
+      "steel"
+    ],
+    "weightKg": 205
+  },
+  {
+    "abilityIds": [
+      "ability-026"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0380000",
+    "identity": true,
+    "name": "Latias",
+    "sex": "female",
+    "speciesId": "species-380",
+    "stats": {
+      "attack": 80,
+      "defense": 90,
+      "hp": 80,
+      "spAttack": 110,
+      "spDefense": 130,
+      "speed": 110
+    },
+    "typeIds": [
+      "dragon",
+      "psychic"
+    ],
+    "weightKg": 40
+  },
+  {
+    "abilityIds": [
+      "ability-026"
+    ],
+    "available": true,
+    "form": {
+      "kind": "mega"
+    },
+    "id": "pokemon-0380001",
+    "identity": true,
+    "name": "Mega-Latias",
+    "sex": "female",
+    "speciesId": "species-380",
+    "stats": {
+      "attack": 100,
+      "defense": 120,
+      "hp": 80,
+      "spAttack": 140,
+      "spDefense": 150,
+      "speed": 110
+    },
+    "typeIds": [
+      "dragon",
+      "psychic"
+    ],
+    "weightKg": 52
+  },
+  {
+    "abilityIds": [
+      "ability-026"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0381000",
+    "identity": true,
+    "name": "Latios",
+    "sex": "male",
+    "speciesId": "species-381",
+    "stats": {
+      "attack": 90,
+      "defense": 80,
+      "hp": 80,
+      "spAttack": 130,
+      "spDefense": 110,
+      "speed": 110
+    },
+    "typeIds": [
+      "dragon",
+      "psychic"
+    ],
+    "weightKg": 60
+  },
+  {
+    "abilityIds": [
+      "ability-026"
+    ],
+    "available": true,
+    "form": {
+      "kind": "mega"
+    },
+    "id": "pokemon-0381001",
+    "identity": true,
+    "name": "Mega-Latios",
+    "sex": "male",
+    "speciesId": "species-381",
+    "stats": {
+      "attack": 130,
+      "defense": 100,
+      "hp": 80,
+      "spAttack": 160,
+      "spDefense": 120,
+      "speed": 110
+    },
+    "typeIds": [
+      "dragon",
+      "psychic"
+    ],
+    "weightKg": 70
   },
   {
     "abilityIds": [
@@ -4474,6 +4799,34 @@
   },
   {
     "abilityIds": [
+      "ability-088",
+      "ability-091",
+      "ability-148"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0474000",
+    "identity": true,
+    "name": "Porygon-Z",
+    "sex": "genderless",
+    "speciesId": "species-474",
+    "stats": {
+      "attack": 80,
+      "defense": 70,
+      "hp": 85,
+      "spAttack": 135,
+      "spDefense": 75,
+      "speed": 90
+    },
+    "typeIds": [
+      "normal"
+    ],
+    "weightKg": 34
+  },
+  {
+    "abilityIds": [
       "ability-080",
       "ability-154",
       "ability-292"
@@ -4744,6 +5097,87 @@
       "grass"
     ],
     "weightKg": 0.3
+  },
+  {
+    "abilityIds": [
+      "ability-018",
+      "ability-049"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0485000",
+    "identity": true,
+    "name": "Heatran",
+    "sex": "mixed",
+    "speciesId": "species-485",
+    "stats": {
+      "attack": 90,
+      "defense": 106,
+      "hp": 91,
+      "spAttack": 130,
+      "spDefense": 106,
+      "speed": 77
+    },
+    "typeIds": [
+      "fire",
+      "steel"
+    ],
+    "weightKg": 430
+  },
+  {
+    "abilityIds": [
+      "ability-195"
+    ],
+    "available": true,
+    "form": {
+      "kind": "mega"
+    },
+    "id": "pokemon-0485001",
+    "identity": true,
+    "name": "Mega-Heatran",
+    "sex": "mixed",
+    "speciesId": "species-485",
+    "stats": {
+      "attack": 120,
+      "defense": 106,
+      "hp": 91,
+      "spAttack": 175,
+      "spDefense": 141,
+      "speed": 67
+    },
+    "typeIds": [
+      "fire",
+      "steel"
+    ],
+    "weightKg": 570
+  },
+  {
+    "abilityIds": [
+      "ability-112"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0486000",
+    "identity": true,
+    "name": "Regigigas",
+    "sex": "genderless",
+    "speciesId": "species-486",
+    "stats": {
+      "attack": 160,
+      "defense": 110,
+      "hp": 110,
+      "spAttack": 80,
+      "spDefense": 110,
+      "speed": 100
+    },
+    "typeIds": [
+      "normal"
+    ],
+    "weightKg": 420
   },
   {
     "abilityIds": [
@@ -5685,6 +6119,32 @@
   },
   {
     "abilityIds": [
+      "ability-026"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0615000",
+    "identity": true,
+    "name": "Cryogonal",
+    "sex": "genderless",
+    "speciesId": "species-615",
+    "stats": {
+      "attack": 50,
+      "defense": 50,
+      "hp": 80,
+      "spAttack": 95,
+      "spDefense": 135,
+      "speed": 105
+    },
+    "typeIds": [
+      "ice"
+    ],
+    "weightKg": 148
+  },
+  {
+    "abilityIds": [
       "ability-007",
       "ability-008",
       "ability-009"
@@ -5852,6 +6312,87 @@
   },
   {
     "abilityIds": [
+      "ability-154"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0638000",
+    "identity": true,
+    "name": "Cobalion",
+    "sex": "genderless",
+    "speciesId": "species-638",
+    "stats": {
+      "attack": 90,
+      "defense": 129,
+      "hp": 91,
+      "spAttack": 90,
+      "spDefense": 72,
+      "speed": 108
+    },
+    "typeIds": [
+      "fighting",
+      "steel"
+    ],
+    "weightKg": 250
+  },
+  {
+    "abilityIds": [
+      "ability-154"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0639000",
+    "identity": true,
+    "name": "Terrakion",
+    "sex": "genderless",
+    "speciesId": "species-639",
+    "stats": {
+      "attack": 129,
+      "defense": 90,
+      "hp": 91,
+      "spAttack": 72,
+      "spDefense": 90,
+      "speed": 108
+    },
+    "typeIds": [
+      "fighting",
+      "rock"
+    ],
+    "weightKg": 260
+  },
+  {
+    "abilityIds": [
+      "ability-154"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0640000",
+    "identity": true,
+    "name": "Virizion",
+    "sex": "genderless",
+    "speciesId": "species-640",
+    "stats": {
+      "attack": 90,
+      "defense": 72,
+      "hp": 91,
+      "spAttack": 90,
+      "spDefense": 129,
+      "speed": 108
+    },
+    "typeIds": [
+      "fighting",
+      "grass"
+    ],
+    "weightKg": 200
+  },
+  {
+    "abilityIds": [
       "ability-065",
       "ability-171"
     ],
@@ -5973,6 +6514,33 @@
     "identity": true,
     "name": "Greninja",
     "sex": "mixed",
+    "speciesId": "species-658",
+    "stats": {
+      "attack": 95,
+      "defense": 67,
+      "hp": 72,
+      "spAttack": 103,
+      "spDefense": 71,
+      "speed": 122
+    },
+    "typeIds": [
+      "dark",
+      "water"
+    ],
+    "weightKg": 40
+  },
+  {
+    "abilityIds": [
+      "ability-210"
+    ],
+    "available": true,
+    "form": {
+      "kind": "alternate"
+    },
+    "id": "pokemon-0658001",
+    "identity": true,
+    "name": "Greninja (Fuerte Afecto)",
+    "sex": "male",
     "speciesId": "species-658",
     "stats": {
       "attack": 95,
@@ -8695,6 +9263,58 @@
   },
   {
     "abilityIds": [
+      "ability-262"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0894000",
+    "identity": true,
+    "name": "Regieleki",
+    "sex": "genderless",
+    "speciesId": "species-894",
+    "stats": {
+      "attack": 100,
+      "defense": 50,
+      "hp": 80,
+      "spAttack": 100,
+      "spDefense": 50,
+      "speed": 200
+    },
+    "typeIds": [
+      "electric"
+    ],
+    "weightKg": 145
+  },
+  {
+    "abilityIds": [
+      "ability-263"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0895000",
+    "identity": true,
+    "name": "Regidrago",
+    "sex": "genderless",
+    "speciesId": "species-895",
+    "stats": {
+      "attack": 100,
+      "defense": 50,
+      "hp": 200,
+      "spAttack": 100,
+      "spDefense": 50,
+      "speed": 80
+    },
+    "typeIds": [
+      "dragon"
+    ],
+    "weightKg": 200
+  },
+  {
+    "abilityIds": [
       "ability-022",
       "ability-119",
       "ability-157"
@@ -9322,6 +9942,35 @@
   },
   {
     "abilityIds": [
+      "ability-084",
+      "ability-143",
+      "ability-158"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0945000",
+    "identity": true,
+    "name": "Grafaiai",
+    "sex": "mixed",
+    "speciesId": "species-945",
+    "stats": {
+      "attack": 95,
+      "defense": 65,
+      "hp": 63,
+      "spAttack": 80,
+      "spDefense": 72,
+      "speed": 110
+    },
+    "typeIds": [
+      "normal",
+      "poison"
+    ],
+    "weightKg": 27.2
+  },
+  {
+    "abilityIds": [
       "ability-015",
       "ability-034",
       "ability-141"
@@ -9593,6 +10242,228 @@
       "ghost"
     ],
     "weightKg": 15
+  },
+  {
+    "abilityIds": [
+      "ability-077",
+      "ability-113",
+      "ability-294"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0973000",
+    "identity": true,
+    "name": "Flamigo",
+    "sex": "mixed",
+    "speciesId": "species-973",
+    "stats": {
+      "attack": 115,
+      "defense": 74,
+      "hp": 82,
+      "spAttack": 75,
+      "spDefense": 64,
+      "speed": 90
+    },
+    "typeIds": [
+      "fighting",
+      "flying"
+    ],
+    "weightKg": 37
+  },
+  {
+    "abilityIds": [
+      "ability-012",
+      "ability-041",
+      "ability-109"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0977000",
+    "identity": true,
+    "name": "Dondozo",
+    "sex": "mixed",
+    "speciesId": "species-977",
+    "stats": {
+      "attack": 100,
+      "defense": 115,
+      "hp": 150,
+      "spAttack": 65,
+      "spDefense": 65,
+      "speed": 35
+    },
+    "typeIds": [
+      "water"
+    ],
+    "weightKg": 220
+  },
+  {
+    "abilityIds": [
+      "ability-114",
+      "ability-279"
+    ],
+    "available": true,
+    "form": {
+      "kind": "base"
+    },
+    "id": "pokemon-0978000",
+    "identity": true,
+    "name": "Tatsugiri (Forma Curvada)",
+    "sex": "mixed",
+    "speciesId": "species-978",
+    "stats": {
+      "attack": 50,
+      "defense": 60,
+      "hp": 68,
+      "spAttack": 120,
+      "spDefense": 95,
+      "speed": 82
+    },
+    "typeIds": [
+      "dragon",
+      "water"
+    ],
+    "weightKg": 8
+  },
+  {
+    "abilityIds": [
+      "ability-114",
+      "ability-279"
+    ],
+    "available": true,
+    "form": {
+      "kind": "alternate"
+    },
+    "id": "pokemon-0978001",
+    "identity": true,
+    "name": "Tatsugiri (Forma Lánguida)",
+    "sex": "mixed",
+    "speciesId": "species-978",
+    "stats": {
+      "attack": 50,
+      "defense": 60,
+      "hp": 68,
+      "spAttack": 120,
+      "spDefense": 95,
+      "speed": 82
+    },
+    "typeIds": [
+      "dragon",
+      "water"
+    ],
+    "weightKg": 8
+  },
+  {
+    "abilityIds": [
+      "ability-114",
+      "ability-279"
+    ],
+    "available": true,
+    "form": {
+      "kind": "alternate"
+    },
+    "id": "pokemon-0978002",
+    "identity": true,
+    "name": "Tatsugiri (Forma Recta)",
+    "sex": "mixed",
+    "speciesId": "species-978",
+    "stats": {
+      "attack": 50,
+      "defense": 60,
+      "hp": 68,
+      "spAttack": 120,
+      "spDefense": 95,
+      "speed": 82
+    },
+    "typeIds": [
+      "dragon",
+      "water"
+    ],
+    "weightKg": 8
+  },
+  {
+    "abilityIds": [
+      "ability-320"
+    ],
+    "available": true,
+    "form": {
+      "kind": "mega"
+    },
+    "id": "pokemon-0978003",
+    "identity": true,
+    "name": "Mega-Tatsugiri",
+    "sex": "mixed",
+    "speciesId": "species-978",
+    "stats": {
+      "attack": 65,
+      "defense": 90,
+      "hp": 68,
+      "spAttack": 135,
+      "spDefense": 125,
+      "speed": 92
+    },
+    "typeIds": [
+      "dragon",
+      "water"
+    ],
+    "weightKg": 24
+  },
+  {
+    "abilityIds": [
+      "ability-320"
+    ],
+    "available": true,
+    "form": {
+      "kind": "mega"
+    },
+    "id": "pokemon-0978004",
+    "identity": true,
+    "name": "Mega-Tatsugiri",
+    "sex": "mixed",
+    "speciesId": "species-978",
+    "stats": {
+      "attack": 65,
+      "defense": 90,
+      "hp": 68,
+      "spAttack": 135,
+      "spDefense": 125,
+      "speed": 92
+    },
+    "typeIds": [
+      "dragon",
+      "water"
+    ],
+    "weightKg": 24
+  },
+  {
+    "abilityIds": [
+      "ability-320"
+    ],
+    "available": true,
+    "form": {
+      "kind": "mega"
+    },
+    "id": "pokemon-0978005",
+    "identity": true,
+    "name": "Mega-Tatsugiri",
+    "sex": "mixed",
+    "speciesId": "species-978",
+    "stats": {
+      "attack": 65,
+      "defense": 90,
+      "hp": 68,
+      "spAttack": 135,
+      "spDefense": 125,
+      "speed": 92
+    },
+    "typeIds": [
+      "dragon",
+      "water"
+    ],
+    "weightKg": 24
   },
   {
     "abilityIds": [

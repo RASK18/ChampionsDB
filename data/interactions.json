@@ -775,6 +775,37 @@
   },
   {
     "available": true,
+    "id": "item-2567--0485000--transforms--0485001",
+    "identity": true,
+    "rule": {
+      "parameters": {},
+      "recipient": "holder",
+      "relation": "transforms",
+      "requirements": {
+        "all": [
+          {
+            "pokemonId": "pokemon-0485000",
+            "predicate": "form-is"
+          },
+          {
+            "itemId": "item-2567",
+            "predicate": "holds-item"
+          }
+        ]
+      },
+      "source": {
+        "collection": "items",
+        "id": "item-2567"
+      },
+      "target": {
+        "collection": "pokemon",
+        "id": "pokemon-0485001"
+      },
+      "trigger": "mega-evolution"
+    }
+  },
+  {
+    "available": true,
     "id": "item-2569--0500000--transforms--0500001",
     "identity": true,
     "rule": {
@@ -1033,6 +1064,37 @@
         "all": [
           {
             "pokemonId": "pokemon-0658000",
+            "predicate": "form-is"
+          },
+          {
+            "itemId": "item-2577",
+            "predicate": "holds-item"
+          }
+        ]
+      },
+      "source": {
+        "collection": "items",
+        "id": "item-2577"
+      },
+      "target": {
+        "collection": "pokemon",
+        "id": "pokemon-0658003"
+      },
+      "trigger": "mega-evolution"
+    }
+  },
+  {
+    "available": true,
+    "id": "item-2577--0658001--transforms--0658003",
+    "identity": true,
+    "rule": {
+      "parameters": {},
+      "recipient": "holder",
+      "relation": "transforms",
+      "requirements": {
+        "all": [
+          {
+            "pokemonId": "pokemon-0658001",
             "predicate": "form-is"
           },
           {
@@ -2691,6 +2753,68 @@
       "target": {
         "collection": "pokemon",
         "id": "pokemon-0445001"
+      },
+      "trigger": "mega-evolution"
+    }
+  },
+  {
+    "available": true,
+    "id": "item-684--0380000--transforms--0380001",
+    "identity": true,
+    "rule": {
+      "parameters": {},
+      "recipient": "holder",
+      "relation": "transforms",
+      "requirements": {
+        "all": [
+          {
+            "pokemonId": "pokemon-0380000",
+            "predicate": "form-is"
+          },
+          {
+            "itemId": "item-684",
+            "predicate": "holds-item"
+          }
+        ]
+      },
+      "source": {
+        "collection": "items",
+        "id": "item-684"
+      },
+      "target": {
+        "collection": "pokemon",
+        "id": "pokemon-0380001"
+      },
+      "trigger": "mega-evolution"
+    }
+  },
+  {
+    "available": true,
+    "id": "item-685--0381000--transforms--0381001",
+    "identity": true,
+    "rule": {
+      "parameters": {},
+      "recipient": "holder",
+      "relation": "transforms",
+      "requirements": {
+        "all": [
+          {
+            "pokemonId": "pokemon-0381000",
+            "predicate": "form-is"
+          },
+          {
+            "itemId": "item-685",
+            "predicate": "holds-item"
+          }
+        ]
+      },
+      "source": {
+        "collection": "items",
+        "id": "item-685"
+      },
+      "target": {
+        "collection": "pokemon",
+        "id": "pokemon-0381001"
       },
       "trigger": "mega-evolution"
     }

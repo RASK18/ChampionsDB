@@ -42,7 +42,7 @@ test("control tiene alcance explícito y procede de la propiedad coercion de cha
 });
 
 test("todos los movimientos publicados tienen IDs y propiedad de control explícitos", () => {
-  assert.equal(moves.length, 512);
+  assert.equal(moves.length, 522);
   for (const move of moves) {
     assert.match(move.id, /^move-\d{3}$/);
     assert.equal(reviewedMoveId(move.id), true, `Revisar rasgos de ${move.id} antes de publicar`);

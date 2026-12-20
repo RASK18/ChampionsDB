@@ -19,10 +19,10 @@ const multihitIds = new Set([
   "move-813", "move-814", "move-860", "move-888",
 ]);
 
-// Bitset de los 512 IDs revisados en la captura actual de data/moves.json.
+// Bitset de los 522 IDs revisados en la captura actual de data/moves.json.
 // Un movimiento nuevo queda indeterminado hasta contrastar sus rasgos; la
 // prueba de cobertura obliga a revisar este bitset cuando cambie el catálogo.
-const reviewedIdsHex = "82531c026dd4248f3af6ebdea62b1ec120a381333ee1dcbdfd9ff998ed5cfffdfbf55b7f088ebfae6effbf7999f35f987bf7ffffff5bffd73c06e0d7ddfff9b72bbef36c0019f5bdf31e7c340b0200000000f03bd91f6f006c18000000de1300809fbdf4ffff005cd63ee0f6e5077fffc00a7f";
+const reviewedIdsHex = "82531c026dd4248f3af6ebdea62b1ec120a381333fe1ddbdfd9ff998ed5cfffdfbf55b7f888fbfae6effbf7999f35f987bf7ffffff5bffd73cc6e0d7ddfff9b72bbef36c0019f5bdf31e7c340b0200000000f03bd91f6f006c18000000de1300809fbdf4ffff185cd63ee0f7ed077fffc00a7f";
 export function reviewedMoveId(id) {
   const number = /^move-(\d+)$/.exec(id || "")?.[1];
   if (number === undefined) return false;

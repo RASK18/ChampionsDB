@@ -3,131 +3,131 @@
   "context": {
     "game": "pokemon-champions",
     "gameVersion": null,
-    "regulation": "m-c",
-    "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+    "regulation": null,
+    "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
     "source": "champout"
   },
-  "datasetId": "4506c841529bd026dc516a240d4c0da85cb911d2d1d4ef066e1673cafb10078f",
+  "datasetId": "9ca406c58b643b0195b2f9d0ca87db637273c60f6482c49f83e6fb8a8b03c1d3",
   "files": {
     "abilities.json": {
-      "bytes": 49177,
-      "sha256": "903cb81ef95f111d8f0e1a4aac32df903c96237c1dfe09401a4144a30e7b9d66"
+      "bytes": 52562,
+      "sha256": "b4ee2341e960d26a5528334c50d1c86a1989ddc9c0056ecdadc50bbea8210dd0"
     },
     "battle-rules.json": {
       "bytes": 1884,
       "sha256": "f04bd7d1954aad09b43c7941f8f61b6335a9abd259cea7dd1010d370c6608f8d"
     },
     "effects.json": {
-      "bytes": 20122,
-      "sha256": "baa3d82d62b56015e1e6fcb75ca0776d32579d4409141b3226887dca68941cd4"
+      "bytes": 20150,
+      "sha256": "cd66156d8aa930b5653558ac91ab5de79d0b4ee82061f0407d3bb822fb383d33"
     },
     "interactions.json": {
-      "bytes": 94356,
-      "sha256": "c3527ebda4518d4b5ba790f1f35660a4e6b5fa0895aa17c773ee6ed4c54afafa"
+      "bytes": 97082,
+      "sha256": "385ae52fe49d96a9dc79263806e37977fb52d5510df46800d0c6f80bc204a250"
     },
     "items.json": {
-      "bytes": 55874,
-      "sha256": "7568a8daa17fb3ffd1251c17370d1178dc321ba1c6fec2e29f7725fdaacd06ac"
+      "bytes": 59988,
+      "sha256": "63c47c136b0bdf476c99c57e6b0bb580ffb3b0eafba06fd762922befff5bb94f"
     },
     "learnsets.json": {
-      "bytes": 3383845,
-      "sha256": "b0e724843c511f99d2de3d38a16320ca3a5b8526e728fe2e33f4be2397d7890b"
+      "bytes": 3665511,
+      "sha256": "a4738231672754d8588d047e88512a5495891c83b4ef727130caa67973921e5a"
     },
     "moves.json": {
-      "bytes": 392906,
-      "sha256": "488978eaeb7c10b865700e9deb49b11eecbfa295aa19285b8357048a688ded52"
+      "bytes": 400658,
+      "sha256": "93a46b1171eff9b0300a06e18c89b0748ae998a9f02bef127537f59e52ad1997"
     },
     "natures.json": {
       "bytes": 5572,
       "sha256": "b047984ece08aeb1075a18f9802c88f2b2651c9233cb6a8c5a8bbd3529cb9e28"
     },
     "pokemon.json": {
-      "bytes": 173448,
-      "sha256": "a3431f828b5153666b924fd1f6ef65de89c5c94e2cdbe11acfa6c6f8b4797db0"
+      "bytes": 188743,
+      "sha256": "33660632e6bbb841c25a9a682a06c8a00385f6811d6e0fbed2d971f0260ea2de"
     },
     "provenance/abilities.json": {
-      "bytes": 457343,
-      "sha256": "d21487410beec39c54cc682bc7c5afd31c5a426f4defec2d525d8354849fc9a3"
+      "bytes": 486237,
+      "sha256": "c2948da865de2ef67cf29341210f4475b3880400d4d565f656922aa66e0aa08d"
     },
     "provenance/battle-rules.json": {
       "bytes": 24552,
-      "sha256": "fcb73175764160fea90852db72a03d265d74b4fe2f64cfc13c12c6fd589a9a0c"
+      "sha256": "6e9712e8dfe04aa80892d67bea940cbeb7ec846bc2ac99432d5dc75004a3ccb4"
     },
     "provenance/effects.json": {
-      "bytes": 204005,
-      "sha256": "bf8b0f3a9b2ad648d85fbd6dc7c918770eb0c4f1456c80facb27be32f9d3fe66"
+      "bytes": 204090,
+      "sha256": "ec7315cd15b5a29d542a634d42def08a81b4c0bad40c0d38d05c6bb9f69462aa"
     },
     "provenance/interactions.json": {
-      "bytes": 791543,
-      "sha256": "de459edca8af34f8b9bbfe0ee6331af24a7dcf38406d94e229efc172f743b9da"
+      "bytes": 819928,
+      "sha256": "5a865ad10aad0fed18cbd95f194ae16f7346dc1ddae7734a7458db414cea809f"
     },
     "provenance/items.json": {
-      "bytes": 619632,
-      "sha256": "8faad4793a18030e9eb16164d843d081716017067b786e608e3dafcb86331990"
+      "bytes": 664519,
+      "sha256": "a46f82ba65ddd7703869c5c23a8f3e1314eb7b831564d4680ec519f6cb2c1079"
     },
     "provenance/learnsets.json": {
-      "bytes": 31057941,
-      "sha256": "dd1ce3de7f828d47707ef9c7ca1da6675c1127fe3db5ff4c5a06087810fd97c6"
+      "bytes": 33622804,
+      "sha256": "f20c6cb14c4d44e7079fbc23b0fe7163c315af30de246bb5ca502cdb0ab7ab3c"
     },
     "provenance/moves.json": {
-      "bytes": 4672394,
-      "sha256": "ae50231ffc8b0d650b9acf12415b0a383886181a3f9e28c79197186f989dd2f0"
+      "bytes": 4761424,
+      "sha256": "ab21ebf6ec59bc4b9bbb402687a91e9a0256f5c8f5747e48be41536bad8347e4"
     },
     "provenance/natures.json": {
       "bytes": 81648,
-      "sha256": "0ad037b59112244f33b345ddc25199983929f87d59f7fff774ee9b6cb94cee5a"
+      "sha256": "1d782a9688d5707a8458cd9d5a2cfca76079b1083cd434b55a4c4568546a3c1a"
     },
     "provenance/pokemon.json": {
-      "bytes": 3292568,
-      "sha256": "0b5bd46231b0a200de6e2cac396fac2108b70995c7d34a75cf01411cd9e4657d"
+      "bytes": 3586524,
+      "sha256": "8b0b18b14c19928a3fe05e1156ff0018875809b439798b5c012447b42debddf7"
     },
     "provenance/regulations.json": {
-      "bytes": 109064,
-      "sha256": "8b7a46c4f7b2315ec2f84e6fda1f3608576c427be8de5ccbdb4ccdb15d8c72ba"
+      "bytes": 40,
+      "sha256": "ebedb55cebab13f5c044e638adc420baeb342393910cab4b96ca0e8c2dea6aa6"
     },
     "provenance/species.json": {
-      "bytes": 546707,
-      "sha256": "c9b2c80d48c04c5b1463f4f855ddf9d5bb7adbda651de82b513efced89cef12e"
+      "bytes": 597618,
+      "sha256": "d2f7af0d457671cded8d7f6a90c661a8f4852a59315361b57786a1ce53317bfe"
     },
     "provenance/types.json": {
       "bytes": 139701,
-      "sha256": "dea86c67dd938c56d585fb58cbbcd148d31676afccac89cbc365c58db33fb176"
+      "sha256": "6c6d704f2ec691ebce5eae8fae5ab5ca090383ae7968794999b2286d78608ecd"
     },
     "regulations.json": {
-      "bytes": 14114,
-      "sha256": "a8b0bd0c883e8d3c4e5c70e0029952f61a8a60c11f59029e8682232648699b98"
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     },
     "reports/changes.json": {
-      "bytes": 3,
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      "bytes": 194871,
+      "sha256": "e9ce6fe4c4879e3b52abb82511e8247fec2d908975c81c5eeb7bc41dceaf4800"
     },
     "reports/coverage.json": {
-      "bytes": 20746,
-      "sha256": "ad46f425ef850f9aeac092f921d527e8ef0a1823e0ba10171e0a1e42a55bb6ff"
+      "bytes": 20123,
+      "sha256": "7615e1ac6ebb37a21bd37347157badc324ed0a67113ece6c2e98f6cc7077a692"
     },
     "reports/excluded.json": {
-      "bytes": 340087,
-      "sha256": "a17f834ead68ef63cb852208de9283d831aeeccc60ff04407fb2a29dda5f8661"
+      "bytes": 344156,
+      "sha256": "7a57fa3a1cb71281a2b2c5605976294795348976b5e5c08e22ee10022c41a7aa"
     },
     "reports/learnset-completeness.json": {
-      "bytes": 70202,
-      "sha256": "595e11131b66c27115a07979be5249ef14482e36f049bb1d6f96ec436321540f"
+      "bytes": 73822,
+      "sha256": "767f1995004f1dc53ebdc3a0fc54c095364ce1c7444b10e85f02d7a1a76148fc"
     },
     "reports/mappings.json": {
-      "bytes": 39053,
-      "sha256": "a4a83e6904b8d5c824eba72ccb5011817a367105c49270ea68083619689e6c65"
+      "bytes": 42029,
+      "sha256": "ae89398c67d2df122da1a6ad29968d3a73cc7273da527916f72682e76f163d40"
     },
     "reports/pending.json": {
-      "bytes": 5062,
-      "sha256": "dcc6490e970e10c3fe0699ef70abdc09b9a6dd9f734ce40af635f862c0fcc1e1"
+      "bytes": 6550,
+      "sha256": "bc271fba06f9bf3ffeda3eb63ff6d8b87321aeeffcacf8dd098a7873fa848cec"
     },
     "reports/stale.json": {
-      "bytes": 3,
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      "bytes": 17336,
+      "sha256": "68b16c80a368a564d5d09e21b24939598bbba1bc94c1a3a36a4a8359a200e60f"
     },
     "reports/supplements.json": {
-      "bytes": 20272,
-      "sha256": "cfbae2d6adbbfeaaf11301c1630b054e2f54d1d0b479d6f1f1c9f5d5256d822e"
+      "bytes": 20054,
+      "sha256": "72151617707a52ecb25eb9d0bb2229282c230810b0cf9e771d5d5fd6f10baf0e"
     },
     "reports/withdrawn.json": {
       "bytes": 3,
@@ -135,11 +135,11 @@
     },
     "snapshot.json": {
       "bytes": 29559,
-      "sha256": "004f787ab5347d069e62bc10a1fc6f72de929f2b18da9bd25fcc95f101ba3d86"
+      "sha256": "5bfd5cc1284c7079032486921b26a4529b8bd42dd31e5003f1661685b078f6cb"
     },
     "species.json": {
-      "bytes": 29136,
-      "sha256": "d7436af8b5f3f7fc43204be26f8d523ce559ba9fe3c42b91c5c7704e9bf88405"
+      "bytes": 32028,
+      "sha256": "6daecb115e5cf56312a0917539790bdfb24d235d064b4af40d76acf4fc55f9aa"
     },
     "types.json": {
       "bytes": 8288,
@@ -766,42 +766,6 @@
         ],
         "scope": "natures/timid/multipliers"
       },
-      "regulations/m-c/available": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
-      "regulations/m-c/identity": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
-      "regulations/m-c/name": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
-      "regulations/m-c/rules": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
-      "regulations/m-c/validFrom": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
-      "regulations/m-c/validUntil": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
       "types/bug/effectiveness": {
         "providers": [
           "opgg"
@@ -914,7 +878,7 @@
     "supplementalScope": "rules/supplemental-scope.json"
   },
   "sourceRevisions": {
-    "champout": "50e7233b78c3b81df29563f9695386c28e77fc95",
-    "showdown": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4"
+    "champout": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+    "showdown": "fffbaec21d70695badea6bdf6b6c2d2747c56954"
   }
 }

@@ -34,7 +34,7 @@
   {
     "available": true,
     "category": "volatile",
-    "description": "El Pokémon pierde 1/8 de sus PS máximos al final de cada turno durante cuatro o cinco turnos y no puede ser cambiado por otro.",
+    "description": "El Pokémon pierde 1/8 de sus PS máximos al final de cada turno durante cuatro o cinco turnos. Además, si no es de tipo Fantasma, no puede ser cambiado por otro.",
     "id": "bound",
     "identity": true,
     "name": "Apresado"
@@ -149,7 +149,7 @@
     "description": "Aumenta un 50 % la potencia de los movimientos de tipo Fuego del Pokémon.",
     "id": "flash-fire",
     "identity": true,
-    "name": "Absorbe Fuego"
+    "name": "Fuego avivado"
   },
   {
     "available": true,
@@ -546,7 +546,7 @@
   {
     "available": true,
     "category": "volatile",
-    "description": "El Pokémon no puede usar el mismo movimiento dos veces seguidas.",
+    "description": "No se puede elegir el mismo movimiento dos veces seguidas.",
     "id": "unable-to-repeat",
     "identity": true,
     "name": "Repetición anulada"

@@ -1760,7 +1760,7 @@
   {
     "accuracy": {
       "kind": "percent",
-      "value": 85
+      "value": 100
     },
     "available": true,
     "category": "status",
@@ -2505,11 +2505,11 @@
   {
     "accuracy": {
       "kind": "percent",
-      "value": 90
+      "value": 95
     },
     "available": true,
     "category": "physical",
-    "description": "Tiene una probabilidad del 30 % de amedrentar al objetivo.",
+    "description": "Tiene una probabilidad del 20 % de amedrentar al objetivo.",
     "id": "move-157",
     "identity": true,
     "name": "Avalancha",
@@ -2536,6 +2536,39 @@
     },
     "target": "all-opponents",
     "typeId": "rock"
+  },
+  {
+    "accuracy": {
+      "kind": "not-applicable"
+    },
+    "available": true,
+    "category": "status",
+    "description": "Cambia el tipo del usuario al tipo del primer movimiento en su lista.",
+    "id": "move-160",
+    "identity": true,
+    "name": "Conversión",
+    "power": {
+      "kind": "not-applicable"
+    },
+    "pp": 20,
+    "priority": 0,
+    "properties": {
+      "bite": false,
+      "bullet": false,
+      "coercion": false,
+      "contact": false,
+      "dance": false,
+      "explosion": false,
+      "healing": false,
+      "powder": false,
+      "pulse": false,
+      "punch": false,
+      "slicing": false,
+      "sound": false,
+      "wind": false
+    },
+    "target": "user",
+    "typeId": "normal"
   },
   {
     "accuracy": {
@@ -2818,13 +2851,10 @@
     },
     "available": true,
     "category": "physical",
-    "description": "Tiene mayor potencia cuantos menos PS tenga el usuario, con un rango entre 20 y 200.",
+    "description": "Tiene mayor potencia cuantos menos PS le queden al usuario, con un rango entre 20 y 200.",
     "id": "move-175",
     "identity": true,
     "name": "Azote",
-    "power": {
-      "kind": "variable"
-    },
     "pp": 16,
     "priority": 0,
     "properties": {
@@ -2832,6 +2862,39 @@
       "bullet": false,
       "coercion": false,
       "contact": true,
+      "dance": false,
+      "explosion": false,
+      "healing": false,
+      "powder": false,
+      "pulse": false,
+      "punch": false,
+      "slicing": false,
+      "sound": false,
+      "wind": false
+    },
+    "target": "selected-pokemon",
+    "typeId": "normal"
+  },
+  {
+    "accuracy": {
+      "kind": "not-applicable"
+    },
+    "available": true,
+    "category": "status",
+    "description": "Cambia el tipo del usuario para que el tipo del último movimiento usado por el objetivo resulte poco eficaz o no tenga efecto.",
+    "id": "move-176",
+    "identity": true,
+    "name": "Conversión 2",
+    "power": {
+      "kind": "not-applicable"
+    },
+    "pp": 20,
+    "priority": 0,
+    "properties": {
+      "bite": false,
+      "bullet": false,
+      "coercion": false,
+      "contact": false,
       "dance": false,
       "explosion": false,
       "healing": false,
@@ -2886,13 +2949,10 @@
     },
     "available": true,
     "category": "physical",
-    "description": "Tiene mayor potencia cuantos menos PS tenga el usuario, con un rango entre 20 y 200.",
+    "description": "Tiene mayor potencia cuantos menos PS le queden al usuario, con un rango entre 20 y 200.",
     "id": "move-179",
     "identity": true,
     "name": "Inversión",
-    "power": {
-      "kind": "variable"
-    },
     "pp": 16,
     "priority": 0,
     "properties": {
@@ -3696,7 +3756,7 @@
   {
     "accuracy": {
       "kind": "percent",
-      "value": 90
+      "value": 100
     },
     "available": true,
     "category": "physical",
@@ -5568,7 +5628,7 @@
     },
     "available": true,
     "category": "special",
-    "description": "Tiene menor potencia cuantos menos PS tenga el usuario, con un rango entre 1 y 150.",
+    "description": "Tiene menor potencia cuantos menos PS le queden al usuario, con un rango entre 1 y 150.",
     "id": "move-284",
     "identity": true,
     "name": "Estallido",
@@ -5696,6 +5756,76 @@
     },
     "target": "selected-pokemon",
     "typeId": "water"
+  },
+  {
+    "accuracy": {
+      "kind": "percent",
+      "value": 100
+    },
+    "available": true,
+    "category": "special",
+    "description": "Tiene una probabilidad del 50 % de reducir un nivel la Defensa Especial del objetivo.",
+    "id": "move-295",
+    "identity": true,
+    "name": "Resplandor",
+    "power": {
+      "kind": "fixed",
+      "value": 95
+    },
+    "pp": 8,
+    "priority": 0,
+    "properties": {
+      "bite": false,
+      "bullet": false,
+      "coercion": false,
+      "contact": false,
+      "dance": false,
+      "explosion": false,
+      "healing": false,
+      "powder": false,
+      "pulse": false,
+      "punch": false,
+      "slicing": false,
+      "sound": false,
+      "wind": false
+    },
+    "target": "selected-pokemon",
+    "typeId": "psychic"
+  },
+  {
+    "accuracy": {
+      "kind": "percent",
+      "value": 100
+    },
+    "available": true,
+    "category": "special",
+    "description": "Tiene una probabilidad del 50 % de reducir un nivel el Ataque Especial del objetivo.",
+    "id": "move-296",
+    "identity": true,
+    "name": "Bola Neblina",
+    "power": {
+      "kind": "fixed",
+      "value": 95
+    },
+    "pp": 8,
+    "priority": 0,
+    "properties": {
+      "bite": false,
+      "bullet": true,
+      "coercion": false,
+      "contact": false,
+      "dance": false,
+      "explosion": false,
+      "healing": false,
+      "powder": false,
+      "pulse": false,
+      "punch": false,
+      "slicing": false,
+      "sound": false,
+      "wind": false
+    },
+    "target": "selected-pokemon",
+    "typeId": "psychic"
   },
   {
     "accuracy": {
@@ -6220,7 +6350,7 @@
   {
     "accuracy": {
       "kind": "percent",
-      "value": 85
+      "value": 100
     },
     "available": true,
     "category": "status",
@@ -6325,7 +6455,7 @@
     },
     "available": true,
     "category": "special",
-    "description": "Tiene menor potencia cuantos menos PS tenga el usuario, con un rango entre 1 y 150.",
+    "description": "Tiene menor potencia cuantos menos PS le queden al usuario, con un rango entre 1 y 150.",
     "id": "move-323",
     "identity": true,
     "name": "Salpicar",
@@ -9903,6 +10033,76 @@
   },
   {
     "accuracy": {
+      "kind": "percent",
+      "value": 100
+    },
+    "available": true,
+    "category": "physical",
+    "description": "Tiene mayor potencia cuantos más PS le queden al objetivo, con un rango entre 1 y 120.",
+    "id": "move-462",
+    "identity": true,
+    "name": "Agarrón",
+    "power": {
+      "kind": "fixed",
+      "value": 120
+    },
+    "pp": 8,
+    "priority": 0,
+    "properties": {
+      "bite": false,
+      "bullet": false,
+      "coercion": false,
+      "contact": true,
+      "dance": false,
+      "explosion": false,
+      "healing": false,
+      "powder": false,
+      "pulse": false,
+      "punch": false,
+      "slicing": false,
+      "sound": false,
+      "wind": false
+    },
+    "target": "selected-pokemon",
+    "typeId": "normal"
+  },
+  {
+    "accuracy": {
+      "kind": "percent",
+      "value": 75
+    },
+    "available": true,
+    "category": "special",
+    "description": "Provoca el estado Apresado en el objetivo.",
+    "id": "move-463",
+    "identity": true,
+    "name": "Lluvia Ígnea",
+    "power": {
+      "kind": "fixed",
+      "value": 100
+    },
+    "pp": 8,
+    "priority": 0,
+    "properties": {
+      "bite": false,
+      "bullet": false,
+      "coercion": false,
+      "contact": false,
+      "dance": false,
+      "explosion": false,
+      "healing": false,
+      "powder": false,
+      "pulse": false,
+      "punch": false,
+      "slicing": false,
+      "sound": false,
+      "wind": false
+    },
+    "target": "selected-pokemon",
+    "typeId": "fire"
+  },
+  {
+    "accuracy": {
       "kind": "not-applicable"
     },
     "available": true,
@@ -11336,7 +11536,7 @@
   {
     "accuracy": {
       "kind": "percent",
-      "value": 90
+      "value": 100
     },
     "available": true,
     "category": "special",
@@ -15612,6 +15812,76 @@
   {
     "accuracy": {
       "kind": "percent",
+      "value": 90
+    },
+    "available": true,
+    "category": "special",
+    "description": "Provoca el estado Apresado en el objetivo.",
+    "id": "move-819",
+    "identity": true,
+    "name": "Electrojaula",
+    "power": {
+      "kind": "fixed",
+      "value": 80
+    },
+    "pp": 16,
+    "priority": 0,
+    "properties": {
+      "bite": false,
+      "bullet": false,
+      "coercion": false,
+      "contact": false,
+      "dance": false,
+      "explosion": false,
+      "healing": false,
+      "powder": false,
+      "pulse": false,
+      "punch": false,
+      "slicing": false,
+      "sound": false,
+      "wind": false
+    },
+    "target": "selected-pokemon",
+    "typeId": "electric"
+  },
+  {
+    "accuracy": {
+      "kind": "percent",
+      "value": 100
+    },
+    "available": true,
+    "category": "special",
+    "description": "Tiene menor potencia cuantos menos PS le queden al usuario, con un rango entre 1 y 150.",
+    "id": "move-820",
+    "identity": true,
+    "name": "Dracoenergía",
+    "power": {
+      "kind": "fixed",
+      "value": 150
+    },
+    "pp": 8,
+    "priority": 0,
+    "properties": {
+      "bite": false,
+      "bullet": false,
+      "coercion": false,
+      "contact": false,
+      "dance": false,
+      "explosion": false,
+      "healing": false,
+      "powder": false,
+      "pulse": false,
+      "punch": false,
+      "slicing": false,
+      "sound": false,
+      "wind": false
+    },
+    "target": "all-opponents",
+    "typeId": "dragon"
+  },
+  {
+    "accuracy": {
+      "kind": "percent",
       "value": 100
     },
     "available": true,
@@ -16209,6 +16479,41 @@
     },
     "available": true,
     "category": "physical",
+    "description": "Aumenta un nivel el Ataque, la Defensa o la Velocidad del usuario. La característica que aumenta viene determinada por la forma del Tatsugiri que el usuario lleve en la boca.",
+    "id": "move-856",
+    "identity": true,
+    "name": "Oído Cocina",
+    "power": {
+      "kind": "fixed",
+      "value": 80
+    },
+    "pp": 12,
+    "priority": 0,
+    "properties": {
+      "bite": false,
+      "bullet": false,
+      "coercion": false,
+      "contact": false,
+      "dance": false,
+      "explosion": false,
+      "healing": false,
+      "powder": false,
+      "pulse": false,
+      "punch": false,
+      "slicing": false,
+      "sound": false,
+      "wind": false
+    },
+    "target": "selected-pokemon",
+    "typeId": "dragon"
+  },
+  {
+    "accuracy": {
+      "kind": "percent",
+      "value": 100
+    },
+    "available": true,
+    "category": "physical",
     "description": "—",
     "id": "move-857",
     "identity": true,
@@ -16477,6 +16782,39 @@
     },
     "target": "all-opponents",
     "typeId": "poison"
+  },
+  {
+    "accuracy": {
+      "kind": "percent",
+      "value": 100
+    },
+    "available": true,
+    "category": "status",
+    "description": "Sustituye las habilidades del usuario y sus aliados por la del objetivo.",
+    "id": "move-867",
+    "identity": true,
+    "name": "Decalcomanía",
+    "power": {
+      "kind": "not-applicable"
+    },
+    "pp": 12,
+    "priority": 0,
+    "properties": {
+      "bite": false,
+      "bullet": false,
+      "coercion": false,
+      "contact": false,
+      "dance": false,
+      "explosion": false,
+      "healing": false,
+      "powder": false,
+      "pulse": false,
+      "punch": false,
+      "slicing": false,
+      "sound": false,
+      "wind": false
+    },
+    "typeId": "normal"
   },
   {
     "accuracy": {
@@ -17349,12 +17687,13 @@
     },
     "available": true,
     "category": "physical",
-    "description": "Tiene mayor potencia cuantos más PS tenga el objetivo, con un rango entre 1 y 100.",
+    "description": "Tiene mayor potencia cuantos más PS le queden al objetivo, con un rango entre 1 y 100.",
     "id": "move-912",
     "identity": true,
     "name": "Prensa Metálica",
     "power": {
-      "kind": "variable"
+      "kind": "fixed",
+      "value": 100
     },
     "pp": 12,
     "priority": 0,
@@ -17556,7 +17895,7 @@
     },
     "available": true,
     "category": "physical",
-    "description": "Amedrenta al objetivo. Falla si el objetivo no va a usar un ataque de prioridad alta.",
+    "description": "Amedrenta al objetivo. Falla si el objetivo no ha seleccionado un ataque de prioridad alta o si ya ha atacado en ese turno.",
     "id": "move-918",
     "identity": true,
     "name": "Palma Rauda",

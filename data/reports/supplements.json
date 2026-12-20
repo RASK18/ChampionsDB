@@ -951,15 +951,8 @@
       "scope": "interactions/item-673--0448000"
     },
     {
-      "fields": [
-        "regulations/m-c/identity",
-        "regulations/m-c/available",
-        "regulations/m-c/name",
-        "regulations/m-c/validFrom",
-        "regulations/m-c/validUntil",
-        "regulations/m-c/rules"
-      ],
-      "resolved": true,
+      "fields": [],
+      "resolved": false,
       "scope": "regulations/current"
     },
     {

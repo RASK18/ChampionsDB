@@ -22,6 +22,18 @@ export function flight(html, required, predicate=()=>true) {
   if(found.length!==1)throw new Error(`OP.GG format changed: ${required.join(',')}: ${found.length} matches`);
   return found[0];
 }
+export function moveCatalogue(html){
+  const page=flight(html,['pokemonList'],v=>Array.isArray(v.moves)||Array.isArray(v.moveRows));
+  if(page.moveRows===undefined)return page;
+  if(page.moves!==undefined||!Array.isArray(page.moveRows))throw new Error('Unexpected OP.GG move catalogue');
+  const moves=page.moveRows.map((row,index)=>{
+    if(!Array.isArray(row)||row.length!==15)throw new Error(`Invalid OP.GG moveRows[${index}]`);
+    const [id,key,name,type,category,power,accuracy,pp,description,isAvailable,priority,target,,,moveTraits]=row;
+    if(!Number.isInteger(id)||typeof key!=='string'||typeof description!=='string'||typeof isAvailable!=='boolean'||!Number.isInteger(priority)||typeof target!=='string'||!Array.isArray(moveTraits))throw new Error(`Invalid OP.GG moveRows[${index}]`);
+    return {id,key,name,type,category,power,accuracy,pp,description,isAvailable,priority,target,moveTraits};
+  });
+  return {...page,moves};
+}
 export async function loadInputs(snapshot){
   const raw={};for(const id of Object.keys(snapshot.documents))raw[id]=await document(snapshot,id);
   const tables={};for(const [id,body] of Object.entries(raw))if(id.startsWith('champout/')){
@@ -29,7 +41,8 @@ export async function loadInputs(snapshot){
     tables[id]=Array.isArray(value)?value:Object.fromEntries(value.mSDataSet.map(row=>[row.LabelName,row.OriginalText]));
   }
   const op={};
-  for(const [name,required] of Object.entries({pokemon:['pokemon','buildMetadata'],moves:['moves','pokemonList'],abilities:['abilities','pokemonList'],items:['items'],effects:['buffEffects','pokemonList'],conditions:['conditions'],natures:['natures'],types:['types']})){
+  op.moves=moveCatalogue(raw['opgg/moves']);
+  for(const [name,required] of Object.entries({pokemon:['pokemon','buildMetadata'],abilities:['abilities','pokemonList'],items:['items'],effects:['buffEffects','pokemonList'],conditions:['conditions'],natures:['natures'],types:['types']})){
     op[name]=flight(raw[`opgg/${name}`],required,v=>name==='items'?v.items?.[0]?.category: name==='conditions'?v.conditions?.[0]?.description: name==='types'?v.types?.[0]?.id!==undefined:true);
   }
   for(const [name,field] of Object.entries({pokemon:'pokemon',moves:'moves',abilities:'abilities',items:'items',effects:'buffEffects',conditions:'conditions',natures:'natures',types:'types'})){

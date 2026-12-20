@@ -136,6 +136,15 @@
   },
   {
     "available": true,
+    "category": "held-item",
+    "description": "Si el rival aumenta sus características, el portador aumenta las suyas de igual modo. Puede usarse una vez por combate.",
+    "id": "item-1883",
+    "identity": true,
+    "name": "Hierba Copia",
+    "restrictions": []
+  },
+  {
+    "available": true,
     "category": "berry",
     "description": "Reduce a la mitad el daño de un ataque supereficaz de tipo Lucha que el portador reciba. Puede usarse una vez por combate.",
     "id": "item-189",
@@ -276,6 +285,15 @@
     "id": "item-219",
     "identity": true,
     "name": "Hierba Mental",
+    "restrictions": []
+  },
+  {
+    "available": true,
+    "category": "held-item",
+    "description": "Aumenta un 50 % el Ataque del portador, pero, una vez que haya utilizado un movimiento, solo podrá usar el mismo hasta que sea cambiado por otro Pokémon.",
+    "id": "item-220",
+    "identity": true,
+    "name": "Cinta Elección",
     "restrictions": []
   },
   {
@@ -650,6 +668,24 @@
   {
     "available": true,
     "category": "mega-stone",
+    "description": "Si la lleva Heatran, le permite megaevolucionar.",
+    "id": "item-2567",
+    "identity": true,
+    "name": "Heatranita",
+    "restrictions": [
+      {
+        "any": [
+          {
+            "pokemonId": "pokemon-0485000",
+            "predicate": "form-is"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "available": true,
+    "category": "mega-stone",
     "description": "Si la lleva Emboar, le permite megaevolucionar.",
     "id": "item-2569",
     "identity": true,
@@ -803,6 +839,10 @@
         "any": [
           {
             "pokemonId": "pokemon-0658000",
+            "predicate": "form-is"
+          },
+          {
+            "pokemonId": "pokemon-0658001",
             "predicate": "form-is"
           }
         ]
@@ -1215,6 +1255,32 @@
   },
   {
     "available": true,
+    "category": "mega-stone",
+    "description": "Si la lleva Tatsugiri, le permite megaevolucionar.",
+    "id": "item-2649",
+    "identity": true,
+    "name": "Tatsugirita",
+    "restrictions": [
+      {
+        "any": [
+          {
+            "pokemonId": "pokemon-0978000",
+            "predicate": "form-is"
+          },
+          {
+            "pokemonId": "pokemon-0978001",
+            "predicate": "form-is"
+          },
+          {
+            "pokemonId": "pokemon-0978002",
+            "predicate": "form-is"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "available": true,
     "category": "held-item",
     "description": "Aumenta un 10 % la precisión de los movimientos del portador.",
     "id": "item-265",
@@ -1283,6 +1349,24 @@
     "id": "item-270",
     "identity": true,
     "name": "Vidasfera",
+    "restrictions": []
+  },
+  {
+    "available": true,
+    "category": "held-item",
+    "description": "Envenena gravemente al portador al final del turno.",
+    "id": "item-272",
+    "identity": true,
+    "name": "Toxisfera",
+    "restrictions": []
+  },
+  {
+    "available": true,
+    "category": "held-item",
+    "description": "Quema al portador al final del turno.",
+    "id": "item-273",
+    "identity": true,
+    "name": "Llamasfera",
     "restrictions": []
   },
   {
@@ -1387,6 +1471,15 @@
   {
     "available": true,
     "category": "held-item",
+    "description": "Aumentan un 50 % el Ataque Especial del portador, pero, una vez que haya utilizado un movimiento, solo podrá usar el mismo hasta que sea cambiado por otro Pokémon.",
+    "id": "item-297",
+    "identity": true,
+    "name": "Gafas Elección",
+    "restrictions": []
+  },
+  {
+    "available": true,
+    "category": "held-item",
     "description": "Hace que el atacante pierda 1/6 de sus PS máximos si el portador es alcanzado por un movimiento de contacto.",
     "id": "item-540",
     "identity": true,
@@ -1436,6 +1529,24 @@
     "id": "item-564",
     "identity": true,
     "name": "Gema Normal",
+    "restrictions": []
+  },
+  {
+    "available": true,
+    "category": "held-item",
+    "description": "Aumenta dos niveles el Ataque y el Ataque Especial del portador si recibe un ataque supereficaz. Puede usarse una vez por combate.",
+    "id": "item-639",
+    "identity": true,
+    "name": "Seguro de Debilidad",
+    "restrictions": []
+  },
+  {
+    "available": true,
+    "category": "held-item",
+    "description": "Aumenta un 50 % la Defensa Especial del portador, pero le impide usar movimientos de estado.",
+    "id": "item-640",
+    "identity": true,
+    "name": "Chaleco Asalto",
     "restrictions": []
   },
   {
@@ -1908,6 +2019,42 @@
   },
   {
     "available": true,
+    "category": "mega-stone",
+    "description": "Si la lleva Latias, le permite megaevolucionar.",
+    "id": "item-684",
+    "identity": true,
+    "name": "Latiasita",
+    "restrictions": [
+      {
+        "any": [
+          {
+            "pokemonId": "pokemon-0380000",
+            "predicate": "form-is"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "available": true,
+    "category": "mega-stone",
+    "description": "Si la lleva Latios, le permite megaevolucionar.",
+    "id": "item-685",
+    "identity": true,
+    "name": "Latiosita",
+    "restrictions": [
+      {
+        "any": [
+          {
+            "pokemonId": "pokemon-0381000",
+            "predicate": "form-is"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "available": true,
     "category": "berry",
     "description": "Reduce a la mitad el daño de un ataque supereficaz de tipo Hada que el portador reciba. Puede usarse una vez por combate.",
     "id": "item-686",
@@ -2202,6 +2349,15 @@
         ]
       }
     ]
+  },
+  {
+    "available": true,
+    "category": "held-item",
+    "description": "Aumenta un nivel la Velocidad del portador si se siente intimidado. Puede usarse una vez por combate.",
+    "id": "item-846",
+    "identity": true,
+    "name": "Nerviosfera",
+    "restrictions": []
   },
   {
     "available": true,

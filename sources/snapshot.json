@@ -1,347 +1,347 @@
 {
-  "asOf": "2026-11-27T13:52:54.928Z",
+  "asOf": "2026-12-20T16:47:04.634Z",
   "documents": {
     "champout/esp/btl_condition": {
       "bytes": 14241,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/esp/btl_condition",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "b971cd4ad8b12baa7bf910f8b209d7358c7022202c897cfdd1fab2c9d3d4f40f",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/btl_condition.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/btl_condition.json"
     },
     "champout/esp/btl_state_syn": {
-      "bytes": 131006,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 134792,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/esp/btl_state_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "395fc437eb84f9ef73ef9948c2bd677e2ed6c65bdd6f176aee91aad51c79bb96",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/btl_state_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "b929b9f3d9333b86d45a329e3c2ee1542b947d55608ac0c988e1f75b3596076d",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/btl_state_syn.json"
     },
     "champout/esp/help_syn": {
-      "bytes": 775047,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 784116,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/esp/help_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "83d072f479d6cade5ae470c58f00060afce74d84e07b6765c300b82ea3242343",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/help_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "73c4a7ac2b610991dfee403906f274e229f051b3b13ebf865d5aef5440d0c2e3",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/help_syn.json"
     },
     "champout/esp/iteminfo_syn": {
-      "bytes": 156311,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 167916,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/esp/iteminfo_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "26d2e9becb6d123b77f93ea50a47a4edfb34fc6900987a8943a561b351639d69",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/iteminfo_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "9e385c2295c6c06047ad9e65502058a2eb5c6cded3d08dee17c49c4095e6e306",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/iteminfo_syn.json"
     },
     "champout/esp/itemname": {
-      "bytes": 80119,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 85912,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/esp/itemname",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "e8e374f6add6529898b358ad9f42a6a4384905f3a3954fd41b5bc88240f3f7d0",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/itemname.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "3c82948095dfbd5f760531f58c8884ddb06ea50475afc2ac1e121a08dada4183",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/itemname.json"
     },
     "champout/esp/monsname_syn": {
       "bytes": 487181,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/esp/monsname_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "835521c965c6051761a442f123f73024e41d91127eec0ab050155576833a647a",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/monsname_syn.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/monsname_syn.json"
     },
     "champout/esp/seikaku": {
       "bytes": 11918,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/esp/seikaku",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/seikaku.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/seikaku.json"
     },
     "champout/esp/tokusei": {
-      "bytes": 104053,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 110304,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/esp/tokusei",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "7b56e9c389448ba753d360f5ae5d1bbbb53f550bef08ddbd25b13ac9ad83d597",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/tokusei.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "72c5c47736bc2d6105750ce8b397e8a82243d48582e07d3a573bb3fe9e2fc9e8",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/tokusei.json"
     },
     "champout/esp/tokuseiinfo_syn": {
-      "bytes": 235067,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 252097,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/esp/tokuseiinfo_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "b08626280c19a36682a3904e5d161acd5e68e4884223f5c915b4b425d7feba42",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/tokuseiinfo_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "94f16ea0954b761601fced5bef76f7170f847769456c95057b1eec4582f5433f",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/tokuseiinfo_syn.json"
     },
     "champout/esp/tournament_rule": {
       "bytes": 63351,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/esp/tournament_rule",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "5a4dafa5ce79883a6fbc481e5bc70a126e556841945743fc337b10b514883a2e",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/tournament_rule.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/tournament_rule.json"
     },
     "champout/esp/typename": {
       "bytes": 8681,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/esp/typename",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "74df1f499196e88d75735289b72d59b596f6159eb8caab06535256195cee17de",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/typename.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/typename.json"
     },
     "champout/esp/ui_control": {
       "bytes": 8523,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/esp/ui_control",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "97e10f6fdedb85553c357389a2901882bff804a18307d9b831f76d3f9d0e160e",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/ui_control.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/ui_control.json"
     },
     "champout/esp/wazaclassification": {
       "bytes": 5978,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/esp/wazaclassification",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "99059950575231fa2314d2086b091b247a6c049e12c5bad5c4d6043211575612",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/wazaclassification.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/wazaclassification.json"
     },
     "champout/esp/wazainfo_syn": {
-      "bytes": 442146,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 451648,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/esp/wazainfo_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "7f7e94710aba87615633ae5a37ed62ffcc014b9724c6508e429ad5d35e8ae87d",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/wazainfo_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "824b1c019c0d2f149f16a44c34ab713a4eb5cba4104d8a137d790177a266465f",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/wazainfo_syn.json"
     },
     "champout/esp/wazaname": {
-      "bytes": 401866,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 401395,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/esp/wazaname",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "f379170eb64eed39fde79a28df75583a5777aced4b3d73068536a0ff5193a565",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/wazaname.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "89b003e13d9bc0d4309d636121bb2aad476995d57b9b3f6385b1bb8d9c7e95c3",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/wazaname.json"
     },
     "champout/esp/wazatarget": {
       "bytes": 5562,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/esp/wazatarget",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "0a53999f52c2f08440274fa6086abdaf5931dbaabbb295cbd37a7aaa30acc689",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/wazatarget.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/wazatarget.json"
     },
     "champout/esp/zkn_form_syn": {
-      "bytes": 154012,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 165043,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/esp/zkn_form_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "a3dfaa1dcceedddccfe84c8258084190d3739dd41e531ca5475377acb909ce2e",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/esp/zkn_form_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "252711cea094634157109522240339f2397427672f55f957658edb2977ca0d57",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/esp/zkn_form_syn.json"
     },
     "champout/masterdata/item": {
-      "bytes": 63882,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 68416,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/masterdata/item",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "556ad830a535d6280310379f8dfa738f45ef3f38896b86f4a3981aae8269df5e",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/masterdata/item.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "cf0f830f43d5ddd59909d7b94ce96125cc97b7fdadae71e7a2de7508a5d72ba3",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/masterdata/item.json"
     },
     "champout/masterdata/personal": {
-      "bytes": 298136,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 322258,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/masterdata/personal",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "5ab5444e4e08cc692c1c309dc0c113e8ba63e23187f9f6331cc4505db3ab96a7",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/masterdata/personal.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "c78b3fe3a00a44ff848add0f19a3883c136da8943c0f47d102112ca159098a02",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/masterdata/personal.json"
     },
     "champout/masterdata/waza": {
-      "bytes": 437286,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 437294,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/masterdata/waza",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "f6bfc143b78410ead2d69bebf52dff7ddbed9bb08bfaf7fd0ca2d28f21838ffa",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/masterdata/waza.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "60de666c5bfe80d2a8f72171d81594d3e039183b05b586c5062493ba6bef8ce6",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/masterdata/waza.json"
     },
     "champout/masterdata/waza_learn": {
-      "bytes": 109719,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 118180,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/masterdata/waza_learn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "fa40af93a85ad57b7308332e498437bed35be42c526a237b02f0af314e766b1a",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/masterdata/waza_learn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "421110459f2f921a8e4d515f978d0aa1501d2bf48220a8945c1fdd057e16ddc8",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/masterdata/waza_learn.json"
     },
     "champout/usa/btl_condition": {
       "bytes": 13950,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/usa/btl_condition",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "4ea0c31686e32abe549b29966a0f2a5505ac0a9aa5dfc7eb59df60c5de657604",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/btl_condition.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/btl_condition.json"
     },
     "champout/usa/btl_state_syn": {
-      "bytes": 123311,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 126752,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/usa/btl_state_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "0fd29ce30b4fb7d1a9786d0bb746cd6c2db00143bda3a3ae804b0b67004a1710",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/btl_state_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "273f5d6300a98bbdd5e1c6004df5678676bf91c99423c581be8da608c5037523",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/btl_state_syn.json"
     },
     "champout/usa/help_syn": {
-      "bytes": 773994,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 782921,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/usa/help_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "fd2d55ad535ea3840f7d73463fa403398f1e21af0aa31e9a1fd4884adad716b1",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/help_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "a253384802e3129f3911bf9337d2a773c23712a46edfc007ff9ca5b7a7644d3b",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/help_syn.json"
     },
     "champout/usa/iteminfo_syn": {
-      "bytes": 156377,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 168675,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/usa/iteminfo_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "5525dc9d70090c9168595046f5190ea22515241763242644cc3d41592a6545af",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/iteminfo_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "7eb3bafb5206a3a885c566162b5499b29ec78d1b315af3223161095982a74f88",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/iteminfo_syn.json"
     },
     "champout/usa/itemname": {
-      "bytes": 79941,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 85714,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/usa/itemname",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "bb2112743bf62fe2d1cfa2e760749d643b5f705a5c766c432e348eddee543b17",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/itemname.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "641cff77d2743ff74432435e5f71bca06e131d427455e6610306804d3da19e25",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/itemname.json"
     },
     "champout/usa/monsname_syn": {
       "bytes": 487221,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/usa/monsname_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "431863aab7ff216642e88a3ba99552c7c239ca014836a8f06670d9010ecd2c16",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/monsname_syn.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/monsname_syn.json"
     },
     "champout/usa/seikaku": {
       "bytes": 11888,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/usa/seikaku",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "b8f01a58b5a6840359088278b9e99cf78368117a6ce82b0af8216a7c4167b61c",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/seikaku.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/seikaku.json"
     },
     "champout/usa/tokusei": {
-      "bytes": 103701,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 109932,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/usa/tokusei",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "49d306f1459604648b92f4997b203a4bc656670e1e21080bca3e009b8b0926dd",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/tokusei.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "f6232a5457d3725fe8c075a32a46f66ade2e49ff4a049646b3c44ef318539e12",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/tokusei.json"
     },
     "champout/usa/tokuseiinfo_syn": {
-      "bytes": 218279,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 234391,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/usa/tokuseiinfo_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "c34916fbc3be357146b3dda25aaf09a53523ebf76de159b205587c5100159813",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/tokuseiinfo_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "992410a3a56be9c101f4d868b2068b20d6a208611663d9ad63e2b65582426dbf",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/tokuseiinfo_syn.json"
     },
     "champout/usa/tournament_rule": {
       "bytes": 67568,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/usa/tournament_rule",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "a2e2a3ef94a561fb69c9e7ebc4f21d573fc97363e7fa11798731a713ffef2e6b",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/tournament_rule.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/tournament_rule.json"
     },
     "champout/usa/typename": {
       "bytes": 8651,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/usa/typename",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "a363d78adaa466c09a7d089745cb961cc3f77caa5d6b667492de520c9ad99fbf",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/typename.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/typename.json"
     },
     "champout/usa/ui_control": {
       "bytes": 8383,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/usa/ui_control",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "05ae8fd46268619f71fc521e5cc1a47bf98e7096bcedda2ddcb460b1bdda99ed",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/ui_control.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/ui_control.json"
     },
     "champout/usa/wazaclassification": {
       "bytes": 5978,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/usa/wazaclassification",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "9c9808b7cc58a2f8d465af382cde7b739694ffec02ccc1291c780ddf8e254694",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/wazaclassification.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/wazaclassification.json"
     },
     "champout/usa/wazainfo_syn": {
-      "bytes": 413916,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 423669,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/usa/wazainfo_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "bf2f6247a7b159f5c959709a43408462b3d25abf22046c46ff515a47d2e488fc",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/wazainfo_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "8cc02fd06bf0fccbae2a11220f20994f92cae0fa2dde59126e2d0b6394167c06",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/wazainfo_syn.json"
     },
     "champout/usa/wazaname": {
-      "bytes": 400182,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 399713,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/usa/wazaname",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "033353da2891bf9ac3d1e7883df3c6749a161aeb22dae7857de32b40c3fd4a3c",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/wazaname.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "f0e79ed8c69cea0022fd92b91d6efb52b314ac75260828441cdb77d60cfc63b7",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/wazaname.json"
     },
     "champout/usa/wazatarget": {
       "bytes": 5530,
       "capturedAt": "2026-09-28T14:30:49.090Z",
       "id": "champout/usa/wazatarget",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
       "sha256": "9f5d0b553e77b63b97b3b1cb0da74d3491b1568392ae7c35a2aa11b5be8c5d8f",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/wazatarget.json"
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/wazatarget.json"
     },
     "champout/usa/zkn_form_syn": {
-      "bytes": 153736,
-      "capturedAt": "2026-09-28T14:30:49.090Z",
+      "bytes": 164753,
+      "capturedAt": "2026-12-20T16:47:00.456Z",
       "id": "champout/usa/zkn_form_syn",
       "provider": "champout",
-      "revision": "50e7233b78c3b81df29563f9695386c28e77fc95",
-      "sha256": "f5aee898684e0ef87b167af6c66f1d6f75d2131bed68711d27cedac1f480100c",
-      "url": "https://raw.githubusercontent.com/projectpokemon/champout/50e7233b78c3b81df29563f9695386c28e77fc95/rom-txt/usa/zkn_form_syn.json"
+      "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+      "sha256": "41232600ac730d6cd0ac7f5895a8b1f7d92519989a1821e25ffb64cbf2601cd3",
+      "url": "https://raw.githubusercontent.com/projectpokemon/champout/c58cd0e1c932dc9c8e89ddc14451a0a15051cec8/rom-txt/usa/zkn_form_syn.json"
     },
     "supplement/official/eligible-pokemon": {
       "bytes": 8664,
@@ -380,209 +380,209 @@
       "url": "https://champions-news.pokemon-home.com/en/page/834.html"
     },
     "supplement/opgg/items": {
-      "bytes": 1952936,
-      "capturedAt": "2026-11-27T13:52:54.928Z",
+      "bytes": 549422,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/opgg/items",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "26101504672d5710eb2f6c911d13567c0a00a5b2b1059eeb73dc8ad41abffe7f",
+      "sha256": "09d43e41c1629778b4206c4dc9cfaff8ed9bebb2c194c37db6b7d2e89554061f",
       "url": "https://op.gg/es/pokemon-champions/items"
     },
     "supplement/opgg/moves": {
-      "bytes": 8664664,
-      "capturedAt": "2026-11-27T13:52:54.928Z",
+      "bytes": 1687425,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/opgg/moves",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "8243c9c5e94e9fd4a0910e905d1e37feab114d786901075361c19025546521d4",
+      "sha256": "6580bdf6dc267fe29c8782792030ab1d0a68c75e7c8690a52de91e35f77042dd",
       "url": "https://op.gg/es/pokemon-champions/moves"
     },
     "supplement/opgg/natures": {
-      "bytes": 396882,
-      "capturedAt": "2026-11-27T13:52:54.928Z",
+      "bytes": 391485,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/opgg/natures",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "b54b1bc2bc7f9864a632eb7dd534f42ca7fbf00b0c7a6c2f00dfc51731a90234",
+      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
       "url": "https://op.gg/es/pokemon-champions/natures"
     },
     "supplement/opgg/pokedex": {
-      "bytes": 2354990,
-      "capturedAt": "2026-11-27T13:52:54.928Z",
+      "bytes": 1160607,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/opgg/pokedex",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "29f4addb235a8b093a85c5d0029c93f5e3afc5932e8851d081eef97d2572f9c8",
+      "sha256": "0ba439c8a55fc8dc6e7682be94c8a02fc98d43be52cde690bbd82306155c3b99",
       "url": "https://op.gg/es/pokemon-champions/pokedex"
     },
     "supplement/opgg/type-chart": {
-      "bytes": 33736,
-      "capturedAt": "2026-11-26T13:54:49.367Z",
+      "bytes": 36578,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/opgg/type-chart",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "62d4c55fb2ca6852fbb6cc38f85fb27fdefaf0386a968fbe3d1f5d93b3d05a93",
-      "url": "https://s-stats-platform-cdn.op.gg/app-router/_next/static/chunks/3mlesurxyh1u2.js"
+      "sha256": "463858b8f23c40bc412271fcf6f5b7bde5db4bed382b53205fd0c0c5f11fc495",
+      "url": "https://s-stats-platform-cdn.op.gg/app-router/_next/static/chunks/3j95yc2u0e1ku.js"
     },
     "supplement/opgg/types": {
-      "bytes": 870017,
-      "capturedAt": "2026-11-27T13:52:54.928Z",
+      "bytes": 878604,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/opgg/types",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "6aaa02c4892b91c260c0ff59a72231bb4efb2239ad564315defea4911b11b263",
+      "sha256": "baec9c76eeb3a97ab78bb7c763fbd7dc5f0dfbd8787083c526e56c2c6955bfe1",
       "url": "https://op.gg/es/pokemon-champions/types"
     },
     "supplement/showdown/base/abilities": {
-      "bytes": 156890,
-      "capturedAt": "2026-10-19T09:55:24.065Z",
+      "bytes": 157048,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/base/abilities",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "e942ef6a75cdd50095f6b68c27e772ea91f2202714a30b04539ff17b7b93c065",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/abilities.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "f254a559224412c9a46fccb6ee4d18afe31ead87245e8a474552b23a982bf0c3",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/abilities.ts"
     },
     "supplement/showdown/base/conditions": {
       "bytes": 28856,
       "capturedAt": "2026-10-21T09:22:46.164Z",
       "id": "supplement/showdown/base/conditions",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
       "sha256": "58dbc48efbf3630e74a4ddb0aef19ab3128e1644fed893e7d6885328cb235e85",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/conditions.ts"
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/conditions.ts"
     },
     "supplement/showdown/base/items": {
-      "bytes": 163629,
-      "capturedAt": "2026-10-19T09:55:24.065Z",
+      "bytes": 163618,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/base/items",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "6a9c7eeb9cfda861d9fb22084b10af46d03da4729981424ff155399907b66ed4",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/items.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "2e723c4972af88b555e30308e63b3ff2db405ff58cbc57e60490ef7afa6bae03",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/items.ts"
     },
     "supplement/showdown/base/moves": {
-      "bytes": 485242,
-      "capturedAt": "2026-11-26T13:54:49.367Z",
+      "bytes": 485231,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/base/moves",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "7f7ca039190ebf3a86aa58f254e22d4b196857977781560d4c8d41a6c0ef6db2",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/moves.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "2f65fb16bc8431e14c6032149ae8790b8926562b44eda6cc47a9feee7a922fa2",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/moves.ts"
     },
     "supplement/showdown/base/rulesets": {
-      "bytes": 179700,
-      "capturedAt": "2026-11-26T13:54:49.367Z",
+      "bytes": 179866,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/base/rulesets",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "99cd54d02e6fc42f4bb88dd151d56609780bb274ea7926af596ad544ce1c93a9",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/rulesets.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "ec199f2e28755e93d36fa6a16bf4709057ad771a2397b9bbde94812195d58bd3",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/rulesets.ts"
     },
     "supplement/showdown/base/scripts": {
       "bytes": 56,
       "capturedAt": "2026-09-29T06:35:43.188Z",
       "id": "supplement/showdown/base/scripts",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
       "sha256": "54c7522b3d5d05f6a020d78b129589e7b2e57fbb9d095800c78c33a64a8ff383",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/scripts.ts"
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/scripts.ts"
     },
     "supplement/showdown/champions/abilities": {
-      "bytes": 2794,
-      "capturedAt": "2026-10-22T09:25:12.587Z",
+      "bytes": 9875,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/champions/abilities",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "0c3a61bc77552f87fbbe73a7cd3fd9fae8fec7da374e1159a23b6891bd155708",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/mods/champions/abilities.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "938220f1903ff295f02759a29ae007abad71216c5a37f5e950681cea9e36873f",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/mods/champions/abilities.ts"
     },
     "supplement/showdown/champions/conditions": {
       "bytes": 1789,
       "capturedAt": "2026-10-19T09:55:24.065Z",
       "id": "supplement/showdown/champions/conditions",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
       "sha256": "42f814656a23a386398fc66f20915f9d4df1dd9f23c5ad0071dc50a799faa738",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/mods/champions/conditions.ts"
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/mods/champions/conditions.ts"
     },
     "supplement/showdown/champions/items": {
-      "bytes": 15884,
-      "capturedAt": "2026-10-19T09:55:24.065Z",
+      "bytes": 15628,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/champions/items",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "2bdaa053fe617ee859767bc4744cd1e00cddb994d7d9229bfb92d409c928c190",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/mods/champions/items.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "6ef65fb0c302465dd9e72036b0d3db2440bf6f572944e0e77c017999fa92b769",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/mods/champions/items.ts"
     },
     "supplement/showdown/champions/moves": {
-      "bytes": 19212,
-      "capturedAt": "2026-11-16T12:46:29.268Z",
+      "bytes": 19486,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/champions/moves",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "bcd4263a7c72e8c1d9ec0e4ffb9f1b63e6d936994c79acfc0a33f2dcc3ab2f04",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/mods/champions/moves.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "714ecbf5dd6f029b286dd944c5f6366d40a6f2958d624c737aefba461d6d3cc8",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/mods/champions/moves.ts"
     },
     "supplement/showdown/champions/rulesets": {
-      "bytes": 6067,
-      "capturedAt": "2026-11-26T13:54:49.367Z",
+      "bytes": 10456,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/champions/rulesets",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "46478a1b71cdc7dfc5628a0efa801981eef091125bc930ba2bfd19edacdea752",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/mods/champions/rulesets.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "b0e16f35b6f599541db4dba5286865ea7a4f2ff731e69e00b3b1403a2009969c",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/mods/champions/rulesets.ts"
     },
     "supplement/showdown/champions/scripts": {
-      "bytes": 21877,
-      "capturedAt": "2026-11-03T11:56:29.992Z",
+      "bytes": 28904,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/champions/scripts",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "b8c0005064c70d5066f807ad07e9959dd79ac2146d7ea5c4a92808df336b0df8",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/data/mods/champions/scripts.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "9271e6fdbbc66adeb6c0ae3e449b0b6e2542f50ddb97c3f6389059abc6d373ae",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/data/mods/champions/scripts.ts"
     },
     "supplement/showdown/sim/battle": {
-      "bytes": 119685,
-      "capturedAt": "2026-10-27T09:49:39.590Z",
+      "bytes": 120441,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/sim/battle",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "83a9b524c2423c891c7654a57ff43a1436d40a0b8c88311cecc42881cbe5fa5a",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/sim/battle.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "1dce17358654dc2d0448468724666e0d703749d4cedb855412b137e5192afc09",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/sim/battle.ts"
     },
     "supplement/showdown/sim/battle-actions": {
       "bytes": 75605,
       "capturedAt": "2026-11-26T13:54:49.367Z",
       "id": "supplement/showdown/sim/battle-actions",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
       "sha256": "b9ccc12accdaa1189dcfdd6807c8d4a955756d46f8299ac9b0ab08edb38f7236",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/sim/battle-actions.ts"
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/sim/battle-actions.ts"
     },
     "supplement/showdown/sim/battle-queue": {
       "bytes": 12258,
       "capturedAt": "2026-10-18T08:51:55.793Z",
       "id": "supplement/showdown/sim/battle-queue",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
       "sha256": "029c257b2a8ef4ada6c96d63319b4d2290ad3f6b4ee168b18c232e4d05b98b87",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/sim/battle-queue.ts"
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/sim/battle-queue.ts"
     },
     "supplement/showdown/sim/pokemon": {
-      "bytes": 77537,
-      "capturedAt": "2026-11-26T13:54:49.367Z",
+      "bytes": 77561,
+      "capturedAt": "2026-12-20T16:47:04.634Z",
       "id": "supplement/showdown/sim/pokemon",
       "provider": "showdown",
-      "revision": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4",
-      "sha256": "7aae6101de77719af63aff8d1afab3a9bed91a6496190c164a992d88efb84f21",
-      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/c7fa6f16503de510c319239b5b2d29d4f7abd8c4/sim/pokemon.ts"
+      "revision": "fffbaec21d70695badea6bdf6b6c2d2747c56954",
+      "sha256": "d94a6fdee0990f49f800fdf7320e17ea3aeb5c1cd0fff6133fe10ed3077504aa",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/fffbaec21d70695badea6bdf6b6c2d2747c56954/sim/pokemon.ts"
     }
   },
   "formatVersion": 1,
   "game": "pokemon-champions",
   "locale": "es-ES",
   "revisions": {
-    "champout": "50e7233b78c3b81df29563f9695386c28e77fc95",
-    "showdown": "c7fa6f16503de510c319239b5b2d29d4f7abd8c4"
+    "champout": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
+    "showdown": "fffbaec21d70695badea6bdf6b6c2d2747c56954"
   }
 }

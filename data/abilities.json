@@ -106,6 +106,13 @@
   },
   {
     "available": true,
+    "description": "Cambia el tipo del Pokémon al tipo del movimiento del que recibe daño.",
+    "id": "ability-016",
+    "identity": true,
+    "name": "Cambio Color"
+  },
+  {
+    "available": true,
     "description": "Evita que el Pokémon pueda ser envenenado o gravemente envenenado.",
     "id": "ability-017",
     "identity": true,
@@ -113,7 +120,7 @@
   },
   {
     "available": true,
-    "description": "Hace al Pokémon inmune a los movimientos de tipo Fuego y le provoca el estado Absorbe Fuego si recibe uno.",
+    "description": "Hace al Pokémon inmune a los movimientos de tipo Fuego y le provoca el estado Fuego avivado si recibe uno.",
     "id": "ability-018",
     "identity": true,
     "name": "Absorbe Fuego"
@@ -148,7 +155,7 @@
   },
   {
     "available": true,
-    "description": "Impide que el rival sea cambiado por otro Pokémon.",
+    "description": "Impide que el rival sea cambiado por otro Pokémon. No afecta a los Pokémon de tipo Fantasma.",
     "id": "ability-023",
     "identity": true,
     "name": "Sombra Trampa"
@@ -257,6 +264,13 @@
     "id": "ability-040",
     "identity": true,
     "name": "Escudo Magma"
+  },
+  {
+    "available": true,
+    "description": "Evita que el Pokémon pueda ser quemado.",
+    "id": "ability-041",
+    "identity": true,
+    "name": "Velo Agua"
   },
   {
     "available": true,
@@ -512,7 +526,7 @@
   },
   {
     "available": true,
-    "description": "Permite que el Pokémon consuma la baya que lleva cuando sus PS máximos se ven reducidos a la mitad o menos en vez de esperar a que le queden 1/4 o menos.",
+    "description": "Hace que el Pokémon consuma la baya que lleva cuando sus PS máximos se ven reducidos a la mitad o menos en vez de esperar a que le queden 1/4 o menos.",
     "id": "ability-082",
     "identity": true,
     "name": "Gula"
@@ -526,7 +540,7 @@
   },
   {
     "available": true,
-    "description": "Duplica la Velocidad del Pokémon si consume o pierde el objeto que lleva.",
+    "description": "Duplica la Velocidad del Pokémon si consume o pierde el objeto que lleva. La Velocidad duplicada vuelve a su valor original cuando se retira del combate.",
     "id": "ability-084",
     "identity": true,
     "name": "Liviano"
@@ -544,6 +558,13 @@
     "id": "ability-087",
     "identity": true,
     "name": "Piel Seca"
+  },
+  {
+    "available": true,
+    "description": "Compara los valores de la Defensa y la Defensa Especial del rival. Si el valor de la Defensa es más alto, aumenta un nivel el Ataque Especial del Pokémon. Si es más alto el de la Defensa Especial, aumenta un nivel su Ataque.",
+    "id": "ability-088",
+    "identity": true,
+    "name": "Descarga"
   },
   {
     "available": true,
@@ -694,10 +715,24 @@
   },
   {
     "available": true,
+    "description": "Reduce a la mitad el Ataque y la Velocidad del Pokémon durante cinco turnos cuando entra en combate.",
+    "id": "ability-112",
+    "identity": true,
+    "name": "Inicio Lento"
+  },
+  {
+    "available": true,
     "description": "Permite alcanzar a Pokémon de tipo Fantasma con movimientos de tipo Normal o Lucha. Además, evita que el Pokémon se sienta intimidado.",
     "id": "ability-113",
     "identity": true,
     "name": "Intrépido"
+  },
+  {
+    "available": true,
+    "description": "Atrae hacia el Pokémon los movimientos de tipo Agua y lo hace inmune a ellos. Además, aumenta un nivel su Ataque Especial si recibe uno.",
+    "id": "ability-114",
+    "identity": true,
+    "name": "Colector"
   },
   {
     "available": true,
@@ -729,7 +764,7 @@
   },
   {
     "available": true,
-    "description": "Aumenta un 20 % la potencia de los movimientos del Pokémon que también hieren al usuario.",
+    "description": "Aumenta un 20 % la potencia de los movimientos del Pokémon que hieren al usuario, ya sea al usarlos o al fallar.",
     "id": "ability-120",
     "identity": true,
     "name": "Audaz"
@@ -817,6 +852,13 @@
     "id": "ability-136",
     "identity": true,
     "name": "Multiescamas"
+  },
+  {
+    "available": true,
+    "description": "Duplica la potencia de los ataques físicos del Pokémon cuando está envenenado o gravemente envenenado.",
+    "id": "ability-137",
+    "identity": true,
+    "name": "Ímpetu Tóxico"
   },
   {
     "available": true,
@@ -1128,6 +1170,13 @@
   },
   {
     "available": true,
+    "description": "Aumenta dos niveles la Defensa del Pokémon si recibe daño de un movimiento de tipo Agua.",
+    "id": "ability-195",
+    "identity": true,
+    "name": "Hidrorrefuerzo"
+  },
+  {
+    "available": true,
     "description": "Hace que el Pokémon siempre aseste un golpe crítico al atacar si el objetivo está envenenado o gravemente envenenado.",
     "id": "ability-196",
     "identity": true,
@@ -1191,6 +1240,13 @@
   },
   {
     "available": true,
+    "description": "Aumenta un nivel el Ataque, el Ataque Especial y la Velocidad del Pokémon cuando debilita a un objetivo con un ataque. Solo tiene efecto una vez por combate.",
+    "id": "ability-210",
+    "identity": true,
+    "name": "Fuerte Afecto"
+  },
+  {
+    "available": true,
     "description": "Permite envenenar o envenenar gravemente incluso a Pokémon de tipo Acero o Veneno.",
     "id": "ability-212",
     "identity": true,
@@ -1219,7 +1275,7 @@
   },
   {
     "available": true,
-    "description": "Hace que el Pokémon adquiera la habilidad de un aliado debilitado.",
+    "description": "Sustituye la habilidad del Pokémon por la de un aliado presente en combate cuando este se debilita.",
     "id": "ability-222",
     "identity": true,
     "name": "Receptor"
@@ -1261,7 +1317,7 @@
   },
   {
     "available": true,
-    "description": "Ignora los efectos de las habilidades o los movimientos que permiten a un Pokémon centrar la atención sobre sí.",
+    "description": "Ignora los efectos de las habilidades o los movimientos que permiten a un Pokémon centrar la atención sobre sí. Cuando el Pokémon usa un movimiento, ignora el sustituto del objetivo.",
     "id": "ability-242",
     "identity": true,
     "name": "Acérrimo"
@@ -1345,6 +1401,20 @@
   },
   {
     "available": true,
+    "description": "Aumenta un 30 % la potencia de los movimientos de tipo Eléctrico del Pokémon.",
+    "id": "ability-262",
+    "identity": true,
+    "name": "Transistor"
+  },
+  {
+    "available": true,
+    "description": "Aumenta un 50 % la potencia de los movimientos de tipo Dragón del Pokémon.",
+    "id": "ability-263",
+    "identity": true,
+    "name": "Mandíbula Dragón"
+  },
+  {
+    "available": true,
     "description": "Crea un campo de hierba en el terreno de combate durante cinco turnos cuando el Pokémon recibe daño de un movimiento.",
     "id": "ability-269",
     "identity": true,
@@ -1377,6 +1447,13 @@
     "id": "ability-278",
     "identity": true,
     "name": "Cambio Heroico"
+  },
+  {
+    "available": true,
+    "description": "Cuando el Pokémon entra en combate y coincide con un Dondozo aliado, se cuela en el interior de su boca. Aumenta dos niveles el Ataque, la Defensa, el Ataque Especial, la Defensa Especial y la Velocidad del Dondozo.",
+    "id": "ability-279",
+    "identity": true,
+    "name": "Comandar"
   },
   {
     "available": true,
@@ -1419,6 +1496,13 @@
     "id": "ability-293",
     "identity": true,
     "name": "General Supremo"
+  },
+  {
+    "available": true,
+    "description": "El Pokémon copia los cambios en las características de un aliado cuando entra en combate.",
+    "id": "ability-294",
+    "identity": true,
+    "name": "Unísono"
   },
   {
     "available": true,
@@ -1503,5 +1587,12 @@
     "id": "ability-319",
     "identity": true,
     "name": "Aura Protectora"
+  },
+  {
+    "available": true,
+    "description": "Aumenta un nivel el Ataque Especial del Pokémon cuando entra en combate.",
+    "id": "ability-320",
+    "identity": true,
+    "name": "Comanda Especial"
   }
 ]

@@ -180,9 +180,64 @@
     "reason": "missing"
   },
   {
+    "claim": "moves/move-175/power",
+    "observations": [],
+    "reason": "missing"
+  },
+  {
+    "claim": "moves/move-179/power",
+    "observations": [],
+    "reason": "missing"
+  },
+  {
+    "claim": "moves/move-867/target",
+    "observations": [],
+    "reason": "missing"
+  },
+  {
+    "claim": "interactions/item-2649--0978000",
+    "reason": "transformation-needs-interpretation"
+  },
+  {
+    "claim": "interactions/item-2649--0978001",
+    "reason": "transformation-needs-interpretation"
+  },
+  {
+    "claim": "interactions/item-2649--0978002",
+    "reason": "transformation-needs-interpretation"
+  },
+  {
+    "claim": "effects/btr-state-syn-122-03",
+    "reason": "new-effect-needs-classification"
+  },
+  {
+    "claim": "effects/btr-state-syn-123-03",
+    "reason": "new-effect-needs-classification"
+  },
+  {
+    "claim": "regulations/current",
+    "detail": "Las plantillas de tournament_rule no contienen el reglamento vigente rellenado.",
+    "reason": "not-provided-by-source"
+  },
+  {
     "claim": "interactions/full-mechanics",
     "detail": "Los textos están publicados; con_ref y buf_ref son asociaciones, no reglas causales completas.",
     "reason": "not-fully-structured"
+  },
+  {
+    "claim": "moves/move-175/power",
+    "reason": "review-evidence-changed",
+    "review": "champout-moves-move-175-power"
+  },
+  {
+    "claim": "moves/move-179/power",
+    "reason": "review-evidence-changed",
+    "review": "champout-moves-move-179-power"
+  },
+  {
+    "claim": "moves/move-912/power",
+    "reason": "review-evidence-changed",
+    "review": "champout-moves-move-912-power"
   },
   {
     "claim": "battle-rules/damage-calculation/rule",
@@ -219,5 +274,9 @@
   {
     "claim": "battle-rules/move-copying/rule",
     "reason": "supplemental-review-evidence-changed"
+  },
+  {
+    "claim": "regulations/current",
+    "reason": "current-regulation-needs-sources"
   }
 ]

@@ -136,10 +136,10 @@ test("Arbok queda descartado y no se ofrece una pestaña sin verificar", async (
   await expect(page.locator("tbody tr")).toHaveCount(0);
 });
 test("las formas de combate se consultan aparte y enlazan su forma de entrada", async ({ page }) => {
-  await expect(page.locator('#result-note')).toContainText('266 formas de entrada');
+  await expect(page.locator('#result-note')).toContainText(`${entryCount} formas de entrada`);
   const include = page.getByRole('checkbox', {name:/Incluir Mega y otras formas/});
   await include.check();
-  await expect(page.locator('#result-note')).toContainText('355 registros');
+  await expect(page.locator('#result-note')).toContainText(`${count('pokemon')} registros`);
   await page.locator('#search').fill('Morpeko');
   await page.getByRole('button', {name:'Morpeko (Forma Voraz)', exact:true}).click();
   await expect(page.locator('#pokemon-detail-view')).toBeVisible();

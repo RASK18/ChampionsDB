@@ -14,6 +14,7 @@ const special = {
   'pokemon-0666018': 'vivillon-fancy',
   'pokemon-0670005': 'floette-eternal',
   'pokemon-0670006': 'floette-mega',
+  'pokemon-0658001': 'greninja-bond',
   'pokemon-0678001': 'meowstic-f',
   'pokemon-0678002': 'meowstic-mmega',
   'pokemon-0678003': 'meowstic-fmega',
@@ -34,6 +35,11 @@ const special = {
   'pokemon-0931002': 'squawkabilly-yellow',
   'pokemon-0931003': 'squawkabilly-white',
   'pokemon-0964001': 'palafin-hero',
+  'pokemon-0978001': 'tatsugiri-droopy',
+  'pokemon-0978002': 'tatsugiri-stretchy',
+  'pokemon-0978003': 'tatsugiri-curlymega',
+  'pokemon-0978004': 'tatsugiri-droopymega',
+  'pokemon-0978005': 'tatsugiri-stretchymega',
 };
 
 // These Champions Megas are in PokéAPI's sprite set but not in Showdown's gen5 index.

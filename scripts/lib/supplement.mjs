@@ -1,6 +1,6 @@
 import {load} from 'cheerio';
 import {document} from './capture.mjs';
-import {flight,text,key} from './parsers.mjs';
+import {flight,moveCatalogue,text,key} from './parsers.mjs';
 import {readJSON,root,hash,json} from './io.mjs';
 import {supplementScope} from './source-policy.mjs';
 
@@ -46,7 +46,8 @@ export async function supplement(store){
   const need=id=>{if(!raw[id])throw new Error(`Missing supplemental capture ${id}`);return raw[id];};
   const add=(claim,value,doc,loc,observed)=>addSupplement(store,scopes,claim,value,doc,loc,observed);
   const op={};
-  for(const [name,fields] of Object.entries({natures:['natures'],moves:['moves','pokemonList'],items:['items'],pokedex:['pokemon','buildMetadata']}))op[name]=flight(need('supplement/opgg/'+name),fields,v=>name!=='items'||v.items?.[0]?.category);
+  op.moves=moveCatalogue(need('supplement/opgg/moves'));
+  for(const [name,fields] of Object.entries({natures:['natures'],items:['items'],pokedex:['pokemon','buildMetadata']}))op[name]=flight(need('supplement/opgg/'+name),fields,v=>name!=='items'||v.items?.[0]?.category);
   const values=(c,id,f)=>store.claims.get(`${c}/${id}/${f}`)?.find(o=>o.provider==='champout')?.value;
   const primaryRows=c=>[...store.inventory.keys()].filter(k=>k.startsWith(c+'/')).map(k=>k.split('/')[1]).filter(id=>values(c,id,'available')===true);
   const pokemon=primaryRows('pokemon').map(id=>({id,name:values('pokemon',id,'name'),speciesId:values('pokemon',id,'speciesId')}));
@@ -72,9 +73,10 @@ export async function supplement(store){
     add(`natures/${n.key}/multipliers`,multipliers,statSource,'Scripts.statModify nature modifiers',section(raw[statSource],{start:'\t\tconst nature =',end:'\n\tcalculatePP('}));
   }
   for(const claim of scopes.filter(c=>c.startsWith('moves/'))){
-    const [,id,field]=claim.split('/'),m=op.moves.moves.find(m=>m.id===Number(id.slice(5)));
+    const [,id,field]=claim.split('/'),index=op.moves.moves.findIndex(m=>m.id===Number(id.slice(5))),m=op.moves.moves[index];
     if(!m||typeof m[field]!=='string'||!m[field].trim())throw new Error(`Missing supplemental move ${claim}`);
-    add(claim,text(m[field]),'supplement/opgg/moves',`moves[id=${m.id}].${field}`,m[field]);
+    const locator=op.moves.moveRows?`moveRows[${index}][${field==='target'?11:8}]`:`moves[id=${m.id}].${field}`;
+    add(claim,text(m[field]),'supplement/opgg/moves',locator,m[field]);
   }
   for(const number of [236,259]){
     const item=op.items.items.find(i=>i.id===number);

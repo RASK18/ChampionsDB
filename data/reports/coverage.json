@@ -2,10 +2,10 @@
   "collections": {
     "abilities": {
       "excluded": 0,
-      "fieldsExpected": 860,
-      "fieldsPublished": 860,
-      "inventoried": 215,
-      "recordsPublished": 215
+      "fieldsExpected": 912,
+      "fieldsPublished": 912,
+      "inventoried": 228,
+      "recordsPublished": 228
     },
     "battle-rules": {
       "excluded": 0,
@@ -24,31 +24,31 @@
     "interactions": {
       "associationsAwaitingClassification": 0,
       "excluded": 0,
-      "fieldsExpected": 462,
-      "fieldsPublished": 462,
-      "inventoried": 154,
-      "recordsPublished": 154
+      "fieldsExpected": 474,
+      "fieldsPublished": 474,
+      "inventoried": 158,
+      "recordsPublished": 158
     },
     "items": {
       "excluded": 0,
-      "fieldsExpected": 996,
-      "fieldsPublished": 996,
-      "inventoried": 166,
-      "recordsPublished": 166
+      "fieldsExpected": 1068,
+      "fieldsPublished": 1068,
+      "inventoried": 178,
+      "recordsPublished": 178
     },
     "learnsets": {
-      "excluded": 278,
-      "fieldsExpected": 87892,
-      "fieldsPublished": 87892,
-      "inventoried": 22251,
-      "recordsPublished": 21973
+      "excluded": 291,
+      "fieldsExpected": 95208,
+      "fieldsPublished": 95208,
+      "inventoried": 24093,
+      "recordsPublished": 23802
     },
     "moves": {
-      "excluded": 408,
-      "fieldsExpected": 12288,
-      "fieldsPublished": 12288,
+      "excluded": 398,
+      "fieldsExpected": 12528,
+      "fieldsPublished": 12525,
       "inventoried": 920,
-      "recordsPublished": 512
+      "recordsPublished": 522
     },
     "natures": {
       "excluded": 0,
@@ -59,24 +59,24 @@
     },
     "pokemon": {
       "excluded": 0,
-      "fieldsExpected": 5325,
-      "fieldsPublished": 5325,
-      "inventoried": 355,
-      "recordsPublished": 355
+      "fieldsExpected": 5805,
+      "fieldsPublished": 5805,
+      "inventoried": 387,
+      "recordsPublished": 387
     },
     "regulations": {
       "excluded": 0,
-      "fieldsExpected": 6,
-      "fieldsPublished": 6,
-      "inventoried": 1,
-      "recordsPublished": 1
+      "fieldsExpected": 0,
+      "fieldsPublished": 0,
+      "inventoried": 0,
+      "recordsPublished": 0
     },
     "species": {
       "excluded": 0,
-      "fieldsExpected": 924,
-      "fieldsPublished": 924,
-      "inventoried": 231,
-      "recordsPublished": 231
+      "fieldsExpected": 1016,
+      "fieldsPublished": 1016,
+      "inventoried": 254,
+      "recordsPublished": 254
     },
     "types": {
       "excluded": 0,
@@ -88,11 +88,16 @@
   },
   "complete": false,
   "pendingByReason": {
-    "missing": 36,
+    "current-regulation-needs-sources": 1,
+    "missing": 39,
+    "new-effect-needs-classification": 2,
     "not-fully-structured": 1,
-    "supplemental-review-evidence-changed": 9
+    "not-provided-by-source": 1,
+    "review-evidence-changed": 3,
+    "supplemental-review-evidence-changed": 9,
+    "transformation-needs-interpretation": 3
   },
-  "pendingCount": 46,
+  "pendingCount": 59,
   "scope": "Tablas y textos de champout en el commit capturado, con complementos limitados a los 147 huecos autorizados. No certifica legalidad integral ni cobertura completa de mecánicas.",
   "sourcePolicy": {
     "availability": "Presencia y banderas de las tablas capturadas; no equivale a legalidad en un reglamento ni garantiza que el volcado incorpore el último parche.",
@@ -708,42 +713,6 @@
           "showdown"
         ],
         "scope": "natures/timid/multipliers"
-      },
-      "regulations/m-c/available": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
-      "regulations/m-c/identity": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
-      "regulations/m-c/name": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
-      "regulations/m-c/rules": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
-      "regulations/m-c/validFrom": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
-      },
-      "regulations/m-c/validUntil": {
-        "providers": [
-          "pokemon"
-        ],
-        "scope": "regulations/current"
       },
       "types/bug/effectiveness": {
         "providers": [
