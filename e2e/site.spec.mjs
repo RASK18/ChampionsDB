@@ -187,6 +187,7 @@ test('ficha de combate: efectividad, movimientos y vuelta con filtros y página'
 });
 test('volver de la ficha conserva condiciones y paginación', async ({ page }) => {
   await page.getByRole('button', {name:/Intimidación y cambio/}).click();
+  await expect(page.locator('#confirmed-count')).not.toHaveText(entryCount);
   const count = await page.locator('#confirmed-count').innerText();
   await page.locator('#workspace tbody .name-button').first().click();
   await expect(page.locator('#pokemon-detail-view')).toBeVisible();
