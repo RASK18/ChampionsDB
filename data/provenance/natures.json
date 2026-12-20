@@ -9,7 +9,7 @@
     "natures/adamant/decreased": {
       "value": "spAttack",
       "witnesses": [
-        "27d34bf01f7f6fc3f588d9c5bcc2c6e276bc4512bbd2622a4e2d7063ee5a0779"
+        "c465b379f81bc3b80de48a454c87a6aff9db03c5fd230ac7819c23ba54d9b1bb"
       ]
     },
     "natures/adamant/identity": {
@@ -21,7 +21,7 @@
     "natures/adamant/increased": {
       "value": "attack",
       "witnesses": [
-        "612ed653c29563cab350e035e4649b9a8046e9b9b3588effebe12285ebdd86bc"
+        "5e5a80ade3f6729e494fb6d00b95815b23494326e4866de73f208963feba7962"
       ]
     },
     "natures/adamant/multipliers": {
@@ -30,7 +30,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "7578a41d3b655accd95160ca81b8db97d22f70f0ba8e06e818e52911af4b606c",
+        "e17060c0d64a207ab4ed358ba0329f199fa8c78a5247c04dcd0d5f1624167cef",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -49,7 +49,7 @@
     "natures/bashful/decreased": {
       "value": null,
       "witnesses": [
-        "7b6193d257e03c4ac86dfb86527b1427688f114faa61f40d57a5e11e2a4c37dc"
+        "17061427a5e79c320cd06ada9c67ebded1a9b43cc03e66a5dad4ca8b12da401a"
       ]
     },
     "natures/bashful/identity": {
@@ -61,7 +61,7 @@
     "natures/bashful/increased": {
       "value": null,
       "witnesses": [
-        "315935c365b3af9426e349c702efa719353c8353d27944727fbcd2b74d7a2fae"
+        "eabb878faa9676b348edebb8da10f919c449db5beaecbcc3a3a648c88697c92c"
       ]
     },
     "natures/bashful/multipliers": {
@@ -70,7 +70,7 @@
         "increased": 1
       },
       "witnesses": [
-        "a989c20233814b82e94da0b01fb2a712fd8a0afebc76e01375e1a29cd4461547",
+        "a547809d3a6a2c0cc01a64469be402cef29ab416ba323d6a1afae9e75ee2fb33",
         "83264ff5946d3f2a820e1bad84311189ed223b7802047cbdc3e359d52579db88"
       ]
     },
@@ -89,7 +89,7 @@
     "natures/bold/decreased": {
       "value": "attack",
       "witnesses": [
-        "a7605d5859f7a80cdccabd3929d3c5d74f3f5ad62326636c742939b4bb0e3d2b"
+        "f18cea6455bfeced5613cc37439d377853110fb25324e363630f5fb924bb1ca7"
       ]
     },
     "natures/bold/identity": {
@@ -101,7 +101,7 @@
     "natures/bold/increased": {
       "value": "defense",
       "witnesses": [
-        "8ff9d26702fc21dcc7bc47283cba6701c7bc6ba4337851022b913fcc02f625d1"
+        "2e12748de9a799dd26706759a8321ab838c93e45b55138f720c53c52a4122cb0"
       ]
     },
     "natures/bold/multipliers": {
@@ -110,7 +110,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "ec4704ef65f7ed43b9f3119e8fcb2b019c8791dc5f6d2b7779ac8e451040aadc",
+        "9a0ffe5242a4ce10cda06fb01476db78e5feb9b281a0c77cf01df1c4747e19cd",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -129,7 +129,7 @@
     "natures/brave/decreased": {
       "value": "speed",
       "witnesses": [
-        "058865b7e35d8264a2ccdcc902e2c4d8d030ed91fc2d9298bf2deff851fe018c"
+        "21f31af37625999889a6eb74e42c0c520a7bb1b3c78f35271250cc7f7802b053"
       ]
     },
     "natures/brave/identity": {
@@ -141,7 +141,7 @@
     "natures/brave/increased": {
       "value": "attack",
       "witnesses": [
-        "d4de3da3df22cc6a26c0476b3759f882559d7d61d130af926baf81942a09e488"
+        "9ac04410225faaa9712a2a653ded7954d3ce0f85dde3ed4ad8a342f8591d49c2"
       ]
     },
     "natures/brave/multipliers": {
@@ -150,7 +150,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "97aa0a7cb3e30a3d6f8ab68c9e75eb18f841dc5412115a5e17d6dc4871bf731d",
+        "1344f19b1fafa2e3cf57d624c7f80e8716f6170724fa52a9db58857aadd9f8d9",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -169,7 +169,7 @@
     "natures/calm/decreased": {
       "value": "attack",
       "witnesses": [
-        "1a6bb6ed206df1fa266a261dc73725d0889cffec25144b1daceba04a8d5401fc"
+        "23742f72b85d88973ebed6e31caf0362518f970ce983606859389005e508fa80"
       ]
     },
     "natures/calm/identity": {
@@ -181,7 +181,7 @@
     "natures/calm/increased": {
       "value": "spDefense",
       "witnesses": [
-        "4736986ff1f4bf241b5dc7b9582cf70fb89f66a46520a0c9868d637a5663dd7e"
+        "9330a35192db733633f273480358c059d336df1c27f09dd685cee6063273a0cf"
       ]
     },
     "natures/calm/multipliers": {
@@ -190,7 +190,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "d90a9d317349933e2feba0e8463c2644b137805e7211f869f77cef3d13a1feb8",
+        "8ac1d5ef8dd3926c9c01ea37cb35d9fa3eea5a1044f13d13367125eb36f51d94",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -209,7 +209,7 @@
     "natures/careful/decreased": {
       "value": "spAttack",
       "witnesses": [
-        "f1258d59778fa60fc2c5b1f430ed08115310c38b7b7717e549a3a78b50bb4cfe"
+        "72e5f1237ea34ceff67a4ed6d7e259391b3bcfa347baae7873cfcf2a7afe4ce4"
       ]
     },
     "natures/careful/identity": {
@@ -221,7 +221,7 @@
     "natures/careful/increased": {
       "value": "spDefense",
       "witnesses": [
-        "204b6ce12d6a35ec3db1732f226b601f20fa72033ec95925b29c5964be3083b8"
+        "e42fb90cf0219cc130021d2d30e1ceffbfbaabbff5f08b0ec336296208ede043"
       ]
     },
     "natures/careful/multipliers": {
@@ -230,7 +230,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "856675d4fd8b6bcdf94208e062863dadf46ff0fc6b668768c74445cff719213c",
+        "6afcf14fc4b4fcd922eff436c0b8659921007998dcfe6bdb5e50b2485018025c",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -249,7 +249,7 @@
     "natures/docile/decreased": {
       "value": null,
       "witnesses": [
-        "92e873059d77e6f4ea4493b926d2e2a8d15355cdc0777b299bf67833988c4fb4"
+        "17e1a0755dcbf782f7805a85166037f9da4b1ea9e7a102204dcdea55e7212509"
       ]
     },
     "natures/docile/identity": {
@@ -261,7 +261,7 @@
     "natures/docile/increased": {
       "value": null,
       "witnesses": [
-        "6c75c8fd7ac56541a5ee31e841d67886d06a89a0ec428c2c602f92344a48234d"
+        "7b9c28b6b419d477dc605a421610980e8afdbcfbe41d95f625ba781fb6290f6a"
       ]
     },
     "natures/docile/multipliers": {
@@ -270,7 +270,7 @@
         "increased": 1
       },
       "witnesses": [
-        "adfdcac10ed0b5d8983795be465333496d78189232c5e3ecc46f1cd475632f21",
+        "87848b4ad408b6fa18fc493daf52bedb6287443f1421d69cbfcb5d91ead859fd",
         "83264ff5946d3f2a820e1bad84311189ed223b7802047cbdc3e359d52579db88"
       ]
     },
@@ -289,7 +289,7 @@
     "natures/gentle/decreased": {
       "value": "defense",
       "witnesses": [
-        "618e2d73345e9f29105c59cde0cdd059d5eed8e97abb489c689686d383f5cf7d"
+        "cdb8eeb40640ce136b9f825a56e15326df38f23e440769d1843ab7c92e69e7e8"
       ]
     },
     "natures/gentle/identity": {
@@ -301,7 +301,7 @@
     "natures/gentle/increased": {
       "value": "spDefense",
       "witnesses": [
-        "273668b261bd1f90ef8087bbd0b5443447a82831db6c6dd3e51c3cf472106475"
+        "b170f733c4be245859daf210341f4424945b789960b408e2752ca375f77e92f1"
       ]
     },
     "natures/gentle/multipliers": {
@@ -310,7 +310,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "0b4927b598fa288a0e8c8a189404de404c2c38285447d9ae983053e619c0115a",
+        "50916b187f0752caf7fc04ec6f881861c2ac2af9b06276cc4322380a71457843",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -329,7 +329,7 @@
     "natures/hardy/decreased": {
       "value": null,
       "witnesses": [
-        "c3f18bb3d3eb9c081b51238393d6e70143de2755433888a3bb30e8dc1d2fd0b9"
+        "934aa6f8ffcb70cc5af12eb498036d3e67a314e7503c3e1434b30f67674152a3"
       ]
     },
     "natures/hardy/identity": {
@@ -341,7 +341,7 @@
     "natures/hardy/increased": {
       "value": null,
       "witnesses": [
-        "bc3681398beb6a579dadd82d7a5cfa1079f15e68fe968ab90bba0bcc3bee18b0"
+        "9811c3dde4b4aee4194990534c376e390175101c87aa635d26aba360c0ab17e4"
       ]
     },
     "natures/hardy/multipliers": {
@@ -350,7 +350,7 @@
         "increased": 1
       },
       "witnesses": [
-        "9b669fe2a0164aa49e56eabba580cf5e6f1e9f08b2db22a385378db17302aa42",
+        "73a2a4250a3cc7f511522b480dca7336b415e8f5ee100e936afdb16f59981cf5",
         "83264ff5946d3f2a820e1bad84311189ed223b7802047cbdc3e359d52579db88"
       ]
     },
@@ -369,7 +369,7 @@
     "natures/hasty/decreased": {
       "value": "defense",
       "witnesses": [
-        "c2908e8b58c9135950cc5b7a46687c67a5a70868ed102aa2781e2f15e8646588"
+        "6e483191c4d985bf2c9910adf1640a2e25b7099bb29d8f02a7395a2cc993f364"
       ]
     },
     "natures/hasty/identity": {
@@ -381,7 +381,7 @@
     "natures/hasty/increased": {
       "value": "speed",
       "witnesses": [
-        "35730fe6949dab6db447c532c4ee8109f3b128bd2ec233519945b3a0d26f628a"
+        "d46ed90f09749915d7f4549d6a39c5736da83b69ac6c76a2a48a81964ff45122"
       ]
     },
     "natures/hasty/multipliers": {
@@ -390,7 +390,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "72df2c3160f568d15f705cc1d725b4798d54404137e090bc6d0480523b02c796",
+        "384530f660ca6e582fcbe6cf302b08aa1e225ae343610af89fc76f9387f1806b",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -409,7 +409,7 @@
     "natures/impish/decreased": {
       "value": "spAttack",
       "witnesses": [
-        "c1fe9a003de9029d96139150fb1d5abdbda91d2d55c4cbf4915eb30cf53a88cf"
+        "700126fbdd0769e7f08b2023df10ed3c39cf225b06548975f750727a870a4930"
       ]
     },
     "natures/impish/identity": {
@@ -421,7 +421,7 @@
     "natures/impish/increased": {
       "value": "defense",
       "witnesses": [
-        "ab275a3e36dbebe2297ff3786f515c72a8995e1ce28e7f4d8938197be0cd8dbf"
+        "de2815bb6e12f80a4eee9e92a07e2b3f312ae3caf604577d8f4e6830a82740bc"
       ]
     },
     "natures/impish/multipliers": {
@@ -430,7 +430,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "2c2ebab65725169e3382068ade36c7d496a77470c30895b2e91e24caeb4453a8",
+        "0bf17398b4a4ed9b6c514533e69ab35f4ba650beaada47e035daaf99e2048e3b",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -449,7 +449,7 @@
     "natures/jolly/decreased": {
       "value": "spAttack",
       "witnesses": [
-        "395789f8fdf3797c8ab7b89105278cd1565f3cfbcade5dee31fae938e78ef9de"
+        "ed097d478d667e3bf0c3ff7d495f3b780e7123e5a4fcf8ac6e3f59641872a4ac"
       ]
     },
     "natures/jolly/identity": {
@@ -461,7 +461,7 @@
     "natures/jolly/increased": {
       "value": "speed",
       "witnesses": [
-        "f0446eeefafec7f40c82977048319184653e791608106d9d77f76af5d46f074a"
+        "089fda818acec7757afecaa8d73147fd48280ca1ab2b09ce556990017565692c"
       ]
     },
     "natures/jolly/multipliers": {
@@ -470,7 +470,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "2b24c28e9b8bfce5078fa964ee5349b3b07bd9fe2b797d7802270d66c8d7378d",
+        "16d1b4d2966de3d681acc261390f022e2d516e6f8d28672027e5f31e6226c18a",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -489,7 +489,7 @@
     "natures/lax/decreased": {
       "value": "spDefense",
       "witnesses": [
-        "d39c03ee8c6b3d9fd4e8988e9192d095f9b4e80625e4f1271f8ab7ac0bd67f6f"
+        "6395151abee54f039af715acdf83bfad927cf4a7dec0a6d096d8b7dea121f4dc"
       ]
     },
     "natures/lax/identity": {
@@ -501,7 +501,7 @@
     "natures/lax/increased": {
       "value": "defense",
       "witnesses": [
-        "a2b4e02e7c4ab9e4bf28bd25836c75e364d7ca7271ca98dbe50a4581fb3052b4"
+        "0bab4b953423961d327573c6d5617502aeb2151715f5ec439871ce043135f14b"
       ]
     },
     "natures/lax/multipliers": {
@@ -510,7 +510,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "eefb18919da47dbc70a83950e746f78f9212238e58c81d25f653700243d4e903",
+        "264706d4db1de236f557288f2b30331260880a3b8fe4b5411e17b4db4057f46c",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -529,7 +529,7 @@
     "natures/lonely/decreased": {
       "value": "defense",
       "witnesses": [
-        "429883a7d4421db0fb0be12b061b1010bd4ee193b8767c87a946ecf1bb5c2209"
+        "ce25339066f2b2d24cba983d8ca5d99af1e0f1fce245c18904593b8547180335"
       ]
     },
     "natures/lonely/identity": {
@@ -541,7 +541,7 @@
     "natures/lonely/increased": {
       "value": "attack",
       "witnesses": [
-        "1d2befad55d05fd52e60d793132f14eeaf4fc212d35dc88f13efacb3baa3cec0"
+        "b7de493f93a5996abc8b422d9f99ed2f27ca80631c53ffefe72d6d14eefc7de1"
       ]
     },
     "natures/lonely/multipliers": {
@@ -550,7 +550,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "99117d9cd567a673f329c11e34a2dbf464dbe2cacb7801d9e8a1110f7a17c15a",
+        "08636df38a2fd7eed52e724ef3f3af535ebe32e3ef934532c21d32df975d1e7e",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -569,7 +569,7 @@
     "natures/mild/decreased": {
       "value": "defense",
       "witnesses": [
-        "7c7f57056a8485e7b87b07a6af6e3abe7e0a45b42e3ad70d37b292ad6b451d61"
+        "c12405af23533302394f968fc356bb47317e6dfc96673c8182d30a823b738699"
       ]
     },
     "natures/mild/identity": {
@@ -581,7 +581,7 @@
     "natures/mild/increased": {
       "value": "spAttack",
       "witnesses": [
-        "bec266591d18f5db40437ebbf7ef2a8add8a4e2614b062b1aba83c354ab947e9"
+        "dc705f5e75a04d89d8b1c7435d4fd26ec3b5ceaacda74b8cc25cfedb09c4af7d"
       ]
     },
     "natures/mild/multipliers": {
@@ -590,7 +590,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "3ed4ecd6dde2f835a87a3bdf11a4b6f746e8b3fdfe0cebd16402765fdb16cfe1",
+        "2769612988f85940f4b9d184871e25091ec5a7f917e928c23d20ab68f397b354",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -609,7 +609,7 @@
     "natures/modest/decreased": {
       "value": "attack",
       "witnesses": [
-        "a0e8c13d7a8425267a66d02e860aa0cc6a9f7b3b96b6a9ee2590abf4e68d14c4"
+        "7b4aee00734e041c40fdbb1819fea44e81e8e0952f6073b8fdc41905c86c0982"
       ]
     },
     "natures/modest/identity": {
@@ -621,7 +621,7 @@
     "natures/modest/increased": {
       "value": "spAttack",
       "witnesses": [
-        "f2fde78ee6f0665a17ad1271db4b21c12a5f97db87c6c94b3739eb08d7b36b8e"
+        "524c30acf3c34024054be3e01b0d6ffa41673c7b8931e53d4eed86e86afe0b0a"
       ]
     },
     "natures/modest/multipliers": {
@@ -630,7 +630,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "4e428dbbecf99d12b3d8895ed65c687dac32b8754abc989fe1c1049a1b77fbb5",
+        "874566cf459ed020421979258cfb6e883640413cf0e2489b33551068a8e7a91f",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -649,7 +649,7 @@
     "natures/naive/decreased": {
       "value": "spDefense",
       "witnesses": [
-        "92928a49d44f611d402ab1413557fc7dc9cd126ef31402001c57e84a16c76ee2"
+        "bde3792177a346397e36d9ebf2a7bb6e8de3562250faf6d1869fc143c7fc51b6"
       ]
     },
     "natures/naive/identity": {
@@ -661,7 +661,7 @@
     "natures/naive/increased": {
       "value": "speed",
       "witnesses": [
-        "8d2e8a9f4e4a60e9da3e87c417c105c2be205b8df7941f0fd2cf7264b73afb9a"
+        "594e951ad98d3a77cbb76103e87a31db03fc5c0c1cd0c4982a36d9f3be82c24f"
       ]
     },
     "natures/naive/multipliers": {
@@ -670,7 +670,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "d3aef0e2d57cd2476b2f0293c64558dc5cb5193efdd65e0e38f38334fa06d9ca",
+        "afc5ab02397fed8f5d49f49321700a99249f0b5510db9a229068c8b8b9f0234d",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -689,7 +689,7 @@
     "natures/naughty/decreased": {
       "value": "spDefense",
       "witnesses": [
-        "b2fb48c6e888288db846e4c1075c4fa43244e8db01bb0476d3a865045e2ed588"
+        "54391c1876c3f66625e102606643474fd1eca5d8f5e1eb5d68b030d5db6a3338"
       ]
     },
     "natures/naughty/identity": {
@@ -701,7 +701,7 @@
     "natures/naughty/increased": {
       "value": "attack",
       "witnesses": [
-        "e738710cf0a9f8ab52fe81e56055ee1607f05ebad5992d51546f5fcc236aacfd"
+        "e85e0b00ceccad4902071dd30f839f096123ff4f204819c6942d1a810f0d2fce"
       ]
     },
     "natures/naughty/multipliers": {
@@ -710,7 +710,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "468015b907b02c8314ab61081b912ce6c1526a1a0186c8b38cacc207716f4e77",
+        "8ec061b8fb633382302ad24952d0963dfafc98c31c2aafaa1a5a18fbb1c96663",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -729,7 +729,7 @@
     "natures/quiet/decreased": {
       "value": "speed",
       "witnesses": [
-        "efe9d65df07a8719137d14aa81c78f5d000567488f1bdd8f74382c98ade2c89d"
+        "77ef5402667ad58b31f2cf2c4873ba10c4722fbb08128eac4352881c8a59de74"
       ]
     },
     "natures/quiet/identity": {
@@ -741,7 +741,7 @@
     "natures/quiet/increased": {
       "value": "spAttack",
       "witnesses": [
-        "35143a18ad21c1f2d88ce3b8f34a2eef1b01de211f41d2a59d3cf628d43f68eb"
+        "dc7fb7be93d806049e7d63bc9e227733982711fe978b9823f650318cc89d035e"
       ]
     },
     "natures/quiet/multipliers": {
@@ -750,7 +750,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "a77506ee6aa193be9115fb24b90847c4233edfac4e03d0f3c8d0e0b675b66aa0",
+        "1030195fe1dd4f92b85cae1f648c1390034854b41aca8325c6475ede2ea91ef1",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -769,7 +769,7 @@
     "natures/quirky/decreased": {
       "value": null,
       "witnesses": [
-        "eae10cfa2cfe16e347583e8ba76ebb61fe5d3ae3d5b4be100760af1dc48f18bf"
+        "c6cbb302604e7b83c46d1b9714ab17b203adf883cf5720ea38d9fea8e7421ab9"
       ]
     },
     "natures/quirky/identity": {
@@ -781,7 +781,7 @@
     "natures/quirky/increased": {
       "value": null,
       "witnesses": [
-        "7648062ea4e0a92f0fc6dcf4190323ed60902014792781464ed3640c6efb6bcc"
+        "b92ba41c9ef57cf5e6bb8b30f78f67a1fa4e64143635ececd24c1f9b2456a51c"
       ]
     },
     "natures/quirky/multipliers": {
@@ -790,7 +790,7 @@
         "increased": 1
       },
       "witnesses": [
-        "012a727c0d973bb3e8ac323190b4b582ea70c4b5b4ab4fd5ab2c0e11da4aba40",
+        "d447edece15a9e00e50f258a1778c08aa11a74b8066d3887db563714504c1759",
         "83264ff5946d3f2a820e1bad84311189ed223b7802047cbdc3e359d52579db88"
       ]
     },
@@ -809,7 +809,7 @@
     "natures/rash/decreased": {
       "value": "spDefense",
       "witnesses": [
-        "d82c106a09deec17b1438e1bd6d451b53661f66e23f7d7768ec5b9a55faa8c51"
+        "647603bae1ebdb0af5d1777d8adabc5d97aab4d2b90d8ccfc568d5f5390a2a0b"
       ]
     },
     "natures/rash/identity": {
@@ -821,7 +821,7 @@
     "natures/rash/increased": {
       "value": "spAttack",
       "witnesses": [
-        "e4d58c24dcd695115b96bcef28b696990c1637f6aebacd00e04acd996a579459"
+        "cc91111b99be422a819baa1c159d213c6f150eed0bd4191928736e547b983af3"
       ]
     },
     "natures/rash/multipliers": {
@@ -830,7 +830,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "347b83c4d96c13a56a55b3ba20cee6119bb43d426807117728b06bbdcf078085",
+        "863ac35f2282d8bbef4ddc09c27d36e88bfaa07d5515e77fb89d6e92e3012e0f",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -849,7 +849,7 @@
     "natures/relaxed/decreased": {
       "value": "speed",
       "witnesses": [
-        "e6a897a91b65b886df9bef8dbf0006549195c7f3ee8eba2c2bcd9b0a13432833"
+        "e88b75e82126b2d9c7cdf31f8d5c5c95718633a20540ed9e5c89b3f4b187e7fb"
       ]
     },
     "natures/relaxed/identity": {
@@ -861,7 +861,7 @@
     "natures/relaxed/increased": {
       "value": "defense",
       "witnesses": [
-        "4de0f9164373c774aaf934beefc30aa56eff4cfa71023f7a271ecacc346b75fc"
+        "fa1843e7bed49e535af7834a25feb3e3454d784ea101745feea75b7028691833"
       ]
     },
     "natures/relaxed/multipliers": {
@@ -870,7 +870,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "e61b4fd9722a0687e43b7e41863992fb67c464afe7187c8aabc7a76b52634153",
+        "fcc621998ef044550c2d8989a74db086c6e09e0f5ebac1b8d5206122b69e4a09",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -889,7 +889,7 @@
     "natures/sassy/decreased": {
       "value": "speed",
       "witnesses": [
-        "ce9b8c8cccfb1b3e12f1063b3426ef5d870af39a319942f06e6e31327527a111"
+        "1a6723f9d50a884ef958c5fb04516eeb42a63245cf7ea57dc0bcc63060c03abd"
       ]
     },
     "natures/sassy/identity": {
@@ -901,7 +901,7 @@
     "natures/sassy/increased": {
       "value": "spDefense",
       "witnesses": [
-        "50d81e08781c6c4d0e6a419594f424c6f5335b3bffc3b47cb6bbdab2f7b2dca0"
+        "5798f28af175905874f54342d4d19a42901a7fe97d632a3f37b578548b9ca567"
       ]
     },
     "natures/sassy/multipliers": {
@@ -910,7 +910,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "0cba8d4a22853bfe1de90b19f52343e04cb39cd07fd7701e18dbf216de221d15",
+        "8a44c2bee5e79de4763a9a6ce27b349d916f0009fd4a83d72b90885ab8896bfa",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -929,7 +929,7 @@
     "natures/serious/decreased": {
       "value": null,
       "witnesses": [
-        "ed986136354925cf08316d279de5d9dd556a30bbd6ff747db14b0d35cea0bebf"
+        "3aeaa5503fb9f47af3a9de3fb38f0a0d7c8fa928a891624dcba7da683577f980"
       ]
     },
     "natures/serious/identity": {
@@ -941,7 +941,7 @@
     "natures/serious/increased": {
       "value": null,
       "witnesses": [
-        "58445beaf7a8d32fa45366285947c0c055c2855d65892f780654d6ae6cd6ba37"
+        "571931ab8932524408e3ba0592ac03545ae5f288882b145ab82b359b20d3ba81"
       ]
     },
     "natures/serious/multipliers": {
@@ -950,7 +950,7 @@
         "increased": 1
       },
       "witnesses": [
-        "e7030cb11f6921ae8b526e04dce63c91a8ca5ab0da7fa86b8c87eda949f630b7",
+        "6afb5f7e1e1320598815840a5b712fadbac10f5c17b0b7aeb243ee9960381003",
         "83264ff5946d3f2a820e1bad84311189ed223b7802047cbdc3e359d52579db88"
       ]
     },
@@ -969,7 +969,7 @@
     "natures/timid/decreased": {
       "value": "attack",
       "witnesses": [
-        "eb7e96145b4d1c8ce176fb966f4f1f23608d6b289d4be81e4d56e181ff7c3f4b"
+        "b4c0fc9a4ab8ce6c98ce3eb3caba89f19d1abf542e469e393c0206e915672cc3"
       ]
     },
     "natures/timid/identity": {
@@ -981,7 +981,7 @@
     "natures/timid/increased": {
       "value": "speed",
       "witnesses": [
-        "34cffa204807c2cbbd3f5bb8b727843564a51c20ee495aecfa3dbafb144438af"
+        "fd7f342e385da08e7461a574c9f086d417a31d14ac377b17c92360e1763535f3"
       ]
     },
     "natures/timid/multipliers": {
@@ -990,7 +990,7 @@
         "increased": 1.1
       },
       "witnesses": [
-        "af7ee8b29ae394ff4c59deee61b10d02ad355c2511548dea69b2b9aab4e03cf5",
+        "fb113aee1bf3722fe2b6f9771fd94c2943e24c6c3a2c7760ea3a074fc063b8ef",
         "fd5a54b496cc10790d5fbec8943cd91240cbb8a508a369cc9c6cbaefca9d602b"
       ]
     },
@@ -1002,64 +1002,55 @@
     }
   },
   "observations": {
-    "012a727c0d973bb3e8ac323190b4b582ea70c4b5b4ab4fd5ab2c0e11da4aba40": {
+    "08636df38a2fd7eed52e724ef3f3af535ebe32e3ef934532c21d32df975d1e7e": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=quirky]",
-      "observed": {
-        "decreased": null,
-        "id": 24,
-        "increased": null,
-        "key": "quirky",
-        "name": "Rara"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 1,
-        "increased": 1
-      }
-    },
-    "058865b7e35d8264a2ccdcc902e2c4d8d030ed91fc2d9298bf2deff851fe018c": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=brave].decreased",
-      "observed": "speed",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "speed"
-    },
-    "0b4927b598fa288a0e8c8a189404de404c2c38285447d9ae983053e619c0115a": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=gentle]",
+      "locator": "natures[key=lonely]",
       "observed": {
         "decreased": "defense",
-        "id": 21,
-        "increased": "spDefense",
-        "key": "gentle",
-        "name": "Amable"
+        "id": 1,
+        "increased": "attack",
+        "key": "lonely",
+        "name": "Huraña"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
         "decreased": 0.9,
         "increased": 1.1
       }
     },
-    "0cba8d4a22853bfe1de90b19f52343e04cb39cd07fd7701e18dbf216de221d15": {
+    "089fda818acec7757afecaa8d73147fd48280ca1ab2b09ce556990017565692c": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=sassy]",
+      "locator": "natures[key=jolly].increased",
+      "observed": "speed",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "speed"
+    },
+    "0bab4b953423961d327573c6d5617502aeb2151715f5ec439871ce043135f14b": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=lax].increased",
+      "observed": "defense",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "defense"
+    },
+    "0bf17398b4a4ed9b6c514533e69ab35f4ba650beaada47e035daaf99e2048e3b": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=impish]",
       "observed": {
-        "decreased": "speed",
-        "id": 22,
-        "increased": "spDefense",
-        "key": "sassy",
-        "name": "Grosera"
+        "decreased": "spAttack",
+        "id": 8,
+        "increased": "defense",
+        "key": "impish",
+        "name": "Agitada"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
         "decreased": 0.9,
         "increased": 1.1
@@ -1074,6 +1065,42 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Cauta"
     },
+    "1030195fe1dd4f92b85cae1f648c1390034854b41aca8325c6475ede2ea91ef1": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=quiet]",
+      "observed": {
+        "decreased": "speed",
+        "id": 17,
+        "increased": "spAttack",
+        "key": "quiet",
+        "name": "Mansa"
+      },
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 0.9,
+        "increased": 1.1
+      }
+    },
+    "1344f19b1fafa2e3cf57d624c7f80e8716f6170724fa52a9db58857aadd9f8d9": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=brave]",
+      "observed": {
+        "decreased": "speed",
+        "id": 2,
+        "increased": "attack",
+        "key": "brave",
+        "name": "Audaz"
+      },
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 0.9,
+        "increased": 1.1
+      }
+    },
     "15f2b3a3fa76ee141850fa1516a38fd87dd7b46dd0645ac22e470ab8cd2eb60f": {
       "context": "champions-champout-capture",
       "document": "champout/esp/seikaku",
@@ -1083,79 +1110,7 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "1a6bb6ed206df1fa266a261dc73725d0889cffec25144b1daceba04a8d5401fc": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=calm].decreased",
-      "observed": "attack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "attack"
-    },
-    "1c2f56af6280be985d911bbe6fa81c98a68d9eb2702763aaeefb027db1b4c3f4": {
-      "context": "champions-champout-capture",
-      "document": "champout/esp/seikaku",
-      "locator": "SEIKAKU_004",
-      "observed": true,
-      "provider": "champout",
-      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
-      "value": true
-    },
-    "1d2befad55d05fd52e60d793132f14eeaf4fc212d35dc88f13efacb3baa3cec0": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=lonely].increased",
-      "observed": "attack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "attack"
-    },
-    "1fca165d87beb791346137c096133efe303a0bb10bab14ac00c0424b8b9f605e": {
-      "context": "champions-champout-capture",
-      "document": "champout/esp/seikaku",
-      "locator": "SEIKAKU_012",
-      "observed": true,
-      "provider": "champout",
-      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
-      "value": true
-    },
-    "204b6ce12d6a35ec3db1732f226b601f20fa72033ec95925b29c5964be3083b8": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=careful].increased",
-      "observed": "spDefense",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spDefense"
-    },
-    "23ec32ceb03c478acd5c97c6ff8ca2d56c2c2967867080db57363dc8943b8162": {
-      "context": "champions-champout-capture",
-      "document": "champout/esp/seikaku",
-      "locator": "SEIKAKU_021",
-      "observed": true,
-      "provider": "champout",
-      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
-      "value": true
-    },
-    "273668b261bd1f90ef8087bbd0b5443447a82831db6c6dd3e51c3cf472106475": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=gentle].increased",
-      "observed": "spDefense",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spDefense"
-    },
-    "27d34bf01f7f6fc3f588d9c5bcc2c6e276bc4512bbd2622a4e2d7063ee5a0779": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=adamant].decreased",
-      "observed": "spAttack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spAttack"
-    },
-    "2b24c28e9b8bfce5078fa964ee5349b3b07bd9fe2b797d7802270d66c8d7378d": {
+    "16d1b4d2966de3d681acc261390f022e2d516e6f8d28672027e5f31e6226c18a": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
       "locator": "natures[key=jolly]",
@@ -1167,29 +1122,128 @@
         "name": "Alegre"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
         "decreased": 0.9,
         "increased": 1.1
       }
     },
-    "2c2ebab65725169e3382068ade36c7d496a77470c30895b2e91e24caeb4453a8": {
+    "17061427a5e79c320cd06ada9c67ebded1a9b43cc03e66a5dad4ca8b12da401a": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=impish]",
+      "locator": "natures[key=bashful].decreased",
+      "observed": null,
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": null
+    },
+    "17e1a0755dcbf782f7805a85166037f9da4b1ea9e7a102204dcdea55e7212509": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=docile].decreased",
+      "observed": null,
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": null
+    },
+    "1a6723f9d50a884ef958c5fb04516eeb42a63245cf7ea57dc0bcc63060c03abd": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=sassy].decreased",
+      "observed": "speed",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "speed"
+    },
+    "1c2f56af6280be985d911bbe6fa81c98a68d9eb2702763aaeefb027db1b4c3f4": {
+      "context": "champions-champout-capture",
+      "document": "champout/esp/seikaku",
+      "locator": "SEIKAKU_004",
+      "observed": true,
+      "provider": "champout",
+      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
+      "value": true
+    },
+    "1fca165d87beb791346137c096133efe303a0bb10bab14ac00c0424b8b9f605e": {
+      "context": "champions-champout-capture",
+      "document": "champout/esp/seikaku",
+      "locator": "SEIKAKU_012",
+      "observed": true,
+      "provider": "champout",
+      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
+      "value": true
+    },
+    "21f31af37625999889a6eb74e42c0c520a7bb1b3c78f35271250cc7f7802b053": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=brave].decreased",
+      "observed": "speed",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "speed"
+    },
+    "23742f72b85d88973ebed6e31caf0362518f970ce983606859389005e508fa80": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=calm].decreased",
+      "observed": "attack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "attack"
+    },
+    "23ec32ceb03c478acd5c97c6ff8ca2d56c2c2967867080db57363dc8943b8162": {
+      "context": "champions-champout-capture",
+      "document": "champout/esp/seikaku",
+      "locator": "SEIKAKU_021",
+      "observed": true,
+      "provider": "champout",
+      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
+      "value": true
+    },
+    "264706d4db1de236f557288f2b30331260880a3b8fe4b5411e17b4db4057f46c": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=lax]",
       "observed": {
-        "decreased": "spAttack",
-        "id": 8,
+        "decreased": "spDefense",
+        "id": 9,
         "increased": "defense",
-        "key": "impish",
-        "name": "Agitada"
+        "key": "lax",
+        "name": "Floja"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
         "decreased": 0.9,
         "increased": 1.1
       }
+    },
+    "2769612988f85940f4b9d184871e25091ec5a7f917e928c23d20ab68f397b354": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=mild]",
+      "observed": {
+        "decreased": "defense",
+        "id": 16,
+        "increased": "spAttack",
+        "key": "mild",
+        "name": "Afable"
+      },
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 0.9,
+        "increased": 1.1
+      }
+    },
+    "2e12748de9a799dd26706759a8321ab838c93e45b55138f720c53c52a4122cb0": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=bold].increased",
+      "observed": "defense",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "defense"
     },
     "30d9b41ac70ec24759dba46f7ec936df75dd42c4e05e6eeec16b5c134679c792": {
       "context": "champions-champout-capture",
@@ -1199,60 +1253,6 @@
       "provider": "champout",
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Grosera"
-    },
-    "315935c365b3af9426e349c702efa719353c8353d27944727fbcd2b74d7a2fae": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=bashful].increased",
-      "observed": null,
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": null
-    },
-    "347b83c4d96c13a56a55b3ba20cee6119bb43d426807117728b06bbdcf078085": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=rash]",
-      "observed": {
-        "decreased": "spDefense",
-        "id": 19,
-        "increased": "spAttack",
-        "key": "rash",
-        "name": "Alocada"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 0.9,
-        "increased": 1.1
-      }
-    },
-    "34cffa204807c2cbbd3f5bb8b727843564a51c20ee495aecfa3dbafb144438af": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=timid].increased",
-      "observed": "speed",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "speed"
-    },
-    "35143a18ad21c1f2d88ce3b8f34a2eef1b01de211f41d2a59d3cf628d43f68eb": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=quiet].increased",
-      "observed": "spAttack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spAttack"
-    },
-    "35730fe6949dab6db447c532c4ee8109f3b128bd2ec233519945b3a0d26f628a": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=hasty].increased",
-      "observed": "speed",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "speed"
     },
     "371403b3696c619f2f01450fbc1e0c0a9b70ed2fab59c0f4835bd3f5f203305b": {
       "context": "champions-champout-capture",
@@ -1272,32 +1272,32 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "395789f8fdf3797c8ab7b89105278cd1565f3cfbcade5dee31fae938e78ef9de": {
+    "384530f660ca6e582fcbe6cf302b08aa1e225ae343610af89fc76f9387f1806b": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=jolly].decreased",
-      "observed": "spAttack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spAttack"
-    },
-    "3ed4ecd6dde2f835a87a3bdf11a4b6f746e8b3fdfe0cebd16402765fdb16cfe1": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=mild]",
+      "locator": "natures[key=hasty]",
       "observed": {
         "decreased": "defense",
-        "id": 16,
-        "increased": "spAttack",
-        "key": "mild",
-        "name": "Afable"
+        "id": 11,
+        "increased": "speed",
+        "key": "hasty",
+        "name": "Activa"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
         "decreased": 0.9,
         "increased": 1.1
       }
+    },
+    "3aeaa5503fb9f47af3a9de3fb38f0a0d7c8fa928a891624dcba7da683577f980": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=serious].decreased",
+      "observed": null,
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": null
     },
     "41e5c1b26f5d53cb32d602bb68e0b15cc3510dcb7260e9fb12878db78cb540ba": {
       "context": "champions-champout-capture",
@@ -1308,42 +1308,6 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Seria"
     },
-    "429883a7d4421db0fb0be12b061b1010bd4ee193b8767c87a946ecf1bb5c2209": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=lonely].decreased",
-      "observed": "defense",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "defense"
-    },
-    "468015b907b02c8314ab61081b912ce6c1526a1a0186c8b38cacc207716f4e77": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=naughty]",
-      "observed": {
-        "decreased": "spDefense",
-        "id": 4,
-        "increased": "attack",
-        "key": "naughty",
-        "name": "Pícara"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 0.9,
-        "increased": 1.1
-      }
-    },
-    "4736986ff1f4bf241b5dc7b9582cf70fb89f66a46520a0c9868d637a5663dd7e": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=calm].increased",
-      "observed": "spDefense",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spDefense"
-    },
     "48b6a64dcd2e7b000522de727d8441f6d3cc023f125dd998b47bbb7117678380": {
       "context": "champions-champout-capture",
       "document": "champout/esp/seikaku",
@@ -1353,41 +1317,32 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "4de0f9164373c774aaf934beefc30aa56eff4cfa71023f7a271ecacc346b75fc": {
+    "50916b187f0752caf7fc04ec6f881861c2ac2af9b06276cc4322380a71457843": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=relaxed].increased",
-      "observed": "defense",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "defense"
-    },
-    "4e428dbbecf99d12b3d8895ed65c687dac32b8754abc989fe1c1049a1b77fbb5": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=modest]",
+      "locator": "natures[key=gentle]",
       "observed": {
-        "decreased": "attack",
-        "id": 15,
-        "increased": "spAttack",
-        "key": "modest",
-        "name": "Modesta"
+        "decreased": "defense",
+        "id": 21,
+        "increased": "spDefense",
+        "key": "gentle",
+        "name": "Amable"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
         "decreased": 0.9,
         "increased": 1.1
       }
     },
-    "50d81e08781c6c4d0e6a419594f424c6f5335b3bffc3b47cb6bbdab2f7b2dca0": {
+    "524c30acf3c34024054be3e01b0d6ffa41673c7b8931e53d4eed86e86afe0b0a": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=sassy].increased",
-      "observed": "spDefense",
+      "locator": "natures[key=modest].increased",
+      "observed": "spAttack",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spDefense"
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spAttack"
     },
     "54247ef661a3b33ff9bf178d89098fee957b18b06bdef948155d6c13d45e79f7": {
       "context": "champions-champout-capture",
@@ -1397,6 +1352,15 @@
       "provider": "champout",
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Mansa"
+    },
+    "54391c1876c3f66625e102606643474fd1eca5d8f5e1eb5d68b030d5db6a3338": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=naughty].decreased",
+      "observed": "spDefense",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spDefense"
     },
     "54494b78aea94d70e250c83a72862c92db4b07ecb23046e7d7738a5e0954ac2c": {
       "context": "champions-champout-capture",
@@ -1416,6 +1380,15 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
+    "571931ab8932524408e3ba0592ac03545ae5f288882b145ab82b359b20d3ba81": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=serious].increased",
+      "observed": null,
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": null
+    },
     "572ef5ce327eb42673fa87c9d293c78226395e29e7ccdc224925c8658e88199d": {
       "context": "champions-champout-capture",
       "document": "champout/esp/seikaku",
@@ -1434,14 +1407,32 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "58445beaf7a8d32fa45366285947c0c055c2855d65892f780654d6ae6cd6ba37": {
+    "5798f28af175905874f54342d4d19a42901a7fe97d632a3f37b578548b9ca567": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=serious].increased",
-      "observed": null,
+      "locator": "natures[key=sassy].increased",
+      "observed": "spDefense",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": null
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spDefense"
+    },
+    "594e951ad98d3a77cbb76103e87a31db03fc5c0c1cd0c4982a36d9f3be82c24f": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=naive].increased",
+      "observed": "speed",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "speed"
+    },
+    "5e5a80ade3f6729e494fb6d00b95815b23494326e4866de73f208963feba7962": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=adamant].increased",
+      "observed": "attack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "attack"
     },
     "606a69a00a88fda71a3cf584305a143e653677d86dd58f3450496f9b743b2a09": {
       "context": "champions-champout-capture",
@@ -1452,32 +1443,59 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "612ed653c29563cab350e035e4649b9a8046e9b9b3588effebe12285ebdd86bc": {
+    "6395151abee54f039af715acdf83bfad927cf4a7dec0a6d096d8b7dea121f4dc": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=adamant].increased",
-      "observed": "attack",
+      "locator": "natures[key=lax].decreased",
+      "observed": "spDefense",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "attack"
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spDefense"
     },
-    "618e2d73345e9f29105c59cde0cdd059d5eed8e97abb489c689686d383f5cf7d": {
+    "647603bae1ebdb0af5d1777d8adabc5d97aab4d2b90d8ccfc568d5f5390a2a0b": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=gentle].decreased",
-      "observed": "defense",
+      "locator": "natures[key=rash].decreased",
+      "observed": "spDefense",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "defense"
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spDefense"
     },
-    "6c75c8fd7ac56541a5ee31e841d67886d06a89a0ec428c2c602f92344a48234d": {
+    "6afb5f7e1e1320598815840a5b712fadbac10f5c17b0b7aeb243ee9960381003": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=docile].increased",
-      "observed": null,
+      "locator": "natures[key=serious]",
+      "observed": {
+        "decreased": null,
+        "id": 12,
+        "increased": null,
+        "key": "serious",
+        "name": "Seria"
+      },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": null
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 1,
+        "increased": 1
+      }
+    },
+    "6afcf14fc4b4fcd922eff436c0b8659921007998dcfe6bdb5e50b2485018025c": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=careful]",
+      "observed": {
+        "decreased": "spAttack",
+        "id": 23,
+        "increased": "spDefense",
+        "key": "careful",
+        "name": "Cauta"
+      },
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 0.9,
+        "increased": 1.1
+      }
     },
     "6dc89f6967048341f7b14c4bc021414b420772ee9f2d2b3082a8350d2dc36d05": {
       "context": "champions-champout-capture",
@@ -1488,50 +1506,59 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Fuerte"
     },
-    "72df2c3160f568d15f705cc1d725b4798d54404137e090bc6d0480523b02c796": {
+    "6e483191c4d985bf2c9910adf1640a2e25b7099bb29d8f02a7395a2cc993f364": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=hasty]",
+      "locator": "natures[key=hasty].decreased",
+      "observed": "defense",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "defense"
+    },
+    "700126fbdd0769e7f08b2023df10ed3c39cf225b06548975f750727a870a4930": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=impish].decreased",
+      "observed": "spAttack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spAttack"
+    },
+    "72e5f1237ea34ceff67a4ed6d7e259391b3bcfa347baae7873cfcf2a7afe4ce4": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=careful].decreased",
+      "observed": "spAttack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spAttack"
+    },
+    "73a2a4250a3cc7f511522b480dca7336b415e8f5ee100e936afdb16f59981cf5": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=hardy]",
       "observed": {
-        "decreased": "defense",
-        "id": 11,
-        "increased": "speed",
-        "key": "hasty",
-        "name": "Activa"
+        "decreased": null,
+        "id": 0,
+        "increased": null,
+        "key": "hardy",
+        "name": "Fuerte"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
-        "decreased": 0.9,
-        "increased": 1.1
+        "decreased": 1,
+        "increased": 1
       }
     },
-    "7578a41d3b655accd95160ca81b8db97d22f70f0ba8e06e818e52911af4b606c": {
+    "77ef5402667ad58b31f2cf2c4873ba10c4722fbb08128eac4352881c8a59de74": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=adamant]",
-      "observed": {
-        "decreased": "spAttack",
-        "id": 3,
-        "increased": "attack",
-        "key": "adamant",
-        "name": "Firme"
-      },
+      "locator": "natures[key=quiet].decreased",
+      "observed": "speed",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 0.9,
-        "increased": 1.1
-      }
-    },
-    "7648062ea4e0a92f0fc6dcf4190323ed60902014792781464ed3640c6efb6bcc": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=quirky].increased",
-      "observed": null,
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": null
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "speed"
     },
     "7aace375618ead6ae45cfd0a555ded074bf644b5694f835789981d7aa5f2ec71": {
       "context": "champions-champout-capture",
@@ -1542,23 +1569,23 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Alocada"
     },
-    "7b6193d257e03c4ac86dfb86527b1427688f114faa61f40d57a5e11e2a4c37dc": {
+    "7b4aee00734e041c40fdbb1819fea44e81e8e0952f6073b8fdc41905c86c0982": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=bashful].decreased",
+      "locator": "natures[key=modest].decreased",
+      "observed": "attack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "attack"
+    },
+    "7b9c28b6b419d477dc605a421610980e8afdbcfbe41d95f625ba781fb6290f6a": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=docile].increased",
       "observed": null,
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": null
-    },
-    "7c7f57056a8485e7b87b07a6af6e3abe7e0a45b42e3ad70d37b292ad6b451d61": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=mild].decreased",
-      "observed": "defense",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "defense"
     },
     "81df01c60a5b6c3f69ca6357e8100b2d8fc1e74086f5d5c7e7edfb5e593e450b": {
       "context": "champions-champout-capture",
@@ -1581,22 +1608,58 @@
         "increased": 1
       }
     },
-    "856675d4fd8b6bcdf94208e062863dadf46ff0fc6b668768c74445cff719213c": {
+    "863ac35f2282d8bbef4ddc09c27d36e88bfaa07d5515e77fb89d6e92e3012e0f": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=careful]",
+      "locator": "natures[key=rash]",
       "observed": {
-        "decreased": "spAttack",
-        "id": 23,
-        "increased": "spDefense",
-        "key": "careful",
-        "name": "Cauta"
+        "decreased": "spDefense",
+        "id": 19,
+        "increased": "spAttack",
+        "key": "rash",
+        "name": "Alocada"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
         "decreased": 0.9,
         "increased": 1.1
+      }
+    },
+    "874566cf459ed020421979258cfb6e883640413cf0e2489b33551068a8e7a91f": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=modest]",
+      "observed": {
+        "decreased": "attack",
+        "id": 15,
+        "increased": "spAttack",
+        "key": "modest",
+        "name": "Modesta"
+      },
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 0.9,
+        "increased": 1.1
+      }
+    },
+    "87848b4ad408b6fa18fc493daf52bedb6287443f1421d69cbfcb5d91ead859fd": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=docile]",
+      "observed": {
+        "decreased": null,
+        "id": 6,
+        "increased": null,
+        "key": "docile",
+        "name": "Dócil"
+      },
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 1,
+        "increased": 1
       }
     },
     "89c42cc6108001de1aa22a20b841a3a9c3c9bb7e9b2e1a61dff6c88bafede8d8": {
@@ -1617,23 +1680,59 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Osada"
     },
-    "8d2e8a9f4e4a60e9da3e87c417c105c2be205b8df7941f0fd2cf7264b73afb9a": {
+    "8a44c2bee5e79de4763a9a6ce27b349d916f0009fd4a83d72b90885ab8896bfa": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=naive].increased",
-      "observed": "speed",
+      "locator": "natures[key=sassy]",
+      "observed": {
+        "decreased": "speed",
+        "id": 22,
+        "increased": "spDefense",
+        "key": "sassy",
+        "name": "Grosera"
+      },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "speed"
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 0.9,
+        "increased": 1.1
+      }
     },
-    "8ff9d26702fc21dcc7bc47283cba6701c7bc6ba4337851022b913fcc02f625d1": {
+    "8ac1d5ef8dd3926c9c01ea37cb35d9fa3eea5a1044f13d13367125eb36f51d94": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=bold].increased",
-      "observed": "defense",
+      "locator": "natures[key=calm]",
+      "observed": {
+        "decreased": "attack",
+        "id": 20,
+        "increased": "spDefense",
+        "key": "calm",
+        "name": "Serena"
+      },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "defense"
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 0.9,
+        "increased": 1.1
+      }
+    },
+    "8ec061b8fb633382302ad24952d0963dfafc98c31c2aafaa1a5a18fbb1c96663": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=naughty]",
+      "observed": {
+        "decreased": "spDefense",
+        "id": 4,
+        "increased": "attack",
+        "key": "naughty",
+        "name": "Pícara"
+      },
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 0.9,
+        "increased": 1.1
+      }
     },
     "91e3e3bc5de31fca2da121cb8eb96e1c4197fdeec71b94b529651d949e8ecfb5": {
       "context": "champions-champout-capture",
@@ -1644,22 +1743,22 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Alegre"
     },
-    "92928a49d44f611d402ab1413557fc7dc9cd126ef31402001c57e84a16c76ee2": {
+    "9330a35192db733633f273480358c059d336df1c27f09dd685cee6063273a0cf": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=naive].decreased",
+      "locator": "natures[key=calm].increased",
       "observed": "spDefense",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": "spDefense"
     },
-    "92e873059d77e6f4ea4493b926d2e2a8d15355cdc0777b299bf67833988c4fb4": {
+    "934aa6f8ffcb70cc5af12eb498036d3e67a314e7503c3e1434b30f67674152a3": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=docile].decreased",
+      "locator": "natures[key=hardy].decreased",
       "observed": null,
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": null
     },
     "9515b5a3de18b8f20077601492a65e0e1345026deadf23469e98c1281934285f": {
@@ -1680,67 +1779,40 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "97aa0a7cb3e30a3d6f8ab68c9e75eb18f841dc5412115a5e17d6dc4871bf731d": {
+    "9811c3dde4b4aee4194990534c376e390175101c87aa635d26aba360c0ab17e4": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=brave]",
+      "locator": "natures[key=hardy].increased",
+      "observed": null,
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": null
+    },
+    "9a0ffe5242a4ce10cda06fb01476db78e5feb9b281a0c77cf01df1c4747e19cd": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=bold]",
       "observed": {
-        "decreased": "speed",
-        "id": 2,
-        "increased": "attack",
-        "key": "brave",
-        "name": "Audaz"
+        "decreased": "attack",
+        "id": 5,
+        "increased": "defense",
+        "key": "bold",
+        "name": "Osada"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
         "decreased": 0.9,
         "increased": 1.1
       }
     },
-    "99117d9cd567a673f329c11e34a2dbf464dbe2cacb7801d9e8a1110f7a17c15a": {
+    "9ac04410225faaa9712a2a653ded7954d3ce0f85dde3ed4ad8a342f8591d49c2": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=lonely]",
-      "observed": {
-        "decreased": "defense",
-        "id": 1,
-        "increased": "attack",
-        "key": "lonely",
-        "name": "Huraña"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 0.9,
-        "increased": 1.1
-      }
-    },
-    "9b669fe2a0164aa49e56eabba580cf5e6f1e9f08b2db22a385378db17302aa42": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=hardy]",
-      "observed": {
-        "decreased": null,
-        "id": 0,
-        "increased": null,
-        "key": "hardy",
-        "name": "Fuerte"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 1,
-        "increased": 1
-      }
-    },
-    "a0e8c13d7a8425267a66d02e860aa0cc6a9f7b3b96b6a9ee2590abf4e68d14c4": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=modest].decreased",
+      "locator": "natures[key=brave].increased",
       "observed": "attack",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": "attack"
     },
     "a14e5b924cce935ff907086818b47a5d456b94220cfc19cb94675f7992d5319b": {
@@ -1752,14 +1824,23 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "a2b4e02e7c4ab9e4bf28bd25836c75e364d7ca7271ca98dbe50a4581fb3052b4": {
+    "a547809d3a6a2c0cc01a64469be402cef29ab416ba323d6a1afae9e75ee2fb33": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=lax].increased",
-      "observed": "defense",
+      "locator": "natures[key=bashful]",
+      "observed": {
+        "decreased": null,
+        "id": 18,
+        "increased": null,
+        "key": "bashful",
+        "name": "Tímida"
+      },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "defense"
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 1,
+        "increased": 1
+      }
     },
     "a567e9f8e8360755a7766a62a192fb5e8e3598898578ae70b891410b8cee84f5": {
       "context": "champions-champout-capture",
@@ -1779,51 +1860,6 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Floja"
     },
-    "a7605d5859f7a80cdccabd3929d3c5d74f3f5ad62326636c742939b4bb0e3d2b": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=bold].decreased",
-      "observed": "attack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "attack"
-    },
-    "a77506ee6aa193be9115fb24b90847c4233edfac4e03d0f3c8d0e0b675b66aa0": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=quiet]",
-      "observed": {
-        "decreased": "speed",
-        "id": 17,
-        "increased": "spAttack",
-        "key": "quiet",
-        "name": "Mansa"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 0.9,
-        "increased": 1.1
-      }
-    },
-    "a989c20233814b82e94da0b01fb2a712fd8a0afebc76e01375e1a29cd4461547": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=bashful]",
-      "observed": {
-        "decreased": null,
-        "id": 18,
-        "increased": null,
-        "key": "bashful",
-        "name": "Tímida"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 1,
-        "increased": 1
-      }
-    },
     "aa8545cfc91e4d16766fdaadfda7b8669a6c43909a51792c149c51f489dcef24": {
       "context": "champions-champout-capture",
       "document": "champout/esp/seikaku",
@@ -1832,15 +1868,6 @@
       "provider": "champout",
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Firme"
-    },
-    "ab275a3e36dbebe2297ff3786f515c72a8995e1ce28e7f4d8938197be0cd8dbf": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=impish].increased",
-      "observed": "defense",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "defense"
     },
     "acff98af2343421c8ed2d443cf580428219353c86aed4d25c636c6497013cd89": {
       "context": "champions-champout-capture",
@@ -1860,24 +1887,6 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "adfdcac10ed0b5d8983795be465333496d78189232c5e3ecc46f1cd475632f21": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=docile]",
-      "observed": {
-        "decreased": null,
-        "id": 6,
-        "increased": null,
-        "key": "docile",
-        "name": "Dócil"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 1,
-        "increased": 1
-      }
-    },
     "ae0defa82427a79a265e8dc3d3e7e452b5aadcb4f63dbddf174bf2386330051f": {
       "context": "champions-champout-capture",
       "document": "champout/esp/seikaku",
@@ -1887,19 +1896,19 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "af7ee8b29ae394ff4c59deee61b10d02ad355c2511548dea69b2b9aab4e03cf5": {
+    "afc5ab02397fed8f5d49f49321700a99249f0b5510db9a229068c8b8b9f0234d": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=timid]",
+      "locator": "natures[key=naive]",
       "observed": {
-        "decreased": "attack",
-        "id": 10,
+        "decreased": "spDefense",
+        "id": 14,
         "increased": "speed",
-        "key": "timid",
-        "name": "Miedosa"
+        "key": "naive",
+        "name": "Ingenua"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
         "decreased": 0.9,
         "increased": 1.1
@@ -1914,13 +1923,13 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "b2fb48c6e888288db846e4c1075c4fa43244e8db01bb0476d3a865045e2ed588": {
+    "b170f733c4be245859daf210341f4424945b789960b408e2752ca375f77e92f1": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=naughty].decreased",
+      "locator": "natures[key=gentle].increased",
       "observed": "spDefense",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": "spDefense"
     },
     "b319407d49711b1827ab7b0a8e72703fa4fe1892c2464d2caf7f9b8f6cad00a5": {
@@ -1931,6 +1940,15 @@
       "provider": "champout",
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Plácida"
+    },
+    "b4c0fc9a4ab8ce6c98ce3eb3caba89f19d1abf542e469e393c0206e915672cc3": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=timid].decreased",
+      "observed": "attack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "attack"
     },
     "b65141749befdae85bd171d85e4c58f351a81ff26a994f7afffdfe7d7ea0c86a": {
       "context": "champions-champout-capture",
@@ -1950,6 +1968,15 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
+    "b7de493f93a5996abc8b422d9f99ed2f27ca80631c53ffefe72d6d14eefc7de1": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=lonely].increased",
+      "observed": "attack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "attack"
+    },
     "b84d814257144a7e5906b19605071b4101cc0c852c977da9e27514ebcad54e90": {
       "context": "champions-champout-capture",
       "document": "champout/esp/seikaku",
@@ -1959,50 +1986,32 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Huraña"
     },
-    "bc3681398beb6a579dadd82d7a5cfa1079f15e68fe968ab90bba0bcc3bee18b0": {
+    "b92ba41c9ef57cf5e6bb8b30f78f67a1fa4e64143635ececd24c1f9b2456a51c": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=hardy].increased",
+      "locator": "natures[key=quirky].increased",
       "observed": null,
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": null
     },
-    "bec266591d18f5db40437ebbf7ef2a8add8a4e2614b062b1aba83c354ab947e9": {
+    "bde3792177a346397e36d9ebf2a7bb6e8de3562250faf6d1869fc143c7fc51b6": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=mild].increased",
-      "observed": "spAttack",
+      "locator": "natures[key=naive].decreased",
+      "observed": "spDefense",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spAttack"
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spDefense"
     },
-    "c1fe9a003de9029d96139150fb1d5abdbda91d2d55c4cbf4915eb30cf53a88cf": {
+    "c12405af23533302394f968fc356bb47317e6dfc96673c8182d30a823b738699": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=impish].decreased",
-      "observed": "spAttack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spAttack"
-    },
-    "c2908e8b58c9135950cc5b7a46687c67a5a70868ed102aa2781e2f15e8646588": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=hasty].decreased",
+      "locator": "natures[key=mild].decreased",
       "observed": "defense",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": "defense"
-    },
-    "c3f18bb3d3eb9c081b51238393d6e70143de2755433888a3bb30e8dc1d2fd0b9": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=hardy].decreased",
-      "observed": null,
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": null
     },
     "c44efe689f4c6892412f84a3361eac401f12824d0d60ccc4c28e91966a842e94": {
       "context": "champions-champout-capture",
@@ -2012,6 +2021,15 @@
       "provider": "champout",
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Activa"
+    },
+    "c465b379f81bc3b80de48a454c87a6aff9db03c5fd230ac7819c23ba54d9b1bb": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=adamant].decreased",
+      "observed": "spAttack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spAttack"
     },
     "c4a9b4ada369d80796a85f12124a05caebb86a95c705c9d474f82d7a780f9d4e": {
       "context": "champions-champout-capture",
@@ -2031,6 +2049,15 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
+    "c6cbb302604e7b83c46d1b9714ab17b203adf883cf5720ea38d9fea8e7421ab9": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=quirky].decreased",
+      "observed": null,
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": null
+    },
     "c8fe88ab1448ec0a14898374a64f6a5ae66d575ebaf29483126a1f85e48e7358": {
       "context": "champions-champout-capture",
       "document": "champout/esp/seikaku",
@@ -2049,41 +2076,32 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "ce9b8c8cccfb1b3e12f1063b3426ef5d870af39a319942f06e6e31327527a111": {
+    "cc91111b99be422a819baa1c159d213c6f150eed0bd4191928736e547b983af3": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=sassy].decreased",
-      "observed": "speed",
+      "locator": "natures[key=rash].increased",
+      "observed": "spAttack",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "speed"
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spAttack"
     },
-    "d39c03ee8c6b3d9fd4e8988e9192d095f9b4e80625e4f1271f8ab7ac0bd67f6f": {
+    "cdb8eeb40640ce136b9f825a56e15326df38f23e440769d1843ab7c92e69e7e8": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=lax].decreased",
-      "observed": "spDefense",
+      "locator": "natures[key=gentle].decreased",
+      "observed": "defense",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spDefense"
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "defense"
     },
-    "d3aef0e2d57cd2476b2f0293c64558dc5cb5193efdd65e0e38f38334fa06d9ca": {
+    "ce25339066f2b2d24cba983d8ca5d99af1e0f1fce245c18904593b8547180335": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=naive]",
-      "observed": {
-        "decreased": "spDefense",
-        "id": 14,
-        "increased": "speed",
-        "key": "naive",
-        "name": "Ingenua"
-      },
+      "locator": "natures[key=lonely].decreased",
+      "observed": "defense",
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 0.9,
-        "increased": 1.1
-      }
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "defense"
     },
     "d3cf7f1db65c6eaa41cac14ce03ef467ccb936de9c680549cdfd168b936cd0c8": {
       "context": "champions-champout-capture",
@@ -2094,41 +2112,32 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Modesta"
     },
-    "d4de3da3df22cc6a26c0476b3759f882559d7d61d130af926baf81942a09e488": {
+    "d447edece15a9e00e50f258a1778c08aa11a74b8066d3887db563714504c1759": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=brave].increased",
-      "observed": "attack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "attack"
-    },
-    "d82c106a09deec17b1438e1bd6d451b53661f66e23f7d7768ec5b9a55faa8c51": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=rash].decreased",
-      "observed": "spDefense",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spDefense"
-    },
-    "d90a9d317349933e2feba0e8463c2644b137805e7211f869f77cef3d13a1feb8": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=calm]",
+      "locator": "natures[key=quirky]",
       "observed": {
-        "decreased": "attack",
-        "id": 20,
-        "increased": "spDefense",
-        "key": "calm",
-        "name": "Serena"
+        "decreased": null,
+        "id": 24,
+        "increased": null,
+        "key": "quirky",
+        "name": "Rara"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
-        "decreased": 0.9,
-        "increased": 1.1
+        "decreased": 1,
+        "increased": 1
       }
+    },
+    "d46ed90f09749915d7f4549d6a39c5736da83b69ac6c76a2a48a81964ff45122": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=hasty].increased",
+      "observed": "speed",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "speed"
     },
     "dbcf815c2839979dd2d8749236d0834c65ffe00233f5edced1c8b2c08470a0f1": {
       "context": "champions-champout-capture",
@@ -2139,6 +2148,33 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
+    "dc705f5e75a04d89d8b1c7435d4fd26ec3b5ceaacda74b8cc25cfedb09c4af7d": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=mild].increased",
+      "observed": "spAttack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spAttack"
+    },
+    "dc7fb7be93d806049e7d63bc9e227733982711fe978b9823f650318cc89d035e": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=quiet].increased",
+      "observed": "spAttack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spAttack"
+    },
+    "de2815bb6e12f80a4eee9e92a07e2b3f312ae3caf604577d8f4e6830a82740bc": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=impish].increased",
+      "observed": "defense",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "defense"
+    },
     "de764bca817d9276e9f8c79b6613809a8b04ea0f677392230e0c6e45afc7d7f8": {
       "context": "champions-champout-capture",
       "document": "champout/esp/seikaku",
@@ -2148,14 +2184,32 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": "Pícara"
     },
-    "e4d58c24dcd695115b96bcef28b696990c1637f6aebacd00e04acd996a579459": {
+    "e17060c0d64a207ab4ed358ba0329f199fa8c78a5247c04dcd0d5f1624167cef": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
-      "locator": "natures[key=rash].increased",
-      "observed": "spAttack",
+      "locator": "natures[key=adamant]",
+      "observed": {
+        "decreased": "spAttack",
+        "id": 3,
+        "increased": "attack",
+        "key": "adamant",
+        "name": "Firme"
+      },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spAttack"
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 0.9,
+        "increased": 1.1
+      }
+    },
+    "e42fb90cf0219cc130021d2d30e1ceffbfbaabbff5f08b0ec336296208ede043": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=careful].increased",
+      "observed": "spDefense",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spDefense"
     },
     "e581b540dfea6bc03cc5c880409e7cc28519e7702a3c18984bfd8d8dc5d87ad7": {
       "context": "champions-champout-capture",
@@ -2166,7 +2220,115 @@
       "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
       "value": true
     },
-    "e61b4fd9722a0687e43b7e41863992fb67c464afe7187c8aabc7a76b52634153": {
+    "e62712beee1393d3cf8e95ca15fe40099a4c3cba3bfd014b7eeb59e0c58e031f": {
+      "context": "champions-champout-capture",
+      "document": "champout/esp/seikaku",
+      "locator": "SEIKAKU_008",
+      "observed": "Agitada",
+      "provider": "champout",
+      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
+      "value": "Agitada"
+    },
+    "e85e0b00ceccad4902071dd30f839f096123ff4f204819c6942d1a810f0d2fce": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=naughty].increased",
+      "observed": "attack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "attack"
+    },
+    "e88b75e82126b2d9c7cdf31f8d5c5c95718633a20540ed9e5c89b3f4b187e7fb": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=relaxed].decreased",
+      "observed": "speed",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "speed"
+    },
+    "e9d1b9566129dd2055650ed853f7a3a628850274a6215e2d4f1ded0ec63470a1": {
+      "context": "champions-champout-capture",
+      "document": "champout/esp/seikaku",
+      "locator": "SEIKAKU_002",
+      "observed": "Audaz",
+      "provider": "champout",
+      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
+      "value": "Audaz"
+    },
+    "eabb878faa9676b348edebb8da10f919c449db5beaecbcc3a3a648c88697c92c": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=bashful].increased",
+      "observed": null,
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": null
+    },
+    "eac4c995193862ed1636246a71a0663b67b9cbd42103125ec11158e1ba1c7211": {
+      "context": "champions-champout-capture",
+      "document": "champout/esp/seikaku",
+      "locator": "SEIKAKU_024",
+      "observed": "Rara",
+      "provider": "champout",
+      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
+      "value": "Rara"
+    },
+    "ed097d478d667e3bf0c3ff7d495f3b780e7123e5a4fcf8ac6e3f59641872a4ac": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=jolly].decreased",
+      "observed": "spAttack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "spAttack"
+    },
+    "f18cea6455bfeced5613cc37439d377853110fb25324e363630f5fb924bb1ca7": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=bold].decreased",
+      "observed": "attack",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "attack"
+    },
+    "f7b1a979b1848b80af8cfbc7dc670d68a377ec602fb3a3bfd2f535aab836c706": {
+      "context": "champions-champout-capture",
+      "document": "champout/esp/seikaku",
+      "locator": "SEIKAKU_019",
+      "observed": true,
+      "provider": "champout",
+      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
+      "value": true
+    },
+    "fa1843e7bed49e535af7834a25feb3e3454d784ea101745feea75b7028691833": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=relaxed].increased",
+      "observed": "defense",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "defense"
+    },
+    "fb113aee1bf3722fe2b6f9771fd94c2943e24c6c3a2c7760ea3a074fc063b8ef": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=timid]",
+      "observed": {
+        "decreased": "attack",
+        "id": 10,
+        "increased": "speed",
+        "key": "timid",
+        "name": "Miedosa"
+      },
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": {
+        "decreased": 0.9,
+        "increased": 1.1
+      }
+    },
+    "fcc621998ef044550c2d8989a74db086c6e09e0f5ebac1b8d5206122b69e4a09": {
       "context": "champions-supplemental-gap",
       "document": "supplement/opgg/natures",
       "locator": "natures[key=relaxed]",
@@ -2178,182 +2340,11 @@
         "name": "Plácida"
       },
       "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
       "value": {
         "decreased": 0.9,
         "increased": 1.1
       }
-    },
-    "e62712beee1393d3cf8e95ca15fe40099a4c3cba3bfd014b7eeb59e0c58e031f": {
-      "context": "champions-champout-capture",
-      "document": "champout/esp/seikaku",
-      "locator": "SEIKAKU_008",
-      "observed": "Agitada",
-      "provider": "champout",
-      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
-      "value": "Agitada"
-    },
-    "e6a897a91b65b886df9bef8dbf0006549195c7f3ee8eba2c2bcd9b0a13432833": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=relaxed].decreased",
-      "observed": "speed",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "speed"
-    },
-    "e7030cb11f6921ae8b526e04dce63c91a8ca5ab0da7fa86b8c87eda949f630b7": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=serious]",
-      "observed": {
-        "decreased": null,
-        "id": 12,
-        "increased": null,
-        "key": "serious",
-        "name": "Seria"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 1,
-        "increased": 1
-      }
-    },
-    "e738710cf0a9f8ab52fe81e56055ee1607f05ebad5992d51546f5fcc236aacfd": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=naughty].increased",
-      "observed": "attack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "attack"
-    },
-    "e9d1b9566129dd2055650ed853f7a3a628850274a6215e2d4f1ded0ec63470a1": {
-      "context": "champions-champout-capture",
-      "document": "champout/esp/seikaku",
-      "locator": "SEIKAKU_002",
-      "observed": "Audaz",
-      "provider": "champout",
-      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
-      "value": "Audaz"
-    },
-    "eac4c995193862ed1636246a71a0663b67b9cbd42103125ec11158e1ba1c7211": {
-      "context": "champions-champout-capture",
-      "document": "champout/esp/seikaku",
-      "locator": "SEIKAKU_024",
-      "observed": "Rara",
-      "provider": "champout",
-      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
-      "value": "Rara"
-    },
-    "eae10cfa2cfe16e347583e8ba76ebb61fe5d3ae3d5b4be100760af1dc48f18bf": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=quirky].decreased",
-      "observed": null,
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": null
-    },
-    "eb7e96145b4d1c8ce176fb966f4f1f23608d6b289d4be81e4d56e181ff7c3f4b": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=timid].decreased",
-      "observed": "attack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "attack"
-    },
-    "ec4704ef65f7ed43b9f3119e8fcb2b019c8791dc5f6d2b7779ac8e451040aadc": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=bold]",
-      "observed": {
-        "decreased": "attack",
-        "id": 5,
-        "increased": "defense",
-        "key": "bold",
-        "name": "Osada"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 0.9,
-        "increased": 1.1
-      }
-    },
-    "ed986136354925cf08316d279de5d9dd556a30bbd6ff747db14b0d35cea0bebf": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=serious].decreased",
-      "observed": null,
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": null
-    },
-    "eefb18919da47dbc70a83950e746f78f9212238e58c81d25f653700243d4e903": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=lax]",
-      "observed": {
-        "decreased": "spDefense",
-        "id": 9,
-        "increased": "defense",
-        "key": "lax",
-        "name": "Floja"
-      },
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": {
-        "decreased": 0.9,
-        "increased": 1.1
-      }
-    },
-    "efe9d65df07a8719137d14aa81c78f5d000567488f1bdd8f74382c98ade2c89d": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=quiet].decreased",
-      "observed": "speed",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "speed"
-    },
-    "f0446eeefafec7f40c82977048319184653e791608106d9d77f76af5d46f074a": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=jolly].increased",
-      "observed": "speed",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "speed"
-    },
-    "f1258d59778fa60fc2c5b1f430ed08115310c38b7b7717e549a3a78b50bb4cfe": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=careful].decreased",
-      "observed": "spAttack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spAttack"
-    },
-    "f2fde78ee6f0665a17ad1271db4b21c12a5f97db87c6c94b3739eb08d7b36b8e": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/natures",
-      "locator": "natures[key=modest].increased",
-      "observed": "spAttack",
-      "provider": "opgg",
-      "sha256": "0187a857947505fd279892abc6065bc6e557bab4a18b9ab3cacd6531065d3a7a",
-      "value": "spAttack"
-    },
-    "f7b1a979b1848b80af8cfbc7dc670d68a377ec602fb3a3bfd2f535aab836c706": {
-      "context": "champions-champout-capture",
-      "document": "champout/esp/seikaku",
-      "locator": "SEIKAKU_019",
-      "observed": true,
-      "provider": "champout",
-      "sha256": "45be6e7dbb4fad2ba0dff483e69820afb6182766d2f81009f7361f0944cfd261",
-      "value": true
     },
     "fcdbfc34406d0d4af38a83844b659819e32cbdf019fee77eec6188c7dbbc3cfe": {
       "context": "champions-champout-capture",
@@ -2375,6 +2366,15 @@
         "decreased": 0.9,
         "increased": 1.1
       }
+    },
+    "fd7f342e385da08e7461a574c9f086d417a31d14ac377b17c92360e1763535f3": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/natures",
+      "locator": "natures[key=timid].increased",
+      "observed": "speed",
+      "provider": "opgg",
+      "sha256": "e115ebb667fd4b40fc1b78b2c1571c2d70964f30253609557d2c74654a23cc6e",
+      "value": "speed"
     }
   }
 }
