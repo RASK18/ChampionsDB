@@ -7,7 +7,7 @@
     "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
     "source": "champout"
   },
-  "datasetId": "a033da7db5ae2801650d6809cd3c54667fe87c158054c3ea5708f102233dc7d0",
+  "datasetId": "7782aae7f8f65fe52178b07cc76d68cf86bbf519852a194fd756607d8d256bd8",
   "files": {
     "abilities.json": {
       "bytes": 52562,
@@ -59,11 +59,11 @@
     },
     "provenance/interactions.json": {
       "bytes": 819928,
-      "sha256": "b5e9c37751305e6960b6fa13c69f74edf13c53d38c4c0d92b45e81139fd18260"
+      "sha256": "75880ac58e5da6894e644044da799a0d4189cb9fe15d63bb2e83c326ff5c9027"
     },
     "provenance/items.json": {
       "bytes": 664519,
-      "sha256": "92ed548ce558aa50a8188dc032b502b992c337c8b5fbf65ce30382aa0dafb003"
+      "sha256": "71b5e4e987c2164bc154bab103b381f9fa9a240488700a7217cbd23ebf57c9a0"
     },
     "provenance/learnsets.json": {
       "bytes": 33622804,
@@ -71,11 +71,11 @@
     },
     "provenance/moves.json": {
       "bytes": 4761424,
-      "sha256": "308cae1d1ae25fafb7933fbc6bb3bff569be552c30da733f5280547b7e6650a0"
+      "sha256": "4171df194f971c6aa506c8837afc2451179342bd0dd4f42b4fa550ade4742a3b"
     },
     "provenance/natures.json": {
       "bytes": 81648,
-      "sha256": "5f09da9d2f2decb95243692757c189c956444d9fc897c5ea4c26d7c8f9f2f274"
+      "sha256": "c81f67d5734f6bbc4d97838f09ea4547c6771e45f91f4ba95ce7240f1d3a834d"
     },
     "provenance/pokemon.json": {
       "bytes": 3586524,
@@ -91,7 +91,7 @@
     },
     "provenance/types.json": {
       "bytes": 139701,
-      "sha256": "6c6d704f2ec691ebce5eae8fae5ab5ca090383ae7968794999b2286d78608ecd"
+      "sha256": "dc989aa0357522eba8a687c6a4012e3a575dc26d9152a33e38e1b9a39bd10266"
     },
     "regulations.json": {
       "bytes": 3,
@@ -135,7 +135,7 @@
     },
     "snapshot.json": {
       "bytes": 29559,
-      "sha256": "a1ed9e54945ba9a61f867ea91e78a9938ecea1604c56a23719a3c6ec3552facc"
+      "sha256": "25f0f082a022720ccdbb50d73d73a7ea6f667aafcd0a433eb7653a64b5b2f6dc"
     },
     "species.json": {
       "bytes": 32028,
@@ -879,6 +879,6 @@
   },
   "sourceRevisions": {
     "champout": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
-    "showdown": "9913edb7882ec0c2561eaf3d4670056acb5676c7"
+    "showdown": "8d01c971dc3896917e331e34fa43fe266fc71f93"
   }
 }
