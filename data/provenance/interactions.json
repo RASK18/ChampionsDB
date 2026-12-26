@@ -3734,13 +3734,13 @@
     "interactions/item-673--0448000/available": {
       "value": true,
       "witnesses": [
-        "c53f4312c631d34a8957313f30f64cd84fb702b988c314824cff8070024874ae"
+        "4bd1c423008f67561a7751ce29b8b3c5fac4cf659c951bbf6b4f8f63b1eef60c"
       ]
     },
     "interactions/item-673--0448000/identity": {
       "value": true,
       "witnesses": [
-        "c53f4312c631d34a8957313f30f64cd84fb702b988c314824cff8070024874ae"
+        "4bd1c423008f67561a7751ce29b8b3c5fac4cf659c951bbf6b4f8f63b1eef60c"
       ]
     },
     "interactions/item-673--0448000/rule": {
@@ -3771,7 +3771,7 @@
         "trigger": "mega-evolution"
       },
       "witnesses": [
-        "e0a9a59e1b2720047477c8e2c0c058866212996a8311c4494d44eff7e5f7b82f"
+        "332706698e10f502d91f06568557b11614101dea01585c6fd47f7a0c05e90296"
       ]
     },
     "interactions/item-674--0460000--transforms--0460001/available": {
@@ -3924,13 +3924,13 @@
     "interactions/item-677--0359000/available": {
       "value": true,
       "witnesses": [
-        "6830ec34e0f30e809758e94bc59e67936932a4f37386c89be44777edfc1c9d17"
+        "0aa7e3b16d6fdb4bf51e0b4d289ce740b95867f8b0da92f01a21aeafcb927a58"
       ]
     },
     "interactions/item-677--0359000/identity": {
       "value": true,
       "witnesses": [
-        "6830ec34e0f30e809758e94bc59e67936932a4f37386c89be44777edfc1c9d17"
+        "0aa7e3b16d6fdb4bf51e0b4d289ce740b95867f8b0da92f01a21aeafcb927a58"
       ]
     },
     "interactions/item-677--0359000/rule": {
@@ -3961,7 +3961,7 @@
         "trigger": "mega-evolution"
       },
       "witnesses": [
-        "e6241447c99eaf61eec4c9cc0a57a3e52d6ed5cf321690ca5700775f53fcc8ee"
+        "7e8b25ad868796aff1c89fe8e1e28388697b871d4e23dc261c1d01ad9b0bde45"
       ]
     },
     "interactions/item-678--0006000--transforms--0006002/available": {
@@ -4212,13 +4212,13 @@
     "interactions/item-683--0445000/available": {
       "value": true,
       "witnesses": [
-        "52a2b388a0c78ba78e6ba484ff60d2b9ae1e3e1b6b3ec9c8d7b62000b68408be"
+        "617b6e0172810ba537e56e128827b2d5982b2e01de82815400bc9be5e42f5341"
       ]
     },
     "interactions/item-683--0445000/identity": {
       "value": true,
       "witnesses": [
-        "52a2b388a0c78ba78e6ba484ff60d2b9ae1e3e1b6b3ec9c8d7b62000b68408be"
+        "617b6e0172810ba537e56e128827b2d5982b2e01de82815400bc9be5e42f5341"
       ]
     },
     "interactions/item-683--0445000/rule": {
@@ -4249,7 +4249,7 @@
         "trigger": "mega-evolution"
       },
       "witnesses": [
-        "df23098290c6c00b31915c1fa028b1ffddd21f2dbca62e93b226c2e718414455"
+        "5f4ca24eeab12bc8d4dd85fda3b4c6347985e809067691be4164429b01ce56c1"
       ]
     },
     "interactions/item-684--0380000--transforms--0380001/available": {
@@ -7577,6 +7577,18 @@
       "sha256": "9e385c2295c6c06047ad9e65502058a2eb5c6cded3d08dee17c49c4095e6e306",
       "value": true
     },
+    "0aa7e3b16d6fdb4bf51e0b4d289ce740b95867f8b0da92f01a21aeafcb927a58": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/items",
+      "locator": "items[id=677].pokemon_key",
+      "observed": {
+        "pokemon_key": "mega-absol",
+        "target": "Mega-Absol"
+      },
+      "provider": "opgg",
+      "sha256": "2bb3dd87fdd4def5c7d163745b4f9d158b2eafda61e461edea9645de5a5bf714",
+      "value": true
+    },
     "0b64b9f1b146a19e57f31a8a0413bcef31c555398eb73fad9b6b8680ed691a3c": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/personal",
@@ -10426,6 +10438,43 @@
         "trigger": "mega-evolution"
       }
     },
+    "332706698e10f502d91f06568557b11614101dea01585c6fd47f7a0c05e90296": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/items",
+      "locator": "items[id=673].pokemon_key",
+      "observed": {
+        "pokemon_key": "mega-lucario",
+        "target": "Mega-Lucario"
+      },
+      "provider": "opgg",
+      "sha256": "2bb3dd87fdd4def5c7d163745b4f9d158b2eafda61e461edea9645de5a5bf714",
+      "value": {
+        "parameters": {},
+        "recipient": "holder",
+        "relation": "transforms",
+        "requirements": {
+          "all": [
+            {
+              "pokemonId": "pokemon-0448000",
+              "predicate": "form-is"
+            },
+            {
+              "itemId": "item-673",
+              "predicate": "holds-item"
+            }
+          ]
+        },
+        "source": {
+          "collection": "items",
+          "id": "item-673"
+        },
+        "target": {
+          "collection": "pokemon",
+          "id": "pokemon-0448001"
+        },
+        "trigger": "mega-evolution"
+      }
+    },
     "333a6a93cec21a9ace9b52a51ebf0c5638543914fe262939763bcaa9919d8aab": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/item",
@@ -12575,6 +12624,18 @@
       "sha256": "cf0f830f43d5ddd59909d7b94ce96125cc97b7fdadae71e7a2de7508a5d72ba3",
       "value": true
     },
+    "4bd1c423008f67561a7751ce29b8b3c5fac4cf659c951bbf6b4f8f63b1eef60c": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/items",
+      "locator": "items[id=673].pokemon_key",
+      "observed": {
+        "pokemon_key": "mega-lucario",
+        "target": "Mega-Lucario"
+      },
+      "provider": "opgg",
+      "sha256": "2bb3dd87fdd4def5c7d163745b4f9d158b2eafda61e461edea9645de5a5bf714",
+      "value": true
+    },
     "4bf2e3c267b04e76ec44aef4fbdbd9750fe20be5e3456165f0815b5541410224": {
       "context": "champions-current-capture",
       "document": "champout/esp/wazainfo_syn",
@@ -13307,18 +13368,6 @@
       },
       "provider": "champout",
       "sha256": "c78b3fe3a00a44ff848add0f19a3883c136da8943c0f47d102112ca159098a02",
-      "value": true
-    },
-    "52a2b388a0c78ba78e6ba484ff60d2b9ae1e3e1b6b3ec9c8d7b62000b68408be": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/items",
-      "locator": "items[id=683].pokemon_key",
-      "observed": {
-        "pokemon_key": "mega-garchomp",
-        "target": "Mega-Garchomp"
-      },
-      "provider": "opgg",
-      "sha256": "dfca434a7d5ea078f0aa30e70955d9b3fa0aab8bfbfb03b88c0e2ddea804cc75",
       "value": true
     },
     "52a976c075b8362b00ef2d7ff93f9f96617cf25bd4b6904157e235bd4cf63705": {
@@ -14071,6 +14120,43 @@
         "trigger": "on-hit"
       }
     },
+    "5f4ca24eeab12bc8d4dd85fda3b4c6347985e809067691be4164429b01ce56c1": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/items",
+      "locator": "items[id=683].pokemon_key",
+      "observed": {
+        "pokemon_key": "mega-garchomp",
+        "target": "Mega-Garchomp"
+      },
+      "provider": "opgg",
+      "sha256": "2bb3dd87fdd4def5c7d163745b4f9d158b2eafda61e461edea9645de5a5bf714",
+      "value": {
+        "parameters": {},
+        "recipient": "holder",
+        "relation": "transforms",
+        "requirements": {
+          "all": [
+            {
+              "pokemonId": "pokemon-0445000",
+              "predicate": "form-is"
+            },
+            {
+              "itemId": "item-683",
+              "predicate": "holds-item"
+            }
+          ]
+        },
+        "source": {
+          "collection": "items",
+          "id": "item-683"
+        },
+        "target": {
+          "collection": "pokemon",
+          "id": "pokemon-0445001"
+        },
+        "trigger": "mega-evolution"
+      }
+    },
     "5fdb82be7ec80e028a0d927767054bc777dc97e56309555fe8a620b9d752e91d": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/personal",
@@ -14380,6 +14466,18 @@
         },
         "trigger": "mega-evolution"
       }
+    },
+    "617b6e0172810ba537e56e128827b2d5982b2e01de82815400bc9be5e42f5341": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/items",
+      "locator": "items[id=683].pokemon_key",
+      "observed": {
+        "pokemon_key": "mega-garchomp",
+        "target": "Mega-Garchomp"
+      },
+      "provider": "opgg",
+      "sha256": "2bb3dd87fdd4def5c7d163745b4f9d158b2eafda61e461edea9645de5a5bf714",
+      "value": true
     },
     "6190d312901e6ef8823f6e66c771bcf7086b2b52df1c0a121199dc9552b937d4": {
       "context": "champions-current-capture",
@@ -14956,18 +15054,6 @@
         },
         "trigger": "mega-evolution"
       }
-    },
-    "6830ec34e0f30e809758e94bc59e67936932a4f37386c89be44777edfc1c9d17": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/items",
-      "locator": "items[id=677].pokemon_key",
-      "observed": {
-        "pokemon_key": "mega-absol",
-        "target": "Mega-Absol"
-      },
-      "provider": "opgg",
-      "sha256": "dfca434a7d5ea078f0aa30e70955d9b3fa0aab8bfbfb03b88c0e2ddea804cc75",
-      "value": true
     },
     "6a782046706045379ffcdff82351e6a34db23aad24027469892d5fd6a2dd920a": {
       "context": "champions-champout-capture",
@@ -16045,6 +16131,43 @@
       "provider": "champout",
       "sha256": "cf0f830f43d5ddd59909d7b94ce96125cc97b7fdadae71e7a2de7508a5d72ba3",
       "value": true
+    },
+    "7e8b25ad868796aff1c89fe8e1e28388697b871d4e23dc261c1d01ad9b0bde45": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/items",
+      "locator": "items[id=677].pokemon_key",
+      "observed": {
+        "pokemon_key": "mega-absol",
+        "target": "Mega-Absol"
+      },
+      "provider": "opgg",
+      "sha256": "2bb3dd87fdd4def5c7d163745b4f9d158b2eafda61e461edea9645de5a5bf714",
+      "value": {
+        "parameters": {},
+        "recipient": "holder",
+        "relation": "transforms",
+        "requirements": {
+          "all": [
+            {
+              "pokemonId": "pokemon-0359000",
+              "predicate": "form-is"
+            },
+            {
+              "itemId": "item-677",
+              "predicate": "holds-item"
+            }
+          ]
+        },
+        "source": {
+          "collection": "items",
+          "id": "item-677"
+        },
+        "target": {
+          "collection": "pokemon",
+          "id": "pokemon-0359001"
+        },
+        "trigger": "mega-evolution"
+      }
     },
     "7ebaad7117f569a137d5c5794def731385b1c523dbdb19e8b7462948e6b5c79c": {
       "context": "champions-champout-capture",
@@ -21922,18 +22045,6 @@
       "sha256": "824b1c019c0d2f149f16a44c34ab713a4eb5cba4104d8a137d790177a266465f",
       "value": true
     },
-    "c53f4312c631d34a8957313f30f64cd84fb702b988c314824cff8070024874ae": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/items",
-      "locator": "items[id=673].pokemon_key",
-      "observed": {
-        "pokemon_key": "mega-lucario",
-        "target": "Mega-Lucario"
-      },
-      "provider": "opgg",
-      "sha256": "dfca434a7d5ea078f0aa30e70955d9b3fa0aab8bfbfb03b88c0e2ddea804cc75",
-      "value": true
-    },
     "c547e2ca8f252b7e865675d2e543c9fe0ced8e28b9bb54c5f338b4da1a131292": {
       "context": "champions-current-capture",
       "document": "champout/esp/tokuseiinfo_syn",
@@ -23820,43 +23931,6 @@
       "sha256": "cf0f830f43d5ddd59909d7b94ce96125cc97b7fdadae71e7a2de7508a5d72ba3",
       "value": true
     },
-    "df23098290c6c00b31915c1fa028b1ffddd21f2dbca62e93b226c2e718414455": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/items",
-      "locator": "items[id=683].pokemon_key",
-      "observed": {
-        "pokemon_key": "mega-garchomp",
-        "target": "Mega-Garchomp"
-      },
-      "provider": "opgg",
-      "sha256": "dfca434a7d5ea078f0aa30e70955d9b3fa0aab8bfbfb03b88c0e2ddea804cc75",
-      "value": {
-        "parameters": {},
-        "recipient": "holder",
-        "relation": "transforms",
-        "requirements": {
-          "all": [
-            {
-              "pokemonId": "pokemon-0445000",
-              "predicate": "form-is"
-            },
-            {
-              "itemId": "item-683",
-              "predicate": "holds-item"
-            }
-          ]
-        },
-        "source": {
-          "collection": "items",
-          "id": "item-683"
-        },
-        "target": {
-          "collection": "pokemon",
-          "id": "pokemon-0445001"
-        },
-        "trigger": "mega-evolution"
-      }
-    },
     "df284de615e6a76646d4aaf1d1208c805000f3749bcbaafe7fab30891af85660": {
       "context": "champions-champout-capture",
       "document": "champout/esp/iteminfo_syn",
@@ -23930,43 +24004,6 @@
         "target": {
           "collection": "pokemon",
           "id": "pokemon-0334001"
-        },
-        "trigger": "mega-evolution"
-      }
-    },
-    "e0a9a59e1b2720047477c8e2c0c058866212996a8311c4494d44eff7e5f7b82f": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/items",
-      "locator": "items[id=673].pokemon_key",
-      "observed": {
-        "pokemon_key": "mega-lucario",
-        "target": "Mega-Lucario"
-      },
-      "provider": "opgg",
-      "sha256": "dfca434a7d5ea078f0aa30e70955d9b3fa0aab8bfbfb03b88c0e2ddea804cc75",
-      "value": {
-        "parameters": {},
-        "recipient": "holder",
-        "relation": "transforms",
-        "requirements": {
-          "all": [
-            {
-              "pokemonId": "pokemon-0448000",
-              "predicate": "form-is"
-            },
-            {
-              "itemId": "item-673",
-              "predicate": "holds-item"
-            }
-          ]
-        },
-        "source": {
-          "collection": "items",
-          "id": "item-673"
-        },
-        "target": {
-          "collection": "pokemon",
-          "id": "pokemon-0448001"
         },
         "trigger": "mega-evolution"
       }
@@ -24281,43 +24318,6 @@
         "target": {
           "collection": "pokemon",
           "id": "pokemon-0609001"
-        },
-        "trigger": "mega-evolution"
-      }
-    },
-    "e6241447c99eaf61eec4c9cc0a57a3e52d6ed5cf321690ca5700775f53fcc8ee": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/items",
-      "locator": "items[id=677].pokemon_key",
-      "observed": {
-        "pokemon_key": "mega-absol",
-        "target": "Mega-Absol"
-      },
-      "provider": "opgg",
-      "sha256": "dfca434a7d5ea078f0aa30e70955d9b3fa0aab8bfbfb03b88c0e2ddea804cc75",
-      "value": {
-        "parameters": {},
-        "recipient": "holder",
-        "relation": "transforms",
-        "requirements": {
-          "all": [
-            {
-              "pokemonId": "pokemon-0359000",
-              "predicate": "form-is"
-            },
-            {
-              "itemId": "item-677",
-              "predicate": "holds-item"
-            }
-          ]
-        },
-        "source": {
-          "collection": "items",
-          "id": "item-677"
-        },
-        "target": {
-          "collection": "pokemon",
-          "id": "pokemon-0359001"
         },
         "trigger": "mega-evolution"
       }

@@ -1446,7 +1446,7 @@
         }
       ],
       "witnesses": [
-        "711aaf4349b034b9b496e8d5f109998c8f4a0d44585a069e5a5672b9c31638d5"
+        "1ead70e6077da4106167880555f0129a25f9b5a00440c2aa5b6815ac479b7b05"
       ]
     },
     "items/item-237/available": {
@@ -3281,7 +3281,7 @@
         }
       ],
       "witnesses": [
-        "52451ab8afd83a2872830526ef085744d3ff2a45e29b1dbe253f05b4f6e7b516"
+        "6ed7dbf43bd1d6b0fa985e281de219645a17bd60df3e633998846d76381a4ee5"
       ]
     },
     "items/item-2635/available": {
@@ -8417,6 +8417,29 @@
       "sha256": "9e385c2295c6c06047ad9e65502058a2eb5c6cded3d08dee17c49c4095e6e306",
       "value": "Si la lleva Gallade, le permite megaevolucionar."
     },
+    "1ead70e6077da4106167880555f0129a25f9b5a00440c2aa5b6815ac479b7b05": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/items",
+      "locator": "items[id=236].affectedPokemonKeys",
+      "observed": {
+        "affectedPokemonKeys": [
+          "pikachu"
+        ],
+        "effect": "Si la lleva Pikachu, le duplica el Ataque y el Ataque Especial."
+      },
+      "provider": "opgg",
+      "sha256": "2bb3dd87fdd4def5c7d163745b4f9d158b2eafda61e461edea9645de5a5bf714",
+      "value": [
+        {
+          "any": [
+            {
+              "pokemonId": "pokemon-0025000",
+              "predicate": "form-is"
+            }
+          ]
+        }
+      ]
+    },
     "1ec29a556c704af9dd8574595b51eb5b80eda593fe61ce799b17731d43bc29a0": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/item",
@@ -10784,34 +10807,6 @@
       "sha256": "9e385c2295c6c06047ad9e65502058a2eb5c6cded3d08dee17c49c4095e6e306",
       "value": "Aumenta un nivel la Defensa del portador cuando hay un campo de hierba activo en el terreno de combate. Puede usarse una vez por combate."
     },
-    "52451ab8afd83a2872830526ef085744d3ff2a45e29b1dbe253f05b4f6e7b516": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/items",
-      "locator": "items[id=259].affectedPokemonKeys",
-      "observed": {
-        "affectedPokemonKeys": [
-          "farfetchd",
-          "sirfetchd"
-        ],
-        "effect": "Si lo lleva Farfetch’d o Sirfetch’d, este tallo de puerro largo y rígido aumenta la probabilidad de que sus movimientos asesten un golpe crítico."
-      },
-      "provider": "opgg",
-      "sha256": "dfca434a7d5ea078f0aa30e70955d9b3fa0aab8bfbfb03b88c0e2ddea804cc75",
-      "value": [
-        {
-          "any": [
-            {
-              "pokemonId": "pokemon-0083000",
-              "predicate": "form-is"
-            },
-            {
-              "pokemonId": "pokemon-0865000",
-              "predicate": "form-is"
-            }
-          ]
-        }
-      ]
-    },
     "525e6a82181c7a86453bf93b7fd0eb1f8dbc5bd79edbcf779d38703f3e8a7460": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/item",
@@ -11986,6 +11981,34 @@
       "sha256": "3c82948095dfbd5f760531f58c8884ddb06ea50475afc2ac1e121a08dada4183",
       "value": "Delphoxita"
     },
+    "6ed7dbf43bd1d6b0fa985e281de219645a17bd60df3e633998846d76381a4ee5": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/items",
+      "locator": "items[id=259].affectedPokemonKeys",
+      "observed": {
+        "affectedPokemonKeys": [
+          "farfetchd",
+          "sirfetchd"
+        ],
+        "effect": "Si lo lleva Farfetch’d o Sirfetch’d, este tallo de puerro largo y rígido aumenta la probabilidad de que sus movimientos asesten un golpe crítico."
+      },
+      "provider": "opgg",
+      "sha256": "2bb3dd87fdd4def5c7d163745b4f9d158b2eafda61e461edea9645de5a5bf714",
+      "value": [
+        {
+          "any": [
+            {
+              "pokemonId": "pokemon-0083000",
+              "predicate": "form-is"
+            },
+            {
+              "pokemonId": "pokemon-0865000",
+              "predicate": "form-is"
+            }
+          ]
+        }
+      ]
+    },
     "6ed8c633e39f8c8e6e6e4ce4173aedf3e29ac7efafcf0012de6d9d9d5bd982c9": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/item",
@@ -12150,29 +12173,6 @@
       "provider": "champout",
       "sha256": "9e385c2295c6c06047ad9e65502058a2eb5c6cded3d08dee17c49c4095e6e306",
       "value": "Si la lleva Dragalge, le permite megaevolucionar."
-    },
-    "711aaf4349b034b9b496e8d5f109998c8f4a0d44585a069e5a5672b9c31638d5": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/items",
-      "locator": "items[id=236].affectedPokemonKeys",
-      "observed": {
-        "affectedPokemonKeys": [
-          "pikachu"
-        ],
-        "effect": "Si la lleva Pikachu, le duplica el Ataque y el Ataque Especial."
-      },
-      "provider": "opgg",
-      "sha256": "dfca434a7d5ea078f0aa30e70955d9b3fa0aab8bfbfb03b88c0e2ddea804cc75",
-      "value": [
-        {
-          "any": [
-            {
-              "pokemonId": "pokemon-0025000",
-              "predicate": "form-is"
-            }
-          ]
-        }
-      ]
     },
     "7142832dacd1fba458277740b7eb03ff4b7d2d1e8f515a0aabc5783382fdc879": {
       "context": "champions-champout-capture",
