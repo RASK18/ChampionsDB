@@ -7,7 +7,7 @@
     "revision": "c58cd0e1c932dc9c8e89ddc14451a0a15051cec8",
     "source": "champout"
   },
-  "datasetId": "243cf3a15dbec767a569e4ae10719cbd9e642368df1c224c621255035ba1c768",
+  "datasetId": "46d81f70db26f31bae580c298113661385b8764bf15f3bd8fff0feca966ffb5b",
   "files": {
     "abilities.json": {
       "bytes": 52562,
@@ -59,11 +59,11 @@
     },
     "provenance/interactions.json": {
       "bytes": 819928,
-      "sha256": "777b9b8db10c2d32d86c31650b6f9f29738ad3a455f1ac4a6dfb3700a2b91054"
+      "sha256": "a169155598b3e6dcfc4a16128b35c9d1a789a4c05dfa8f28b6f70a64c3265215"
     },
     "provenance/items.json": {
       "bytes": 664519,
-      "sha256": "3f7645d08fd19da73c15279afaf117b3f8c2797225cd03b8cf937bf3ae17e4d3"
+      "sha256": "76eda06e3c6f72e1a0ccdfbb5d5d7d9cb829111f0a10b894993aaebfa0884304"
     },
     "provenance/learnsets.json": {
       "bytes": 33622804,
@@ -71,11 +71,11 @@
     },
     "provenance/moves.json": {
       "bytes": 4761424,
-      "sha256": "5802bd09387094529dfa39504f9342cb942dbb1ad822f689f7aa7cea53483f7f"
+      "sha256": "3468ec5866eee26cc027c4026625d864a4535f9c5d38f8a997cddbc88345f21c"
     },
     "provenance/natures.json": {
       "bytes": 81648,
-      "sha256": "eded7ce91a730066d9a789c995449b490d185a47842459179c983a5f5a4da657"
+      "sha256": "5bee8d5810d552641891dac69f2aa09fbdebcd4e21316cad34d94d968806e21d"
     },
     "provenance/pokemon.json": {
       "bytes": 3586524,
@@ -135,7 +135,7 @@
     },
     "snapshot.json": {
       "bytes": 29559,
-      "sha256": "89d93c84e6a27582096f6731c4c268ea3f74b425f708668b10e9ee45bd784654"
+      "sha256": "8fc19b20cb1cdc082761127cf12d5cf6fa21ad6422f9a642bfcf43ca0a51acda"
     },
     "species.json": {
       "bytes": 32028,
