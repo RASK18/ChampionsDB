@@ -2085,7 +2085,7 @@
     "moves/move-037/target": {
       "value": "random-opponent",
       "witnesses": [
-        "29c667488b22692a144cdd75818e0b6493543410a103b7224bd43303eb3e73a6"
+        "3940b9e099695edad80c76d3a4cc2bb2880205ffec93ffc86d7afa2252928c9b"
       ]
     },
     "moves/move-037/typeId": {
@@ -5522,7 +5522,7 @@
     "moves/move-080/target": {
       "value": "random-opponent",
       "witnesses": [
-        "0b33b2490628dbdbb1403dcaf90310fe3b20d7bf14cc9e505e20fb6fb34e9e5b"
+        "aaf215f48bb118857374939067ba13406c984c1493323de31b2fb58c335a7354"
       ]
     },
     "moves/move-080/typeId": {
@@ -11816,7 +11816,7 @@
     "moves/move-165/description": {
       "value": "Solo se usa como último recurso al acabarse los PP. Hiere un poco al agresor.",
       "witnesses": [
-        "638b5cf568bea9e23ca2c21ab4330763752a9ddf5906bd969580a9b54c0a857d"
+        "739e6c50853a5fee83feacec74ca4de1a742f4b8c261fb6dbfcec251ddaaef8c"
       ]
     },
     "moves/move-165/identity": {
@@ -11933,7 +11933,7 @@
     "moves/move-165/target": {
       "value": "random-opponent",
       "witnesses": [
-        "51d96fed0f11099fee354a1d4a867bf162ca49bc46cb735dd1228d1877b85850"
+        "b80ef04ee65ac85cdbdd473f3754731c108fac259575b22b183ba097ee30602d"
       ]
     },
     "moves/move-165/typeId": {
@@ -15493,7 +15493,7 @@
     "moves/move-200/target": {
       "value": "random-opponent",
       "witnesses": [
-        "a58490d1502dc5c4b7e6cb7b2ef157dab237a2051eca3abd39f193af68f70c80"
+        "c793864191d2c5c876c864d6ddf8f00f5474da3a2e57ec5bd759f1159386dcf7"
       ]
     },
     "moves/move-200/typeId": {
@@ -21006,7 +21006,7 @@
     "moves/move-253/target": {
       "value": "random-opponent",
       "witnesses": [
-        "5a52dcfe082a9f0f31f4aac0ad29c1d5059fc18a9a95fb19eb84717e03703e5f"
+        "a45c0f44ff04024f79c6ff38cf1a2f76a434bb30b0e9c5a521a0391977833175"
       ]
     },
     "moves/move-253/typeId": {
@@ -69856,7 +69856,7 @@
     "moves/move-833/target": {
       "value": "random-opponent",
       "witnesses": [
-        "ce22316b54c1711aadce14db15de24282a453eb58111790d09d74424c1c895c5"
+        "9e8173de13c27545c9b06482a53856c60e589782da8dbf028ff2aba5d177325e"
       ]
     },
     "moves/move-833/typeId": {
@@ -80781,15 +80781,6 @@
       "sha256": "89b003e13d9bc0d4309d636121bb2aad476995d57b9b3f6385b1bb8d9c7e95c3",
       "value": "Hiperrayo"
     },
-    "0b33b2490628dbdbb1403dcaf90310fe3b20d7bf14cc9e505e20fb6fb34e9e5b": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/moves",
-      "locator": "moveRows[79][11]",
-      "observed": "random-opponent",
-      "provider": "opgg",
-      "sha256": "8910984e864054cef4b2888e2756a3bf5fee43c47fab5b5cae5425b3fa2dba16",
-      "value": "random-opponent"
-    },
     "0b33e7f23545154a7f1b76724e4c7787eda2a451a9dc1c33fe304a3970d1d8f9": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/waza",
@@ -87885,15 +87876,6 @@
       "sha256": "60de666c5bfe80d2a8f72171d81594d3e039183b05b586c5062493ba6bef8ce6",
       "value": 0
     },
-    "29c667488b22692a144cdd75818e0b6493543410a103b7224bd43303eb3e73a6": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/moves",
-      "locator": "moveRows[36][11]",
-      "observed": "random-opponent",
-      "provider": "opgg",
-      "sha256": "8910984e864054cef4b2888e2756a3bf5fee43c47fab5b5cae5425b3fa2dba16",
-      "value": "random-opponent"
-    },
     "29c96531998c41edfaae2abd5889a0e4a72fe84d6a60b6a94fb7c571d2a03656": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/waza",
@@ -91752,6 +91734,15 @@
       "provider": "champout",
       "sha256": "89b003e13d9bc0d4309d636121bb2aad476995d57b9b3f6385b1bb8d9c7e95c3",
       "value": "Infortunio"
+    },
+    "3940b9e099695edad80c76d3a4cc2bb2880205ffec93ffc86d7afa2252928c9b": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/moves",
+      "locator": "moveRows[36][11]",
+      "observed": "random-opponent",
+      "provider": "opgg",
+      "sha256": "96e8e9f7214022e56ac6a16982d8c0a264646f8fed25e2f3364b6ca7e551e7d5",
+      "value": "random-opponent"
     },
     "39436fbfe0e2bbd4295b914a1fb2b8b471a1706db949471eeea5e631ff0b8737": {
       "context": "champions-champout-capture",
@@ -97567,15 +97558,6 @@
       "sha256": "60de666c5bfe80d2a8f72171d81594d3e039183b05b586c5062493ba6bef8ce6",
       "value": 12
     },
-    "51d96fed0f11099fee354a1d4a867bf162ca49bc46cb735dd1228d1877b85850": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/moves",
-      "locator": "moveRows[164][11]",
-      "observed": "random-opponent",
-      "provider": "opgg",
-      "sha256": "8910984e864054cef4b2888e2756a3bf5fee43c47fab5b5cae5425b3fa2dba16",
-      "value": "random-opponent"
-    },
     "51df68d60cd9b5addc0d3cc682f8add4396f6d19157d79f75e289e5bcb0fd699": {
       "context": "champions-champout-capture",
       "document": "champout/esp/wazaname",
@@ -99703,15 +99685,6 @@
         "kind": "percent",
         "value": 100
       }
-    },
-    "5a52dcfe082a9f0f31f4aac0ad29c1d5059fc18a9a95fb19eb84717e03703e5f": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/moves",
-      "locator": "moveRows[252][11]",
-      "observed": "random-opponent",
-      "provider": "opgg",
-      "sha256": "8910984e864054cef4b2888e2756a3bf5fee43c47fab5b5cae5425b3fa2dba16",
-      "value": "random-opponent"
     },
     "5a61b7494f856c948e4e35b833370ecf05be0f18d04f695dc925ec58e0d51498": {
       "context": "champions-champout-capture",
@@ -102302,15 +102275,6 @@
       "provider": "champout",
       "sha256": "89b003e13d9bc0d4309d636121bb2aad476995d57b9b3f6385b1bb8d9c7e95c3",
       "value": "Trueno"
-    },
-    "638b5cf568bea9e23ca2c21ab4330763752a9ddf5906bd969580a9b54c0a857d": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/moves",
-      "locator": "moveRows[164][8]",
-      "observed": "Solo se usa como último recurso al acabarse los PP. Hiere un poco al agresor.",
-      "provider": "opgg",
-      "sha256": "8910984e864054cef4b2888e2756a3bf5fee43c47fab5b5cae5425b3fa2dba16",
-      "value": "Solo se usa como último recurso al acabarse los PP. Hiere un poco al agresor."
     },
     "6393f28b6b46410e02706e8e79705e17a7ead7bd2c73b035e6a0e03d325091b3": {
       "context": "champions-champout-capture",
@@ -106182,6 +106146,15 @@
       "provider": "champout",
       "sha256": "60de666c5bfe80d2a8f72171d81594d3e039183b05b586c5062493ba6bef8ce6",
       "value": "normal"
+    },
+    "739e6c50853a5fee83feacec74ca4de1a742f4b8c261fb6dbfcec251ddaaef8c": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/moves",
+      "locator": "moveRows[164][8]",
+      "observed": "Solo se usa como último recurso al acabarse los PP. Hiere un poco al agresor.",
+      "provider": "opgg",
+      "sha256": "96e8e9f7214022e56ac6a16982d8c0a264646f8fed25e2f3364b6ca7e551e7d5",
+      "value": "Solo se usa como último recurso al acabarse los PP. Hiere un poco al agresor."
     },
     "73a5aace8004be1e6caabd3e3ce752befe6d08b2eecb282dec334f3d66eb8fe8": {
       "context": "champions-champout-capture",
@@ -116312,6 +116285,15 @@
       "sha256": "60de666c5bfe80d2a8f72171d81594d3e039183b05b586c5062493ba6bef8ce6",
       "value": 20
     },
+    "9e8173de13c27545c9b06482a53856c60e589782da8dbf028ff2aba5d177325e": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/moves",
+      "locator": "moveRows[832][11]",
+      "observed": "random-opponent",
+      "provider": "opgg",
+      "sha256": "96e8e9f7214022e56ac6a16982d8c0a264646f8fed25e2f3364b6ca7e551e7d5",
+      "value": "random-opponent"
+    },
     "9e8461fb4d91757f27d71a33aa51d8f3feae9d35b804b01c7dab6f24c93c7c3e": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/waza",
@@ -117928,6 +117910,15 @@
       "sha256": "89b003e13d9bc0d4309d636121bb2aad476995d57b9b3f6385b1bb8d9c7e95c3",
       "value": "Conjuro Funesto"
     },
+    "a45c0f44ff04024f79c6ff38cf1a2f76a434bb30b0e9c5a521a0391977833175": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/moves",
+      "locator": "moveRows[252][11]",
+      "observed": "random-opponent",
+      "provider": "opgg",
+      "sha256": "96e8e9f7214022e56ac6a16982d8c0a264646f8fed25e2f3364b6ca7e551e7d5",
+      "value": "random-opponent"
+    },
     "a465cbf7a6b78d8f208a01072981c1c910fa68fb2bc511c10b5aa4845e7de45b": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/waza",
@@ -118130,15 +118121,6 @@
       "provider": "champout",
       "sha256": "60de666c5bfe80d2a8f72171d81594d3e039183b05b586c5062493ba6bef8ce6",
       "value": true
-    },
-    "a58490d1502dc5c4b7e6cb7b2ef157dab237a2051eca3abd39f193af68f70c80": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/moves",
-      "locator": "moveRows[199][11]",
-      "observed": "random-opponent",
-      "provider": "opgg",
-      "sha256": "8910984e864054cef4b2888e2756a3bf5fee43c47fab5b5cae5425b3fa2dba16",
-      "value": "random-opponent"
     },
     "a58ce25e839a4c4e55a51f8e2e6822d2fe1774f658e88ce0043a7297ba965d85": {
       "context": "champions-champout-capture",
@@ -119285,6 +119267,15 @@
       "provider": "champout",
       "sha256": "60de666c5bfe80d2a8f72171d81594d3e039183b05b586c5062493ba6bef8ce6",
       "value": "physical"
+    },
+    "aaf215f48bb118857374939067ba13406c984c1493323de31b2fb58c335a7354": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/moves",
+      "locator": "moveRows[79][11]",
+      "observed": "random-opponent",
+      "provider": "opgg",
+      "sha256": "96e8e9f7214022e56ac6a16982d8c0a264646f8fed25e2f3364b6ca7e551e7d5",
+      "value": "random-opponent"
     },
     "aaf89aa78deeb9a17909ca9aea73202ff6735d0534fe88215c43f3b04da024cc": {
       "context": "champions-champout-capture",
@@ -122760,6 +122751,15 @@
       "provider": "champout",
       "sha256": "89b003e13d9bc0d4309d636121bb2aad476995d57b9b3f6385b1bb8d9c7e95c3",
       "value": "Bomba Caramelo"
+    },
+    "b80ef04ee65ac85cdbdd473f3754731c108fac259575b22b183ba097ee30602d": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/moves",
+      "locator": "moveRows[164][11]",
+      "observed": "random-opponent",
+      "provider": "opgg",
+      "sha256": "96e8e9f7214022e56ac6a16982d8c0a264646f8fed25e2f3364b6ca7e551e7d5",
+      "value": "random-opponent"
     },
     "b8146ce83efa289bf6d82dd388bd261c9a9db69811be2996f7a84eb3661f80a0": {
       "context": "champions-champout-capture",
@@ -126387,6 +126387,15 @@
       "sha256": "60de666c5bfe80d2a8f72171d81594d3e039183b05b586c5062493ba6bef8ce6",
       "value": 12
     },
+    "c793864191d2c5c876c864d6ddf8f00f5474da3a2e57ec5bd759f1159386dcf7": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/moves",
+      "locator": "moveRows[199][11]",
+      "observed": "random-opponent",
+      "provider": "opgg",
+      "sha256": "96e8e9f7214022e56ac6a16982d8c0a264646f8fed25e2f3364b6ca7e551e7d5",
+      "value": "random-opponent"
+    },
     "c7a04a789bc4f32c5f561424b2d1255a0abc5fbb62d6c1cf5366006fcb4bd73c": {
       "context": "champions-champout-capture",
       "document": "champout/masterdata/waza",
@@ -128104,15 +128113,6 @@
       "provider": "champout",
       "sha256": "60de666c5bfe80d2a8f72171d81594d3e039183b05b586c5062493ba6bef8ce6",
       "value": "selected-pokemon"
-    },
-    "ce22316b54c1711aadce14db15de24282a453eb58111790d09d74424c1c895c5": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/moves",
-      "locator": "moveRows[832][11]",
-      "observed": "random-opponent",
-      "provider": "opgg",
-      "sha256": "8910984e864054cef4b2888e2756a3bf5fee43c47fab5b5cae5425b3fa2dba16",
-      "value": "random-opponent"
     },
     "ce2935948ead368e9cb123ee9992ae1e68f877d9607f1482b40a724c515408c3": {
       "context": "champions-champout-capture",
