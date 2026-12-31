@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30T11:54:10.341Z",
+  "asOf": "2026-12-31T12:20:58.850Z",
   "documents": {
     "champout/esp/btl_condition": {
       "bytes": 14241,
@@ -380,39 +380,39 @@
       "url": "https://champions-news.pokemon-home.com/en/page/834.html"
     },
     "supplement/opgg/items": {
-      "bytes": 565668,
-      "capturedAt": "2026-12-30T11:54:10.341Z",
+      "bytes": 568054,
+      "capturedAt": "2026-12-31T12:20:58.850Z",
       "id": "supplement/opgg/items",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "4e3be3892fafb0189cc0d2f4d48e27b89eeec11a2204e7245c0a2c5014ec7e27",
+      "sha256": "733ad4a189ed3e7c14b5fe7ffbb8dbb8c4e136f3f2ae63eb1fe31bfef49d1c96",
       "url": "https://op.gg/es/pokemon-champions/items"
     },
     "supplement/opgg/moves": {
-      "bytes": 1703707,
-      "capturedAt": "2026-12-30T11:54:10.341Z",
+      "bytes": 1706093,
+      "capturedAt": "2026-12-31T12:20:58.850Z",
       "id": "supplement/opgg/moves",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "96e8e9f7214022e56ac6a16982d8c0a264646f8fed25e2f3364b6ca7e551e7d5",
+      "sha256": "14af6cbfb8bb93bf7e2b2bc026fb45b297e9789bdc58712d95fdec4edabec823",
       "url": "https://op.gg/es/pokemon-champions/moves"
     },
     "supplement/opgg/natures": {
-      "bytes": 410326,
-      "capturedAt": "2026-12-30T11:54:10.341Z",
+      "bytes": 412712,
+      "capturedAt": "2026-12-31T12:20:58.850Z",
       "id": "supplement/opgg/natures",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "3da1bf94488c83c5fe6cf84146e9efa7d0f9a9497332ea15ce23cc3813649102",
+      "sha256": "b06695af8e1729f47c271500cda0239f3133f0acf7afecdaed28cb194f876187",
       "url": "https://op.gg/es/pokemon-champions/natures"
     },
     "supplement/opgg/pokedex": {
-      "bytes": 1176192,
-      "capturedAt": "2026-12-30T11:54:10.341Z",
+      "bytes": 1178570,
+      "capturedAt": "2026-12-31T12:20:58.850Z",
       "id": "supplement/opgg/pokedex",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "bed9a0dfb131a941a3fcc0823149929ab3b265307574dcf33a28aacee49cae83",
+      "sha256": "461c8a47d221a7c2d4bc3ab89c3ab851e9fa0daaa2f089e3af050cc7ce477ee1",
       "url": "https://op.gg/es/pokemon-champions/pokedex"
     },
     "supplement/opgg/type-chart": {
@@ -425,12 +425,12 @@
       "url": "https://s-stats-platform-cdn.op.gg/app-router/_next/static/chunks/3czvn1vbgmxmm.js"
     },
     "supplement/opgg/types": {
-      "bytes": 897457,
-      "capturedAt": "2026-12-30T11:54:10.341Z",
+      "bytes": 899843,
+      "capturedAt": "2026-12-31T12:20:58.850Z",
       "id": "supplement/opgg/types",
       "provider": "opgg",
       "revision": "live",
-      "sha256": "d9199ff6f014a05db64ce66f883aeaabb08c366b18c98ec26bc9f2fe19c847f4",
+      "sha256": "26b4d909d0dce22672441eef8c97783950808fbdf87a5f352b624172a184a50d",
       "url": "https://op.gg/es/pokemon-champions/types"
     },
     "supplement/showdown/base/abilities": {
