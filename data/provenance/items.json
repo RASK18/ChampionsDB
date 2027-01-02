@@ -1446,7 +1446,7 @@
         }
       ],
       "witnesses": [
-        "1afaf27b94a45764548cfaea9ff427e173cd3f5630b4822464f0eca0c86be892"
+        "007b35851c9f4e36f2a2c32910c363fcc5c2b4f63687bcccf57986a0acfec45d"
       ]
     },
     "items/item-237/available": {
@@ -3281,7 +3281,7 @@
         }
       ],
       "witnesses": [
-        "333886fa224206563019dced3bebf0e14fcc12aa06bb254573b61a8283b40aed"
+        "7a8053207c006853537d19a55f7c117cd883c52fb7f006b1fb5bf333f2b16754"
       ]
     },
     "items/item-2635/available": {
@@ -7238,6 +7238,29 @@
       "sha256": "cf0f830f43d5ddd59909d7b94ce96125cc97b7fdadae71e7a2de7508a5d72ba3",
       "value": true
     },
+    "007b35851c9f4e36f2a2c32910c363fcc5c2b4f63687bcccf57986a0acfec45d": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/items",
+      "locator": "items[id=236].affectedPokemonKeys",
+      "observed": {
+        "affectedPokemonKeys": [
+          "pikachu"
+        ],
+        "effect": "Si la lleva Pikachu, le duplica el Ataque y el Ataque Especial."
+      },
+      "provider": "opgg",
+      "sha256": "90ed6ff5a3a105092a73a9015d0c4bc4c25dced19330b1967e6206ed60db4892",
+      "value": [
+        {
+          "any": [
+            {
+              "pokemonId": "pokemon-0025000",
+              "predicate": "form-is"
+            }
+          ]
+        }
+      ]
+    },
     "00c50ce92dee4dc178ecc8862e41b026724a3f8697f7c617cbdbb8c4bd172a22": {
       "context": "champions-champout-capture",
       "document": "champout/esp/itemname",
@@ -8215,29 +8238,6 @@
       "provider": "champout",
       "sha256": "cf0f830f43d5ddd59909d7b94ce96125cc97b7fdadae71e7a2de7508a5d72ba3",
       "value": "held-item"
-    },
-    "1afaf27b94a45764548cfaea9ff427e173cd3f5630b4822464f0eca0c86be892": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/items",
-      "locator": "items[id=236].affectedPokemonKeys",
-      "observed": {
-        "affectedPokemonKeys": [
-          "pikachu"
-        ],
-        "effect": "Si la lleva Pikachu, le duplica el Ataque y el Ataque Especial."
-      },
-      "provider": "opgg",
-      "sha256": "938375863fa3761cd410b8c6e52eb449182df85ab3887de0b79b725378fa415a",
-      "value": [
-        {
-          "any": [
-            {
-              "pokemonId": "pokemon-0025000",
-              "predicate": "form-is"
-            }
-          ]
-        }
-      ]
     },
     "1b854d9334f964c4babd92eee5025dbb720b11fcad3b2e32f6d70f38ba2542aa": {
       "context": "champions-champout-capture",
@@ -9509,34 +9509,6 @@
       "provider": "champout",
       "sha256": "cf0f830f43d5ddd59909d7b94ce96125cc97b7fdadae71e7a2de7508a5d72ba3",
       "value": true
-    },
-    "333886fa224206563019dced3bebf0e14fcc12aa06bb254573b61a8283b40aed": {
-      "context": "champions-supplemental-gap",
-      "document": "supplement/opgg/items",
-      "locator": "items[id=259].affectedPokemonKeys",
-      "observed": {
-        "affectedPokemonKeys": [
-          "farfetchd",
-          "sirfetchd"
-        ],
-        "effect": "Si lo lleva Farfetch’d o Sirfetch’d, este tallo de puerro largo y rígido aumenta la probabilidad de que sus movimientos asesten un golpe crítico."
-      },
-      "provider": "opgg",
-      "sha256": "938375863fa3761cd410b8c6e52eb449182df85ab3887de0b79b725378fa415a",
-      "value": [
-        {
-          "any": [
-            {
-              "pokemonId": "pokemon-0083000",
-              "predicate": "form-is"
-            },
-            {
-              "pokemonId": "pokemon-0865000",
-              "predicate": "form-is"
-            }
-          ]
-        }
-      ]
     },
     "3378a5638fef82b124615e2623748bda74a6596322031481d137e2048a57f078": {
       "context": "champions-champout-capture",
@@ -12729,6 +12701,34 @@
       "provider": "champout",
       "sha256": "cf0f830f43d5ddd59909d7b94ce96125cc97b7fdadae71e7a2de7508a5d72ba3",
       "value": "mega-stone"
+    },
+    "7a8053207c006853537d19a55f7c117cd883c52fb7f006b1fb5bf333f2b16754": {
+      "context": "champions-supplemental-gap",
+      "document": "supplement/opgg/items",
+      "locator": "items[id=259].affectedPokemonKeys",
+      "observed": {
+        "affectedPokemonKeys": [
+          "farfetchd",
+          "sirfetchd"
+        ],
+        "effect": "Si lo lleva Farfetch’d o Sirfetch’d, este tallo de puerro largo y rígido aumenta la probabilidad de que sus movimientos asesten un golpe crítico."
+      },
+      "provider": "opgg",
+      "sha256": "90ed6ff5a3a105092a73a9015d0c4bc4c25dced19330b1967e6206ed60db4892",
+      "value": [
+        {
+          "any": [
+            {
+              "pokemonId": "pokemon-0083000",
+              "predicate": "form-is"
+            },
+            {
+              "pokemonId": "pokemon-0865000",
+              "predicate": "form-is"
+            }
+          ]
+        }
+      ]
     },
     "7ab5b46e54d3b0a6dff5239faf43ddea65eb8aab267630febcb0b78131ccace0": {
       "context": "champions-champout-capture",
